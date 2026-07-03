@@ -1,6 +1,6 @@
 // Enhanced dollhouse model — a snapshot imported from
 // packages/editor/src/presets/, with incrementally enhanced meshes for the
-// house and its courtyard, layered over forty-three enhancement passes.
+// house and its courtyard, layered over forty-four enhancement passes.
 //   Pass 1 — courtyard: flower beds, path hedges, a slatted bench, a stone
 //   bird bath, a lamp post and a picket garden gate; house: a brick chimney,
 //   window dressing (shutters + flower boxes) and a tiled roof ridge.
@@ -1339,6 +1339,38 @@
 //   posts at the northeast corner with a peaked shingle roof and a
 //   glowing front observation slit, and a slim bronze crane statue
 //   stalking the pool near the north edge.
+//   Pass 44 — courtyard: a Victorian bronze mallard drake duck statue
+//   on a fluted marble pedestal, parked on the back-east outside-fence
+//   lawn east of the squirrel (at x=12.5) so the marching line of
+//   marble-pedestal bestiary sentinels extends eastward along the back
+//   perimeter and ties thematically to the neighbouring far-east reed
+//   marsh — the drake stands four-square on the plinth cap with a
+//   broad ovoid bronze body, a rounded emerald-green head crown, a
+//   slim white neck ring, a cream chest breast panel, a slim tapered
+//   yellow bill with a dark tip pip, two glinting eye highlights, four
+//   short webbed feet and a slim curled drake-tail feather flicked back
+//   at the rear. House: a pair of polished brass Victorian strap door
+//   hinges pinned to the left edge of the front door slab (a top hinge
+//   and a bottom hinge), each a slim rectangular brass back-plate with
+//   a raised barrel-pin knuckle running down its outer edge, three
+//   pintle-cap studs along the knuckle and four corner rivets pinning
+//   the plate to the door slab (companion to the knob, escutcheon,
+//   pull handle, letter slot, peephole, kickplate, bell pull, knocker,
+//   number plate, carriage lanterns, address plaque and pine-needle
+//   wreath). The hinges reuse the existing `copper-patina` colour +
+//   bump pair tinted toward warm brass (sharing the pass-38 brass
+//   palette). Scene: a far-east water-lily pond plane east of the reed
+//   marsh — a mossy peat-mud ground floor, a slim peat-mud west apron
+//   along the reed-marsh east edge so the ground layer has no holes at
+//   the seam, a broad shallow water disc filling most of the plot with
+//   a darker deep-water core and a foam-fringe rim, six drifting lily-
+//   pad rafts, four pink lotus bloom clusters rising on slim stems
+//   above central pads, a small wooden fishing pier on four stout
+//   stilt posts with a slim plank deck, two low guard rails and a
+//   warm-glow lantern at the outer end, and a slim bronze leaping koi
+//   statue arching out of the water at the pond centre with a curved
+//   crescent body, a tapered head, a fanned tail and a scatter of
+//   soft cream enamel scale dabs across the flank.
 export { NodeFactory, mulberry32 } from "./builder.js";
 export {
   bakeBufferGeometry,

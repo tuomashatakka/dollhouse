@@ -22,25 +22,28 @@ import {
  *
  * This module is a snapshot of packages/editor/src/presets/dollhouse.ts with
  * incrementally enhanced meshes — see {@link buildDollhouseDocument}. The
- * latest enhancement (pass 43) fills the back-west outside-fence bestiary
- * line between the doe (at x=-12.5) and the tortoise (at x=-9.5) with a
- * companion Victorian bronze fawn statue on a fluted marble pedestal (a
- * slim curious four-square pose with a shorter body, two tall tapered
- * ears at the crown, a slim tapered muzzle and dark nose dab, a scatter
- * of soft cream juvenile spot dabs for dappled enamel inlay against the
- * bronze, four slim tapering legs and a short raised white stub tail —
- * the doe-and-fawn pairing reads as a mother-and-child grouping in the
- * bestiary line), adds a polished brass Victorian door knob on the door
- * slab above the escutcheon (a raised knob dome on a slim brass rosette
- * plate pinned by four corner rivets, companion to the knocker,
- * kickplate, bell pull, letter slot, number plate, peephole, pull
- * handle, escutcheon and pine-needle wreath) and extends the scene
- * eastward with a far-east reed marsh ground plane east of the zen
- * rock garden carrying a peat-mud ground floor, a small brackish tidal
- * pool ringed by a foam-fringe rim, five clusters of tall reed stalks
- * crowned by fluffy brown cattail heads, a small wooden duck-blind hut
- * on four stilt posts at the northeast corner and a slim bronze crane
- * statue stalking the pool near the north edge.
+ * latest enhancement (pass 44) extends the back-east outside-fence bestiary
+ * line eastward past the squirrel (at x=12.5) with a companion Victorian
+ * bronze mallard drake duck statue on a fluted marble pedestal (a broad
+ * ovoid bronze body, an emerald head crown with a slim brighter highlight
+ * cap, a white neck-ring pip, a cream chest breast panel, a slim tapered
+ * yellow bill with a dark tip pip, two glinting eye highlights, four
+ * short webbed feet and a slim curled drake-tail feather flicked back at
+ * the rear — the drake ties thematically to the neighbouring reed-marsh
+ * scene extension), adds a pair of polished brass Victorian strap door
+ * hinges to the left edge of the front door slab (a top hinge and a
+ * bottom hinge, each a slim rectangular back-plate with a raised
+ * barrel-pin knuckle running down its outer edge, three pintle-cap studs
+ * along the knuckle and four corner rivets, companion to the knob,
+ * escutcheon, pull handle, letter slot, peephole, kickplate, bell pull,
+ * knocker and pine-needle wreath) and extends the scene eastward with a
+ * far-east water-lily pond ground plane east of the reed marsh carrying
+ * a mossy peat-mud ground floor, a broad shallow water disc with a
+ * darker deep-water core and a foam-fringe rim, six drifting lily-pad
+ * rafts, four pink lotus bloom clusters on slim stems, a small wooden
+ * fishing pier on four stout stilt posts with a warm-glow lantern at
+ * the outer end and a slim bronze leaping koi statue arching out of
+ * the water at the pond centre.
  */
 const W = 7;
 const D = 5;
@@ -2110,6 +2113,80 @@ const REED_CLUSTERS: { x: number; z: number; count: number }[] = [
   { x: 202, z: 133, count: 5 },
 ];
 
+/**
+ * Forty-fourth-pass courtyard prop — a Victorian bronze mallard drake duck
+ * statue on a fluted marble pedestal, parked on the back-east outside-fence
+ * lawn east of the squirrel (at x=12.5) so it extends the marching line of
+ * marble-pedestal bestiary sentinels eastward along the back perimeter and
+ * ties thematically to the neighbouring reed-marsh scene extension. The
+ * drake stands four-square on the plinth cap in an alert dabbling pose with
+ * a broad ovoid body, a rounded emerald-green head crown, a slim white neck
+ * ring, a cream chest breast panel, a slim tapered dabbling bill with a
+ * dark tip pip, two glinting eye highlights, four short webbed feet
+ * anchoring the pose to the plinth cap and a slim curled drake-tail
+ * feather flicked back at the rear (the bronze body, head, legs and tail
+ * reuse the existing `copper-patina` colour + bump pair so the verdigris
+ * reads as crusted relief on the cast metal, the emerald head, white
+ * ring, cream breast and yellow bill read as soft enamel inlay panels
+ * against the bronze, and the plinth reuses the existing `marble` colour
+ * + bump pair so the stone reads with veined relief).
+ */
+const DUCK_STATUE_POS: [number, number, number] = [14.0, 0, -5.5];
+
+/**
+ * Forty-fourth-pass house detail — a pair of polished brass Victorian
+ * strap door hinges pinned to the left edge of the front door slab (a top
+ * hinge and a bottom hinge), each a slim rectangular brass back-plate
+ * with a raised barrel-pin knuckle running down its outer edge, three
+ * pintle-cap studs along the knuckle and four corner rivets pinning the
+ * plate to the door slab (companion to the kickplate, bell pull, knocker,
+ * letter slot, number plate, peephole, pull handle, escutcheon, knob,
+ * carriage lanterns, address plaque and pine-needle wreath). The hinges
+ * reuse the existing `copper-patina` colour + bump pair tinted toward
+ * warm brass (sharing the pass-38 brass palette) so the polished metal
+ * reads as fitted relief against the door slab.
+ */
+const DOOR_HINGE_TOP_POS: [number, number, number] = [-0.36, 1.90, FRONT_Z + WALL_T / 2 + 0.014];
+const DOOR_HINGE_BOT_POS: [number, number, number] = [-0.36, 0.55, FRONT_Z + WALL_T / 2 + 0.014];
+
+/**
+ * Forty-fourth-pass scene extension — a far-east water-lily pond plane east
+ * of the reed marsh. Carries a mossy peat-mud shore floor surfaced with the
+ * existing `peat-moor` colour + bump pair so the pond edge reads as silty
+ * relief, a slim peat-mud west apron along the reed-marsh east edge so the
+ * ground layer has no holes at the seam, a broad shallow water disc filling
+ * most of the plot with a darker deep-water core and a foam-fringe rim, six
+ * flat lily-pad rafts drifting on the water surface (each a broad flat
+ * disc with a brighter crown highlight and a slim shaded notch), four pink
+ * lotus bloom clusters rising on slim stems above the pads, a small
+ * wooden fishing pier extending north from the shore on four stout stilt
+ * posts with a warm-glow lantern at the outer end, and a slim bronze
+ * leaping koi statue arching out of the water at the pond centre with a
+ * curved spine, a tapered head, a fanned tail and a scatter of soft cream
+ * enamel scale dabs across the flank.
+ */
+const WATER_LILY_POND_POS: [number, number, number] = [224, -0.058, 140];
+const WATER_LILY_POND_W = 20;
+const WATER_LILY_POND_D = 20;
+const WLILY_POOL_POS: [number, number, number] = [224, 0, 140];
+const WLILY_POOL_R = 6.0;
+const WLILY_PIER_POS: [number, number, number] = [222, 0, 134.5];
+const WLILY_KOI_POS: [number, number, number] = [224, 0, 140.5];
+const WLILY_PADS: { x: number; z: number; r: number }[] = [
+  { x: 221, z: 138, r: 0.65 },
+  { x: 226, z: 139, r: 0.55 },
+  { x: 223.5, z: 141, r: 0.70 },
+  { x: 220.5, z: 142.5, r: 0.60 },
+  { x: 226.8, z: 142, r: 0.50 },
+  { x: 224.5, z: 144, r: 0.62 },
+];
+const WLILY_LOTUS: [number, number][] = [
+  [221, 138],
+  [223.5, 141],
+  [220.5, 142.5],
+  [224.5, 144],
+];
+
 const C = {
   exteriorPink: "#f1aac4",
   wallPinkLight: "#f7c6d9",
@@ -3736,6 +3813,53 @@ const C = {
   rmCraneBronze: "#3c4e44",
   rmCraneBronzeHi: "#82a092",
   rmCraneShade: "#1c2620",
+  // Forty-fourth enhancement pass — a Victorian bronze mallard drake duck
+  // statue on a fluted marble pedestal (back-east outside-fence lawn east
+  // of the squirrel, extending the bestiary line eastward and tying to the
+  // reed-marsh scene extension), a pair of polished brass Victorian strap
+  // door hinges pinned to the left edge of the front door slab, and a
+  // far-east water-lily pond scene extension east of the reed marsh with
+  // a broad shallow water disc, six drifting lily-pad rafts, four pink
+  // lotus blooms, a small wooden fishing pier and a bronze leaping koi
+  // statue at the pond centre.
+  duckBronze: "#3c4e44",
+  duckBronzeHi: "#82a092",
+  duckBronzeShade: "#1c2620",
+  duckHeadEmerald: "#1e6a4a",
+  duckHeadEmeraldHi: "#3aa878",
+  duckNeckRing: "#f6efe0",
+  duckBreast: "#c9a672",
+  duckBreastShade: "#8a6f40",
+  duckBill: "#e0b230",
+  duckBillTip: "#3a2a14",
+  duckPlinth: "#ede2d0",
+  duckPlinthShade: "#a89776",
+  doorHingeBrass: "#e9c072",
+  doorHingeHi: "#faeaa4",
+  doorHingeShade: "#8a6a2c",
+  wlilyMud: "#4d3d2f",
+  wlilyMudHi: "#7a6248",
+  wlilyApronMud: "#5a4a3a",
+  wlilyWater: "#4a7a6a",
+  wlilyWaterDeep: "#1e3a34",
+  wlilyWaterFoam: "#dfeee6",
+  wlilyPadGreen: "#3a6a3c",
+  wlilyPadGreenHi: "#6ea068",
+  wlilyPadShade: "#1e3e20",
+  wlilyLotusPink: "#f2a4c0",
+  wlilyLotusPinkHi: "#ffd6e4",
+  wlilyLotusShade: "#8a4460",
+  wlilyLotusStem: "#3a6a3c",
+  wlilyLotusYellow: "#ffe088",
+  wlilyPierWood: "#6a4a30",
+  wlilyPierWoodHi: "#8a6a44",
+  wlilyPierPost: "#4a3520",
+  wlilyPierLampGlow: "#ffd989",
+  wlilyPierLampBrass: "#e9c072",
+  wlilyKoiBronze: "#3c4e44",
+  wlilyKoiBronzeHi: "#82a092",
+  wlilyKoiSpot: "#efe1c4",
+  wlilyKoiShade: "#1c2620",
 } as const;
 
 const std = (color: string, roughness = 0.7, extra: Partial<MaterialDef> = {}): MaterialDef => ({
@@ -35166,6 +35290,694 @@ function buildMarshCrane(f: NodeFactory, pos: [number, number, number]): SceneNo
   return f.group("Marsh Crane Statue", parts, { position: pos });
 }
 
+/* ────────────────────── pass 44 — duck statue ────────────────────── */
+
+/**
+ * Forty-fourth-pass courtyard bestiary statue — a Victorian bronze mallard
+ * drake duck on a fluted marble pedestal, parked on the back-east outside-
+ * fence lawn east of the squirrel (at x=12.5). Reuses the copper-patina
+ * pair on the bronze body and the marble pair on the plinth so both read
+ * with crusted / veined relief at glancing sun; the emerald head, white
+ * neck ring, cream breast panel and yellow bill read as soft enamel inlay
+ * dabs against the bronze.
+ */
+function buildDuckStatue(f: NodeFactory, pos: [number, number, number]): SceneNode {
+  const bronze: MaterialDef = {
+    color: C.duckBronze,
+    roughness: 0.55,
+    metalness: 0.65,
+    texture: "copper-patina",
+    textureScale: [0.8, 0.8],
+    bumpMap: "copper-patina-bump",
+    bumpScale: 0.02,
+  };
+  const bronzeHi = std(C.duckBronzeHi, 0.4, { metalness: 0.85 });
+  const bronzeShade = std(C.duckBronzeShade, 0.95, { flatShading: true });
+  const emerald = std(C.duckHeadEmerald, 0.45, { metalness: 0.55 });
+  const emeraldHi = std(C.duckHeadEmeraldHi, 0.35, { metalness: 0.7 });
+  const ring = std(C.duckNeckRing, 0.55, { metalness: 0.4 });
+  const breast = std(C.duckBreast, 0.6, { metalness: 0.35 });
+  const breastShade = std(C.duckBreastShade, 0.85, { flatShading: true });
+  const bill = std(C.duckBill, 0.45, { metalness: 0.5 });
+  const billTip = std(C.duckBillTip, 0.9, { metalness: 0.05 });
+  const marble: MaterialDef = {
+    color: C.duckPlinth,
+    roughness: 0.5,
+    metalness: 0.1,
+    texture: "marble",
+    textureScale: [1.5, 1.5],
+    bumpMap: "marble-bump",
+    bumpScale: 0.025,
+  };
+  const marbleShade = std(C.duckPlinthShade, 0.95, { flatShading: true });
+  const parts: SceneNode[] = [];
+  // ── Plinth matches the rest of the bestiary marching line.
+  parts.push(
+    f.mesh("Duck Plinth Base", box(0.72, 0.14, 0.72), marble, {
+      position: [0, 0.07, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Duck Plinth Base Shade", box(0.66, 0.04, 0.66), marbleShade, {
+      position: [0, 0.16, 0],
+    }, { receiveShadow: true }),
+    f.mesh("Duck Plinth Shaft", box(0.46, 0.56, 0.46), marble, {
+      position: [0, 0.46, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Duck Plinth Cap", box(0.56, 0.06, 0.56), marble, {
+      position: [0, 0.77, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Duck Plinth Cap Hi", box(0.52, 0.022, 0.52), bronzeHi, {
+      position: [0, 0.812, 0],
+    }, { castShadow: false }),
+  );
+  for (let i = 0; i < 4; i++) {
+    const a = (i / 4) * Math.PI * 2;
+    const fx = Math.cos(a) * 0.235;
+    const fz = Math.sin(a) * 0.235;
+    parts.push(
+      f.mesh(`Duck Flute ${i}`, box(0.04, 0.46, 0.04), marbleShade, {
+        position: [fx, 0.46, fz],
+        rotation: [0, a, 0],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Broad ovoid drake body — low-slung dabbling pose over the plinth cap.
+  const bodyY = 0.98;
+  parts.push(
+    f.mesh("Duck Body", sphere(0.22, 14, 10), bronze, {
+      position: [0, bodyY, 0],
+      scale: [0.90, 0.72, 1.30],
+    }, { castShadow: true, receiveShadow: true }),
+    // Shaded belly seam below the body for cylindrical relief.
+    f.mesh("Duck Belly Seam", sphere(0.20, 12, 8), bronzeShade, {
+      position: [0, bodyY - 0.08, 0],
+      scale: [0.86, 0.35, 1.20],
+    }, { castShadow: false }),
+    // Cream breast panel on the front of the body — soft enamel inlay dab.
+    f.mesh("Duck Breast", sphere(0.15, 10, 8), breast, {
+      position: [0, bodyY - 0.02, 0.18],
+      scale: [0.85, 0.60, 0.65],
+    }, { castShadow: false }),
+    // Shaded breast seam curving under the front for depth.
+    f.mesh("Duck Breast Shade", sphere(0.13, 10, 6), breastShade, {
+      position: [0, bodyY - 0.10, 0.22],
+      scale: [0.85, 0.20, 0.55],
+    }, { castShadow: false }),
+  );
+  // ── Slim curved neck rising to the head.
+  parts.push(
+    f.mesh("Duck Neck", cylinder(0.062, 0.078, 0.16, 10), bronze, {
+      position: [0, bodyY + 0.14, 0.16],
+      rotation: [Math.PI / 5, 0, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    // White neck-ring pip separating the emerald head from the bronze body.
+    f.mesh("Duck Neck Ring", cylinder(0.070, 0.070, 0.028, 12), ring, {
+      position: [0, bodyY + 0.19, 0.20],
+      rotation: [Math.PI / 5, 0, 0],
+    }, { castShadow: false }),
+  );
+  // ── Emerald-green head crown at the top of the neck.
+  const headY = bodyY + 0.28;
+  const headZ = 0.30;
+  parts.push(
+    f.mesh("Duck Head", sphere(0.11, 12, 10), emerald, {
+      position: [0, headY, headZ],
+      scale: [0.85, 0.90, 1.05],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter highlight cap on the crown catching the sun.
+    f.mesh("Duck Head Hi", sphere(0.08, 10, 6), emeraldHi, {
+      position: [0, headY + 0.06, headZ],
+      scale: [0.85, 0.40, 0.85],
+    }, { castShadow: false }),
+    // Tapered dabbling bill projecting forward from the face.
+    f.mesh("Duck Bill", cylinder(0.030, 0.045, 0.12, 10), bill, {
+      position: [0, headY - 0.02, headZ + 0.12],
+      rotation: [Math.PI / 2, 0, 0],
+    }, { castShadow: true }),
+    // Small dark tip pip at the end of the bill.
+    f.mesh("Duck Bill Tip", sphere(0.016, 8, 6), billTip, {
+      position: [0, headY - 0.02, headZ + 0.18],
+    }, { castShadow: false }),
+    // Two glinting eye highlights on the sides of the head.
+    f.mesh("Duck Eye L", sphere(0.012, 8, 6), bronzeHi, {
+      position: [-0.05, headY + 0.02, headZ + 0.05],
+    }, { castShadow: false }),
+    f.mesh("Duck Eye R", sphere(0.012, 8, 6), bronzeHi, {
+      position: [0.05, headY + 0.02, headZ + 0.05],
+    }, { castShadow: false }),
+  );
+  // ── Four short webbed feet anchoring the pose to the plinth cap.
+  for (const sz of [-1, 1]) {
+    for (const sx of [-1, 1]) {
+      const legZ = sz > 0 ? 0.10 : -0.14;
+      parts.push(
+        f.mesh(`Duck Leg ${sx} ${sz}`, cylinder(0.028, 0.032, 0.14, 8), bronze, {
+          position: [sx * 0.075, bodyY - 0.20, legZ],
+        }, { castShadow: true }),
+        // Webbed foot pad — flat splayed cap under the leg.
+        f.mesh(`Duck Foot ${sx} ${sz}`, cylinder(0.058, 0.048, 0.028, 8), bronzeShade, {
+          position: [sx * 0.075, bodyY - 0.29, legZ + 0.028],
+          scale: [1.0, 1.0, 1.35],
+        }, { castShadow: false }),
+      );
+    }
+  }
+  // ── Slim curled drake-tail feather flicked back at the rear of the body.
+  parts.push(
+    f.mesh("Duck Tail Base", cone(0.055, 0.20, 8), bronze, {
+      position: [0, bodyY + 0.06, -0.34],
+      rotation: [-0.35, 0, 0],
+    }, { castShadow: true }),
+    // Slim curled drake curl on top of the tail for iconic silhouette.
+    f.mesh("Duck Tail Curl", cylinder(0.014, 0.018, 0.10, 6), bronze, {
+      position: [0, bodyY + 0.16, -0.40],
+      rotation: [-0.9, 0, 0],
+    }, { castShadow: false }),
+    f.mesh("Duck Tail Curl Tip", sphere(0.018, 6, 5), bronzeHi, {
+      position: [0, bodyY + 0.23, -0.44],
+    }, { castShadow: false }),
+  );
+  // ── Slim engraved plaque tablet on the plinth's south face.
+  parts.push(
+    f.mesh("Duck Plaque", box(0.30, 0.10, 0.018), bronzeHi, {
+      position: [0, 0.50, 0.235],
+    }, { castShadow: false }),
+    f.mesh("Duck Plaque Bead L", sphere(0.012, 8, 6), bronzeHi, {
+      position: [-0.1, 0.50, 0.245],
+    }, { castShadow: false }),
+    f.mesh("Duck Plaque Bead C", sphere(0.012, 8, 6), bronzeHi, {
+      position: [0, 0.50, 0.245],
+    }, { castShadow: false }),
+    f.mesh("Duck Plaque Bead R", sphere(0.012, 8, 6), bronzeHi, {
+      position: [0.1, 0.50, 0.245],
+    }, { castShadow: false }),
+  );
+  return f.group("Duck Statue", parts, { position: pos });
+}
+
+/* ────────────────────── pass 44 — door hinges ────────────────────── */
+
+/**
+ * Forty-fourth-pass house detail — a pair of polished brass Victorian strap
+ * door hinges pinned to the left edge of the front door slab (top hinge
+ * and bottom hinge). Each hinge is a slim rectangular brass back-plate
+ * with a raised barrel-pin knuckle running down its outer edge, three
+ * pintle-cap studs along the knuckle and four corner rivets pinning the
+ * plate to the door slab. Reuses the copper-patina pair tinted toward
+ * warm brass so the polished metal reads as fitted relief.
+ */
+function buildDoorHinges(f: NodeFactory): SceneNode {
+  const brass: MaterialDef = {
+    color: C.doorHingeBrass,
+    roughness: 0.42,
+    metalness: 0.85,
+    texture: "copper-patina",
+    textureScale: [0.4, 0.4],
+    bumpMap: "copper-patina-bump",
+    bumpScale: 0.012,
+  };
+  const brassHi = std(C.doorHingeHi, 0.32, { metalness: 0.92 });
+  const brassShade = std(C.doorHingeShade, 0.85, { metalness: 0.55, flatShading: true });
+  const parts: SceneNode[] = [];
+  const buildOne = (label: string, posArr: [number, number, number]): void => {
+    const px = posArr[0];
+    const py = posArr[1];
+    const pz = posArr[2];
+    // ── Slim rectangular back-plate pinned to the door slab.
+    parts.push(
+      f.mesh(`${label} Plate`, box(0.070, 0.24, 0.010), brass, {
+        position: [px, py, pz],
+      }, { castShadow: false, receiveShadow: true }),
+      // Slim raised highlight strip along the inner edge for relief.
+      f.mesh(`${label} Plate Hi`, box(0.060, 0.22, 0.012), brassHi, {
+        position: [px + 0.006, py, pz + 0.001],
+      }, { castShadow: false }),
+      // Slim darker shaded strip along the outer edge for relief.
+      f.mesh(`${label} Plate Shade`, box(0.020, 0.24, 0.010), brassShade, {
+        position: [px - 0.028, py, pz + 0.002],
+      }, { castShadow: false }),
+    );
+    // ── Raised barrel-pin knuckle running down the outer edge of the plate.
+    parts.push(
+      f.mesh(`${label} Knuckle`, cylinder(0.022, 0.022, 0.24, 12), brass, {
+        position: [px - 0.045, py, pz + 0.010],
+      }, { castShadow: true, receiveShadow: true }),
+      // Slim brighter highlight strip on the barrel catching the porch lamps.
+      f.mesh(`${label} Knuckle Hi`, cylinder(0.024, 0.024, 0.22, 12), brassHi, {
+        position: [px - 0.045, py, pz + 0.014],
+        scale: [1.0, 1.0, 0.4],
+      }, { castShadow: false }),
+    );
+    // ── Three pintle-cap studs along the knuckle at top, mid and bottom.
+    for (let i = 0; i < 3; i++) {
+      const sy = -0.09 + i * 0.09;
+      parts.push(
+        f.mesh(`${label} Pintle ${i}`, sphere(0.020, 8, 6), brassHi, {
+          position: [px - 0.045, py + sy, pz + 0.024],
+          scale: [0.9, 0.9, 0.5],
+        }, { castShadow: false }),
+      );
+    }
+    // ── Four corner rivets pinning the plate to the door slab.
+    for (const ry of [-1, 1]) {
+      for (const rx of [-1, 1]) {
+        parts.push(
+          f.mesh(`${label} Rivet ${rx} ${ry}`, sphere(0.008, 6, 6), brassHi, {
+            position: [px + rx * 0.024, py + ry * 0.10, pz + 0.008],
+          }, { castShadow: false }),
+        );
+      }
+    }
+  };
+  buildOne("Hinge Top", DOOR_HINGE_TOP_POS);
+  buildOne("Hinge Bot", DOOR_HINGE_BOT_POS);
+  return f.group("Door Hinges", parts);
+}
+
+/* ────────────────────── pass 44 — water-lily pond ────────────────────── */
+
+/**
+ * Far-east water-lily pond plane east of the reed marsh. Carries a mossy
+ * peat-mud shore floor surfaced with the existing `peat-moor` colour + bump
+ * pair so the pond edge reads as silty relief, a slim peat-mud west apron
+ * overlapping the reed-marsh east edge so the ground layer has no holes at
+ * the seam, a broad shallow water disc filling most of the plot with a
+ * darker deep-water core and a foam-fringe rim, six drifting lily-pad
+ * rafts, four pink lotus bloom clusters, a small wooden fishing pier on
+ * stout stilt posts with a warm-glow lantern at the outer end, and a slim
+ * bronze leaping koi statue at the pond centre.
+ */
+function buildFarEastWaterLilyPond(f: NodeFactory): SceneNode {
+  return f.group("Far East Water-Lily Pond", [
+    // Water-lily-pond mossy peat-mud ground plane.
+    f.mesh(
+      "WLily Ground",
+      plane(WATER_LILY_POND_W, WATER_LILY_POND_D),
+      std(C.wlilyMud, 0.95, {
+        texture: "peat-moor",
+        textureScale: [3, 3],
+        bumpMap: "peat-moor-bump",
+        bumpScale: 0.06,
+        metalness: 0.04,
+      }),
+      { position: WATER_LILY_POND_POS, rotation: [-Math.PI / 2, 0, 0] },
+      { receiveShadow: true },
+    ),
+    // West apron — overlaps the reed-marsh east edge with a slim peat-mud
+    // strip so the seam reads as a continuous mud-into-mud join with no
+    // holes at the ground layer.
+    f.mesh(
+      "WLily West Apron",
+      plane(3, WATER_LILY_POND_D),
+      std(C.wlilyApronMud, 0.95, {
+        texture: "peat-moor",
+        textureScale: [1, 4],
+        bumpMap: "peat-moor-bump",
+        bumpScale: 0.05,
+      }),
+      {
+        position: [
+          WATER_LILY_POND_POS[0] - WATER_LILY_POND_W / 2 + 1.5,
+          -0.055,
+          WATER_LILY_POND_POS[2],
+        ],
+        rotation: [-Math.PI / 2, 0, 0],
+      },
+      { receiveShadow: true },
+    ),
+    buildWaterLilyPool(f, WLILY_POOL_POS),
+    buildLilyPads(f),
+    buildLotusBlooms(f),
+    buildFishingPier(f, WLILY_PIER_POS),
+    buildLeapingKoi(f, WLILY_KOI_POS),
+  ]);
+}
+
+/**
+ * Broad shallow water disc filling most of the plot with a darker deep-water
+ * core and a foam-fringe rim, plus a scatter of brighter ripple highlight
+ * dabs so the standing pond water reads as translucent surface relief.
+ */
+function buildWaterLilyPool(f: NodeFactory, pos: [number, number, number]): SceneNode {
+  const water: MaterialDef = {
+    color: C.wlilyWater,
+    roughness: 0.22,
+    metalness: 0.25,
+    transparent: true,
+    opacity: 0.85,
+  };
+  const waterDeep: MaterialDef = {
+    color: C.wlilyWaterDeep,
+    roughness: 0.28,
+    metalness: 0.25,
+    transparent: true,
+    opacity: 0.9,
+  };
+  const foam = std(C.wlilyWaterFoam, 0.55, { metalness: 0.1 });
+  const parts: SceneNode[] = [];
+  parts.push(
+    f.mesh("WLily Water", cylinder(WLILY_POOL_R, WLILY_POOL_R, 0.024, 32), water, {
+      position: [0, 0.05, 0],
+    }, { castShadow: false }),
+    f.mesh("WLily Deep Core", cylinder(WLILY_POOL_R * 0.55, WLILY_POOL_R * 0.55, 0.016, 28), waterDeep, {
+      position: [0, 0.058, 0],
+    }, { castShadow: false }),
+  );
+  // Foam-fringe dabs ringing the shoreline of the pond.
+  const dabs = 18;
+  for (let i = 0; i < dabs; i++) {
+    const a = (i / dabs) * Math.PI * 2 + (i % 2) * 0.11;
+    const rr = WLILY_POOL_R + 0.05 + (i % 3) * 0.06;
+    parts.push(
+      f.mesh(`WLily Foam ${i}`, sphere(0.10, 6, 5), foam, {
+        position: [Math.cos(a) * rr, 0.06, Math.sin(a) * rr],
+        scale: [1.0, 0.28, 0.9],
+      }, { castShadow: false }),
+    );
+  }
+  // Scatter of brighter ripple highlight dabs across the water surface.
+  const ripples: [number, number][] = [
+    [-2.0, -1.4],
+    [1.6, -0.8],
+    [-0.4, 2.2],
+    [2.4, 1.6],
+    [-2.4, 1.0],
+    [0.9, -2.4],
+  ];
+  for (let i = 0; i < ripples.length; i++) {
+    const p = ripples[i]!;
+    parts.push(
+      f.mesh(`WLily Ripple ${i}`, cylinder(0.24, 0.24, 0.006, 12), foam, {
+        position: [p[0], 0.068, p[1]],
+      }, { castShadow: false }),
+    );
+  }
+  return f.group("Water-Lily Pool", parts, { position: pos });
+}
+
+/**
+ * Six drifting lily-pad rafts on the water surface — each pad a broad flat
+ * green disc with a brighter crown highlight and a slim shaded notch cut in
+ * the leading edge for iconic silhouette.
+ */
+function buildLilyPads(f: NodeFactory): SceneNode {
+  const pad: MaterialDef = {
+    color: C.wlilyPadGreen,
+    roughness: 0.75,
+    metalness: 0.06,
+    flatShading: true,
+  };
+  const padHi = std(C.wlilyPadGreenHi, 0.6, { flatShading: true });
+  const padShade = std(C.wlilyPadShade, 0.9, { flatShading: true });
+  const parts: SceneNode[] = [];
+  for (let i = 0; i < WLILY_PADS.length; i++) {
+    const p = WLILY_PADS[i]!;
+    parts.push(
+      f.mesh(`WLily Pad ${i}`, cylinder(p.r, p.r, 0.012, 14), pad, {
+        position: [p.x, 0.072, p.z],
+      }, { castShadow: true, receiveShadow: true }),
+      // Slim brighter crown highlight on the pad centre.
+      f.mesh(`WLily Pad Hi ${i}`, cylinder(p.r * 0.6, p.r * 0.6, 0.010, 12), padHi, {
+        position: [p.x, 0.080, p.z],
+      }, { castShadow: false }),
+      // Slim darker notch cut into the leading edge for iconic silhouette.
+      f.mesh(`WLily Pad Notch ${i}`, box(p.r * 0.35, 0.014, p.r * 0.20), padShade, {
+        position: [p.x + p.r * 0.55, 0.070, p.z],
+      }, { castShadow: false }),
+    );
+  }
+  return f.group("Lily Pads", parts);
+}
+
+/**
+ * Four pink lotus bloom clusters rising on slim stems above the central pads
+ * — each cluster a swelling ovoid pink core, a ring of three pale-pink
+ * petal dabs at the crown, a bright yellow stamen pip at the top and a slim
+ * green stem down to the water surface.
+ */
+function buildLotusBlooms(f: NodeFactory): SceneNode {
+  const bloom = std(C.wlilyLotusPink, 0.55, { metalness: 0.08, flatShading: true });
+  const bloomHi = std(C.wlilyLotusPinkHi, 0.45, { flatShading: true });
+  const bloomShade = std(C.wlilyLotusShade, 0.85, { flatShading: true });
+  const stem = std(C.wlilyLotusStem, 0.8, { flatShading: true });
+  const stamen = std(C.wlilyLotusYellow, 0.35, { metalness: 0.2 });
+  const parts: SceneNode[] = [];
+  for (let i = 0; i < WLILY_LOTUS.length; i++) {
+    const p = WLILY_LOTUS[i]!;
+    const x = p[0];
+    const z = p[1];
+    const stemH = 0.30 + (i % 2) * 0.06;
+    const baseY = 0.08;
+    const bloomY = baseY + stemH;
+    parts.push(
+      // Slim green stem rising from the water surface.
+      f.mesh(`Lotus Stem ${i}`, cylinder(0.022, 0.028, stemH, 8), stem, {
+        position: [x, baseY + stemH / 2, z],
+      }, { castShadow: true }),
+      // Bloom cushion — swelling ovoid core at the top of the stem.
+      f.mesh(`Lotus Core ${i}`, sphere(0.11, 12, 10), bloom, {
+        position: [x, bloomY, z],
+        scale: [0.85, 0.55, 0.85],
+      }, { castShadow: true, receiveShadow: true }),
+      // Darker inner cushion for depth.
+      f.mesh(`Lotus Core Shade ${i}`, sphere(0.09, 10, 8), bloomShade, {
+        position: [x, bloomY - 0.02, z],
+        scale: [0.75, 0.35, 0.75],
+      }, { castShadow: false }),
+      // Bright yellow stamen pip at the crown of the bloom.
+      f.mesh(`Lotus Stamen ${i}`, sphere(0.028, 8, 6), stamen, {
+        position: [x, bloomY + 0.06, z],
+      }, { castShadow: false }),
+    );
+    // Ring of three pale-pink petal dabs at the crown of the bloom.
+    for (let p2 = 0; p2 < 3; p2++) {
+      const a = (p2 / 3) * Math.PI * 2 + i * 0.4;
+      parts.push(
+        f.mesh(`Lotus Petal ${i}-${p2}`, sphere(0.06, 8, 6), bloomHi, {
+          position: [
+            x + Math.cos(a) * 0.09,
+            bloomY + 0.02,
+            z + Math.sin(a) * 0.09,
+          ],
+          scale: [0.8, 0.5, 1.4],
+          rotation: [0, a, 0],
+        }, { castShadow: false }),
+      );
+    }
+  }
+  return f.group("Lotus Blooms", parts);
+}
+
+/**
+ * Small wooden fishing pier extending northward from the shore on four stout
+ * stilt posts, with a slim plank deck, two low guard rails and a warm-glow
+ * lantern hanging off the outer end.
+ */
+function buildFishingPier(f: NodeFactory, pos: [number, number, number]): SceneNode {
+  const wood: MaterialDef = {
+    color: C.wlilyPierWood,
+    roughness: 0.85,
+    metalness: 0.02,
+    texture: "wood",
+    textureScale: [1.5, 1.5],
+    flatShading: true,
+  };
+  const woodHi = std(C.wlilyPierWoodHi, 0.72, { flatShading: true });
+  const post = std(C.wlilyPierPost, 0.9, { flatShading: true });
+  const brass = std(C.wlilyPierLampBrass, 0.42, {
+    metalness: 0.85,
+    texture: "copper-patina",
+    textureScale: [0.4, 0.4],
+    bumpMap: "copper-patina-bump",
+    bumpScale: 0.012,
+  });
+  const glow = std(C.wlilyPierLampGlow, 0.3, { metalness: 0.15 });
+  const parts: SceneNode[] = [];
+  const deckL = 2.8;
+  const deckW = 0.9;
+  // ── Four stout stilt posts pressed into the mud floor below the pond.
+  for (let i = 0; i < 4; i++) {
+    const pz = -deckL / 2 + 0.3 + i * ((deckL - 0.6) / 3);
+    for (const sx of [-1, 1]) {
+      parts.push(
+        f.mesh(`Pier Post ${i} ${sx}`, cylinder(0.068, 0.078, 0.75, 8), post, {
+          position: [sx * (deckW / 2 - 0.08), 0.375, pz],
+        }, { castShadow: true, receiveShadow: true }),
+      );
+    }
+  }
+  // ── Slim plank deck across the tops of the stilt posts.
+  parts.push(
+    f.mesh("Pier Deck", box(deckW, 0.08, deckL), wood, {
+      position: [0, 0.78, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter highlight rim along the deck edges for plank relief.
+    f.mesh("Pier Deck Hi", box(deckW * 0.95, 0.02, deckL * 0.98), woodHi, {
+      position: [0, 0.82, 0],
+    }, { castShadow: false }),
+  );
+  // ── Slim raised plank seams running along the deck for board relief.
+  for (let i = 0; i < 3; i++) {
+    parts.push(
+      f.mesh(`Pier Seam ${i}`, box(0.015, 0.006, deckL - 0.05), post, {
+        position: [-deckW / 2 + (i + 1) * (deckW / 4), 0.822, 0],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Two low guard rails on slim posts along the deck sides.
+  for (const sx of [-1, 1]) {
+    parts.push(
+      f.mesh(`Pier Rail ${sx}`, box(0.05, 0.05, deckL - 0.30), wood, {
+        position: [sx * (deckW / 2 - 0.04), 1.05, 0],
+      }, { castShadow: true }),
+    );
+    for (let i = 0; i < 3; i++) {
+      const pz = -deckL / 2 + 0.4 + i * ((deckL - 0.8) / 2);
+      parts.push(
+        f.mesh(`Pier Rail Post ${sx} ${i}`, cylinder(0.020, 0.022, 0.25, 6), wood, {
+          position: [sx * (deckW / 2 - 0.04), 0.94, pz],
+        }, { castShadow: false }),
+      );
+    }
+  }
+  // ── Warm-glow lantern hanging off the outer (north) end of the pier.
+  const lampZ = deckL / 2 - 0.10;
+  parts.push(
+    // Slim swanneck bracket arching out over the deck.
+    f.mesh("Pier Lamp Bracket", cylinder(0.014, 0.014, 0.32, 8), brass, {
+      position: [0, 1.24, lampZ + 0.14],
+      rotation: [0.6, 0, 0],
+    }, { castShadow: false }),
+    // Cage cap on the bracket tip.
+    f.mesh("Pier Lamp Cage", cylinder(0.058, 0.052, 0.12, 8), brass, {
+      position: [0, 1.30, lampZ + 0.28],
+    }, { castShadow: true }),
+    // Warm glow chamber inside the cage.
+    f.mesh("Pier Lamp Glow", sphere(0.044, 10, 8), glow, {
+      position: [0, 1.30, lampZ + 0.28],
+    }, { castShadow: false }),
+    // Slim cap finial on the top of the cage.
+    f.mesh("Pier Lamp Finial", cone(0.028, 0.06, 8), brass, {
+      position: [0, 1.39, lampZ + 0.28],
+    }, { castShadow: false }),
+  );
+  return f.group("Fishing Pier", parts, { position: pos });
+}
+
+/**
+ * Slim bronze leaping koi statue arching out of the water at the pond
+ * centre — a curved crescent body, a tapered head with a small bill-pip
+ * mouth, a fanned tail, four slim fins and a scatter of soft cream enamel
+ * scale dabs across the flank. Reuses the copper-patina pair on the bronze
+ * body so the verdigris reads as crusted relief.
+ */
+function buildLeapingKoi(f: NodeFactory, pos: [number, number, number]): SceneNode {
+  const bronze: MaterialDef = {
+    color: C.wlilyKoiBronze,
+    roughness: 0.55,
+    metalness: 0.65,
+    texture: "copper-patina",
+    textureScale: [0.6, 0.6],
+    bumpMap: "copper-patina-bump",
+    bumpScale: 0.02,
+  };
+  const bronzeHi = std(C.wlilyKoiBronzeHi, 0.4, { metalness: 0.85 });
+  const bronzeShade = std(C.wlilyKoiShade, 0.95, { flatShading: true });
+  const spot = std(C.wlilyKoiSpot, 0.55, { metalness: 0.4 });
+  const parts: SceneNode[] = [];
+  const bodyY = 0.45;
+  // ── Curved crescent body arching out of the water.
+  parts.push(
+    f.mesh("Koi Body", sphere(0.24, 14, 10), bronze, {
+      position: [0, bodyY, 0],
+      scale: [0.55, 0.75, 1.60],
+      rotation: [0.55, 0, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Shaded belly seam curving under the body.
+    f.mesh("Koi Belly Seam", sphere(0.22, 12, 8), bronzeShade, {
+      position: [0, bodyY - 0.10, -0.02],
+      scale: [0.50, 0.30, 1.45],
+      rotation: [0.55, 0, 0],
+    }, { castShadow: false }),
+  );
+  // ── Tapered head with a small bill-pip mouth.
+  const headY = bodyY + 0.30;
+  const headZ = 0.30;
+  parts.push(
+    f.mesh("Koi Head", sphere(0.13, 12, 10), bronze, {
+      position: [0, headY, headZ],
+      scale: [0.65, 0.85, 1.05],
+      rotation: [0.55, 0, 0],
+    }, { castShadow: true }),
+    // Small dark eye highlights on both sides of the head.
+    f.mesh("Koi Eye L", sphere(0.014, 8, 6), bronzeHi, {
+      position: [-0.05, headY, headZ + 0.02],
+    }, { castShadow: false }),
+    f.mesh("Koi Eye R", sphere(0.014, 8, 6), bronzeHi, {
+      position: [0.05, headY, headZ + 0.02],
+    }, { castShadow: false }),
+    // Small dark mouth dab at the front of the head.
+    f.mesh("Koi Mouth", sphere(0.020, 8, 6), bronzeShade, {
+      position: [0, headY - 0.06, headZ + 0.10],
+    }, { castShadow: false }),
+  );
+  // ── Fanned tail sweeping down and behind the body.
+  const tailY = bodyY - 0.22;
+  const tailZ = -0.40;
+  parts.push(
+    f.mesh("Koi Tail Base", cone(0.14, 0.28, 8), bronze, {
+      position: [0, tailY, tailZ],
+      scale: [1.0, 1.0, 0.65],
+      rotation: [-0.7, 0, 0],
+    }, { castShadow: true }),
+    // Two fanned tail lobes flaring off the base.
+    f.mesh("Koi Tail Fan L", box(0.20, 0.010, 0.28), bronze, {
+      position: [-0.06, tailY - 0.14, tailZ - 0.10],
+      rotation: [-0.5, -0.35, 0],
+    }, { castShadow: false }),
+    f.mesh("Koi Tail Fan R", box(0.20, 0.010, 0.28), bronze, {
+      position: [0.06, tailY - 0.14, tailZ - 0.10],
+      rotation: [-0.5, 0.35, 0],
+    }, { castShadow: false }),
+  );
+  // ── Four slim fins — pectoral pair on the sides, dorsal on the top.
+  for (const sx of [-1, 1]) {
+    parts.push(
+      f.mesh(`Koi Pectoral ${sx}`, box(0.14, 0.008, 0.20), bronze, {
+        position: [sx * 0.14, bodyY - 0.06, 0.08],
+        rotation: [0.3, sx * 0.5, 0],
+      }, { castShadow: false }),
+    );
+  }
+  parts.push(
+    f.mesh("Koi Dorsal", box(0.06, 0.16, 0.30), bronze, {
+      position: [0, bodyY + 0.16, -0.02],
+      rotation: [0.55, 0, 0],
+    }, { castShadow: true }),
+    f.mesh("Koi Dorsal Hi", box(0.03, 0.08, 0.24), bronzeHi, {
+      position: [0, bodyY + 0.22, -0.06],
+      rotation: [0.55, 0, 0],
+    }, { castShadow: false }),
+  );
+  // ── Scatter of five soft cream enamel scale dabs across the flank.
+  const scales: [number, number, number][] = [
+    [ 0.08, bodyY + 0.06, -0.10],
+    [-0.10, bodyY + 0.05,  0.02],
+    [ 0.11, bodyY + 0.02,  0.15],
+    [-0.09, bodyY - 0.02, -0.18],
+    [ 0.00, bodyY + 0.09,  0.00],
+  ];
+  for (let i = 0; i < scales.length; i++) {
+    const s = scales[i]!;
+    parts.push(
+      f.mesh(`Koi Scale ${i}`, sphere(0.026, 8, 6), spot, {
+        position: [s[0], s[1], s[2]],
+        scale: [1.0, 0.5, 1.0],
+      }, { castShadow: false }),
+    );
+  }
+  return f.group("Leaping Koi Statue", parts, { position: pos });
+}
+
 /* ───────────────────────── document ───────────────────────── */
 
 /**
@@ -36225,6 +37037,52 @@ function buildMarshCrane(f: NodeFactory, pos: [number, number, number]): SceneNo
  *    tapered horned head and a swept tail, and a short slatted wooden
  *    footbridge across the centre paddy on four stilt posts with a
  *    knotted-rope handrail.
+ *  - Forty-fourth pass — courtyard: a Victorian bronze mallard drake duck
+ *    statue on a fluted marble pedestal, parked on the back-east outside-
+ *    fence lawn east of the squirrel (at x=12.5) so it extends the marching
+ *    line of marble-pedestal bestiary sentinels eastward along the back
+ *    perimeter and ties thematically to the neighbouring far-east reed marsh
+ *    — the drake stands four-square on the plinth cap in an alert dabbling
+ *    pose with a broad ovoid bronze body, a rounded emerald-green head crown
+ *    (with a slim brighter highlight cap for iridescent relief), a slim
+ *    white neck ring, a cream chest breast panel, a slim tapered yellow bill
+ *    with a dark tip pip, two glinting eye highlights, four short webbed
+ *    feet anchoring the pose to the plinth cap and a slim curled drake-tail
+ *    feather flicked back at the rear (the bronze body, legs and tail reuse
+ *    the existing `copper-patina` colour + bump pair so the verdigris reads
+ *    as crusted relief, the emerald head, white ring, cream breast and
+ *    yellow bill read as soft enamel inlay dabs against the bronze, and the
+ *    plinth reuses the existing `marble` colour + bump pair so the stone
+ *    reads with veined relief). House: a pair of polished brass Victorian
+ *    strap door hinges pinned to the left edge of the front door slab (a
+ *    top hinge and a bottom hinge), each a slim rectangular brass back-
+ *    plate with a raised barrel-pin knuckle running down its outer edge,
+ *    three pintle-cap studs along the knuckle and four corner rivets
+ *    pinning the plate to the door slab (companion to the knob, escutcheon,
+ *    pull handle, letter slot, peephole, kickplate, bell pull, knocker,
+ *    number plate, carriage lanterns, address plaque and pine-needle
+ *    wreath). The hinges reuse the existing `copper-patina` colour + bump
+ *    pair tinted toward warm brass (sharing the pass-38 brass palette) so
+ *    the polished metal reads as fitted relief against the door slab.
+ *    Scene: a far-east water-lily pond plane east of the reed marsh — a
+ *    mossy peat-mud ground floor surfaced with the existing `peat-moor`
+ *    colour + bump pair so the pond edge reads as silty relief, a slim
+ *    peat-mud west apron along the reed-marsh east edge so the ground
+ *    layer has no holes at the seam, a broad shallow water disc filling
+ *    most of the plot with a darker deep-water core and a foam-fringe
+ *    rim, six drifting lily-pad rafts (each a broad flat green disc with
+ *    a brighter crown highlight and a slim shaded notch cut in the
+ *    leading edge for iconic silhouette), four pink lotus bloom clusters
+ *    rising on slim stems above central pads (each a swelling ovoid pink
+ *    core with a ring of three pale-pink petal dabs at the crown, a
+ *    bright yellow stamen pip on top and a slim green stem down to the
+ *    water surface), a small wooden fishing pier extending north from the
+ *    shore on four stout stilt posts with a slim plank deck, two low
+ *    guard rails and a warm-glow lantern hanging off the outer end, and a
+ *    slim bronze leaping koi statue arching out of the water at the pond
+ *    centre with a curved crescent body, a tapered head, a fanned tail,
+ *    four slim fins and a scatter of soft cream enamel scale dabs across
+ *    the flank.
  *
  * Trees route around every courtyard prop. Deterministic: every call produces
  * the same ids and randomised positions.
@@ -36347,6 +37205,8 @@ export function buildDollhouseDocument(): DollhouseDocument {
     { x: DOE_STATUE_POS[0], z: DOE_STATUE_POS[2], r: 0.9 },
     // Forty-third-pass keep-out — bronze fawn statue between the doe and the tortoise.
     { x: FAWN_STATUE_POS[0], z: FAWN_STATUE_POS[2], r: 0.9 },
+    // Forty-fourth-pass keep-out — bronze mallard drake duck statue east of the squirrel.
+    { x: DUCK_STATUE_POS[0], z: DUCK_STATUE_POS[2], r: 0.9 },
   ];
   const garden = f.group("Garden", [
     buildLawn(f),
@@ -36431,6 +37291,7 @@ export function buildDollhouseDocument(): DollhouseDocument {
     buildSquirrelStatue(f, SQUIRREL_STATUE_POS),
     buildDoeStatue(f, DOE_STATUE_POS),
     buildFawnStatue(f, FAWN_STATUE_POS),
+    buildDuckStatue(f, DUCK_STATUE_POS),
   ]);
   const meadow = buildBackMeadow(f);
   const orchard = buildSideOrchard(f);
@@ -36470,6 +37331,7 @@ export function buildDollhouseDocument(): DollhouseDocument {
   const feTeaGarden = buildFarEastTeaGarden(f);
   const feZenGarden = buildFarEastZenGarden(f);
   const feReedMarsh = buildFarEastReedMarsh(f);
+  const feWaterLilyPond = buildFarEastWaterLilyPond(f);
   const house = f.group("House", [
     buildFloors(f),
     buildBackWall(f),
@@ -36533,6 +37395,7 @@ export function buildDollhouseDocument(): DollhouseDocument {
     buildDoorPullHandle(f),
     buildDoorEscutcheon(f),
     buildDoorKnob(f),
+    buildDoorHinges(f),
   ]);
   const root: SceneNode = {
     id: "dh-root",
@@ -36579,6 +37442,7 @@ export function buildDollhouseDocument(): DollhouseDocument {
       feTeaGarden,
       feZenGarden,
       feReedMarsh,
+      feWaterLilyPond,
       house,
     ],
   };
