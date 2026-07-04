@@ -22,28 +22,28 @@ import {
  *
  * This module is a snapshot of packages/editor/src/presets/dollhouse.ts with
  * incrementally enhanced meshes — see {@link buildDollhouseDocument}. The
- * latest enhancement (pass 44) extends the back-east outside-fence bestiary
- * line eastward past the squirrel (at x=12.5) with a companion Victorian
- * bronze mallard drake duck statue on a fluted marble pedestal (a broad
- * ovoid bronze body, an emerald head crown with a slim brighter highlight
- * cap, a white neck-ring pip, a cream chest breast panel, a slim tapered
- * yellow bill with a dark tip pip, two glinting eye highlights, four
- * short webbed feet and a slim curled drake-tail feather flicked back at
- * the rear — the drake ties thematically to the neighbouring reed-marsh
- * scene extension), adds a pair of polished brass Victorian strap door
- * hinges to the left edge of the front door slab (a top hinge and a
- * bottom hinge, each a slim rectangular back-plate with a raised
- * barrel-pin knuckle running down its outer edge, three pintle-cap studs
- * along the knuckle and four corner rivets, companion to the knob,
- * escutcheon, pull handle, letter slot, peephole, kickplate, bell pull,
- * knocker and pine-needle wreath) and extends the scene eastward with a
- * far-east water-lily pond ground plane east of the reed marsh carrying
- * a mossy peat-mud ground floor, a broad shallow water disc with a
- * darker deep-water core and a foam-fringe rim, six drifting lily-pad
- * rafts, four pink lotus bloom clusters on slim stems, a small wooden
- * fishing pier on four stout stilt posts with a warm-glow lantern at
- * the outer end and a slim bronze leaping koi statue arching out of
- * the water at the pond centre.
+ * latest enhancement (pass 45) extends the back-west outside-fence bestiary
+ * line westward past the doe (at x=-12.5) with a companion Victorian bronze
+ * pheasant statue on a fluted marble pedestal (a slim rounded rusty-brown
+ * body, an emerald-green head crown, two small crimson face-wattle pads,
+ * a white neck-ring pip, a cream chest breast panel, a slim tapered bronze
+ * bill, two glinting eye highlights, four short bronze legs and a long
+ * sweeping tapered tail plume of two split feathers arcing back off the
+ * rear with three dark barring stripes reading as bronze enamel inlay
+ * against the tail crown), adds a polished brass Victorian threshold sill
+ * plate pinned across the base of the front door slab as a companion trim
+ * strip flush with the porch step (a slim broad brass plate with a raised
+ * highlight rail, three pintle-cap studs along the front edge and four
+ * corner rivets, companion to the kickplate, bell pull, knocker, letter
+ * slot, number plate, peephole, pull handle, escutcheon, knob, hinges,
+ * carriage lanterns, address plaque and pine-needle wreath) and extends
+ * the scene eastward with a far-east cranberry bog ground plane east of
+ * the water-lily pond carrying a peat-toned muddy bog floor, a broad
+ * shallow bog pool with a darker deep-water core and a foam-fringe rim,
+ * six drifting cranberry vine mats, eight red-purple berry clusters
+ * bobbing at the vine tips, a peaked-thatch harvester's shack on stilts
+ * with a glowing front window and a slim long-handled wooden scoop rake
+ * leaning against the shack east wall.
  */
 const W = 7;
 const D = 5;
@@ -2187,6 +2187,86 @@ const WLILY_LOTUS: [number, number][] = [
   [224.5, 144],
 ];
 
+/**
+ * Forty-fifth-pass courtyard prop — a Victorian bronze pheasant statue on a
+ * fluted marble pedestal, parked on the back-west outside-fence lawn west of
+ * the doe (at x=-12.5) so it extends the marching line of marble-pedestal
+ * bestiary sentinels westward along the back perimeter. The pheasant stands
+ * four-square on the plinth cap in an alert cocked-head pose with a slim
+ * rounded rusty-brown body, an emerald-green head crown with a slim brighter
+ * highlight cap, two small crimson face wattle pads flanking the head, a
+ * slim white neck-ring pip, a cream chest breast panel, a slim tapered
+ * bronze bill, two glinting eye highlights, four short bronze legs anchoring
+ * the pose to the plinth cap, and a long sweeping tapered tail plume of two
+ * split tail feathers arcing back off the rear with three dark barring
+ * stripes reading as bronze enamel inlay against the tail crown (the bronze
+ * body, head, legs, bill and tail reuse the existing `copper-patina` colour
+ * + bump pair so the verdigris reads as crusted relief on the cast metal,
+ * the emerald head crown, cream neck ring, cream breast, rusty body and
+ * crimson face wattle read as soft enamel inlay panels against the bronze,
+ * and the plinth reuses the existing `marble` colour + bump pair so the
+ * stone reads with veined relief).
+ */
+const PHEASANT_STATUE_POS: [number, number, number] = [-14.0, 0, -5.5];
+
+/**
+ * Forty-fifth-pass house detail — a polished brass Victorian threshold sill
+ * plate pinned across the base of the front door slab, sitting just below
+ * the brass kickplate as a companion trim strip flush with the porch step.
+ * A slim broad brass sill plate with a slim raised highlight rail running
+ * its length, three small pintle-cap studs along the front edge and four
+ * corner rivets pinning the plate to the door slab (companion to the
+ * kickplate, bell pull, knocker, letter slot, number plate, peephole, pull
+ * handle, escutcheon, knob, hinges, carriage lanterns, address plaque and
+ * pine-needle wreath). The sill plate reuses the existing `copper-patina`
+ * colour + bump pair tinted toward warm brass (sharing the pass-38 brass
+ * palette) so the polished metal reads as fitted relief against the door
+ * slab base.
+ */
+const DOOR_THRESHOLD_POS: [number, number, number] = [0, 0.030, FRONT_Z + WALL_T / 2 + 0.014];
+
+/**
+ * Forty-fifth-pass scene extension — a far-east cranberry bog plane east of
+ * the water-lily pond. Carries a peat-toned muddy bog floor surfaced with the
+ * existing `peat-moor` colour map paired with its bump depth map so the
+ * boggy earth reads as raised relief at glancing sun, a slim peat-mud west
+ * apron overlapping the water-lily pond east edge so the ground layer has
+ * no holes at the seam, a broad shallow bog pool at the plot centre with
+ * a darker deep-water core and a foam-fringe rim, six drifting cranberry
+ * vine mats trailing across the pool surface (each a thin fan of low
+ * ovoid leaves with a brighter crown highlight), eight red-purple berry
+ * clusters bobbing at the vine tips, a peaked-thatch harvester's shack at
+ * the northeast corner on four short stilt posts with a slim wattle wall,
+ * a glowing front window and a pyramidal thatch cap crown, and a slim
+ * long-handled wooden scoop rake leaning against the shack east wall
+ * with a broad toothed scoop head reading as a harvester's berry rake.
+ */
+const CRANBERRY_BOG_POS: [number, number, number] = [244, -0.058, 140];
+const CRANBERRY_BOG_W = 20;
+const CRANBERRY_BOG_D = 20;
+const CRANBERRY_POOL_POS: [number, number, number] = [244, 0, 140];
+const CRANBERRY_POOL_R = 6.0;
+const CRANBERRY_SHACK_POS: [number, number, number] = [249, 0, 134];
+const CRANBERRY_SCOOP_POS: [number, number, number] = [250.3, 0, 135.2];
+const CRANBERRY_VINE_MATS: { x: number; z: number; r: number }[] = [
+  { x: 241.5, z: 138.5, r: 0.70 },
+  { x: 246.5, z: 139.5, r: 0.62 },
+  { x: 243.5, z: 141.0, r: 0.68 },
+  { x: 240.8, z: 142.5, r: 0.58 },
+  { x: 246.8, z: 142.0, r: 0.55 },
+  { x: 244.5, z: 143.8, r: 0.65 },
+];
+const CRANBERRY_BERRIES: [number, number][] = [
+  [241.5, 138.5],
+  [246.5, 139.5],
+  [243.5, 141.0],
+  [242.4, 139.7],
+  [245.6, 141.6],
+  [240.8, 142.5],
+  [246.8, 142.0],
+  [244.5, 143.8],
+];
+
 const C = {
   exteriorPink: "#f1aac4",
   wallPinkLight: "#f7c6d9",
@@ -3860,6 +3940,52 @@ const C = {
   wlilyKoiBronzeHi: "#82a092",
   wlilyKoiSpot: "#efe1c4",
   wlilyKoiShade: "#1c2620",
+  // Forty-fifth-pass palette — a Victorian bronze pheasant statue on a
+  // fluted marble pedestal parked on the back-west outside-fence lawn west
+  // of the doe, a polished brass Victorian threshold sill plate pinned
+  // across the bottom of the front door slab, and a far-east cranberry
+  // bog scene extension east of the water-lily pond with a broad
+  // shallow bog pool, drifting cranberry vine mats, red-purple berry
+  // clusters, a peaked-thatch harvester's shack on stilt posts and a
+  // slim wooden long-handled scoop rake leaning against the shack.
+  pheasantBronze: "#3c4e44",
+  pheasantBronzeHi: "#82a092",
+  pheasantBronzeShade: "#1c2620",
+  pheasantBodyRust: "#8a4a20",
+  pheasantBodyRustHi: "#c47040",
+  pheasantHeadEmerald: "#1e6a4a",
+  pheasantHeadEmeraldHi: "#3aa878",
+  pheasantFaceRed: "#c22a2e",
+  pheasantFaceRedHi: "#f26a5a",
+  pheasantNeckRing: "#f6efe0",
+  pheasantBreast: "#c9a672",
+  pheasantTailBrown: "#8a6a2c",
+  pheasantTailBrownHi: "#c8a04a",
+  pheasantTailBar: "#3a2a14",
+  pheasantPlinth: "#ede2d0",
+  pheasantPlinthShade: "#a89776",
+  doorThresholdBrass: "#e9c072",
+  doorThresholdHi: "#faeaa4",
+  doorThresholdShade: "#8a6a2c",
+  cranberryMud: "#4a3020",
+  cranberryMudHi: "#7a4830",
+  cranberryApronMud: "#5a3826",
+  cranberryWater: "#3a2a2a",
+  cranberryWaterDeep: "#1a0e0e",
+  cranberryWaterFoam: "#e0c8b8",
+  cranberryVineGreen: "#3a5a2c",
+  cranberryVineGreenHi: "#6a8a4a",
+  cranberryVineShade: "#1e2e14",
+  cranberryBerry: "#a4172a",
+  cranberryBerryHi: "#e8425a",
+  cranberryBerryShade: "#5a0a14",
+  cranberryShackWood: "#5a3520",
+  cranberryShackWoodHi: "#8a5a3a",
+  cranberryShackThatch: "#8a6a3a",
+  cranberryShackThatchHi: "#c89a5a",
+  cranberryShackGlow: "#ffcf76",
+  cranberryScoopWood: "#7a5230",
+  cranberryScoopTeeth: "#c8a06a",
 } as const;
 
 const std = (color: string, roughness = 0.7, extra: Partial<MaterialDef> = {}): MaterialDef => ({
@@ -35978,6 +36104,618 @@ function buildLeapingKoi(f: NodeFactory, pos: [number, number, number]): SceneNo
   return f.group("Leaping Koi Statue", parts, { position: pos });
 }
 
+/* ────────────────────── pass 45 — pheasant statue ────────────────────── */
+
+/**
+ * Forty-fifth-pass courtyard prop — a Victorian bronze pheasant statue on a
+ * fluted marble pedestal, parked on the back-west outside-fence lawn west of
+ * the doe (at x=-12.5) so it extends the marching line of marble-pedestal
+ * bestiary sentinels westward along the back perimeter. The pheasant stands
+ * four-square on the plinth cap in an alert cocked-head pose with a slim
+ * rounded rusty-brown body, an emerald-green head crown, two small crimson
+ * face-wattle pads flanking the head, a slim white neck-ring pip, a cream
+ * chest breast panel, a slim tapered bronze bill, two glinting eye
+ * highlights, four short bronze legs anchoring the pose to the plinth cap,
+ * and a long sweeping tapered tail plume of two split feathers arcing back
+ * off the rear with three dark barring stripes reading as bronze enamel
+ * inlay against the tail crown. Reuses the copper-patina pair on the bronze
+ * hardware so the verdigris reads as crusted relief, the rust body, emerald
+ * head crown, cream neck ring, cream breast and crimson face wattle read as
+ * soft enamel inlay panels against the bronze, and the plinth reuses the
+ * marble colour + bump pair for veined stone relief.
+ */
+function buildPheasantStatue(f: NodeFactory, pos: [number, number, number]): SceneNode {
+  const bronze: MaterialDef = {
+    color: C.pheasantBronze,
+    roughness: 0.55,
+    metalness: 0.65,
+    texture: "copper-patina",
+    textureScale: [0.8, 0.8],
+    bumpMap: "copper-patina-bump",
+    bumpScale: 0.02,
+  };
+  const bronzeHi = std(C.pheasantBronzeHi, 0.4, { metalness: 0.85 });
+  const bronzeShade = std(C.pheasantBronzeShade, 0.95, { flatShading: true });
+  const rust = std(C.pheasantBodyRust, 0.6, { metalness: 0.35 });
+  const rustHi = std(C.pheasantBodyRustHi, 0.5, { metalness: 0.45 });
+  const emerald = std(C.pheasantHeadEmerald, 0.45, { metalness: 0.55 });
+  const emeraldHi = std(C.pheasantHeadEmeraldHi, 0.35, { metalness: 0.7 });
+  const faceRed = std(C.pheasantFaceRed, 0.45, { metalness: 0.35 });
+  const faceRedHi = std(C.pheasantFaceRedHi, 0.35, { metalness: 0.45 });
+  const ring = std(C.pheasantNeckRing, 0.55, { metalness: 0.4 });
+  const breast = std(C.pheasantBreast, 0.6, { metalness: 0.35 });
+  const tailBrown = std(C.pheasantTailBrown, 0.65, { metalness: 0.4 });
+  const tailBrownHi = std(C.pheasantTailBrownHi, 0.5, { metalness: 0.5 });
+  const tailBar = std(C.pheasantTailBar, 0.9, { flatShading: true });
+  const marble: MaterialDef = {
+    color: C.pheasantPlinth,
+    roughness: 0.5,
+    metalness: 0.1,
+    texture: "marble",
+    textureScale: [1.5, 1.5],
+    bumpMap: "marble-bump",
+    bumpScale: 0.025,
+  };
+  const marbleShade = std(C.pheasantPlinthShade, 0.95, { flatShading: true });
+  const parts: SceneNode[] = [];
+  // ── Fluted marble plinth — matches the rest of the bestiary marching line.
+  parts.push(
+    f.mesh("Pheasant Plinth Base", box(0.72, 0.14, 0.72), marble, {
+      position: [0, 0.07, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Pheasant Plinth Base Shade", box(0.66, 0.04, 0.66), marbleShade, {
+      position: [0, 0.16, 0],
+    }, { receiveShadow: true }),
+    f.mesh("Pheasant Plinth Shaft", box(0.46, 0.56, 0.46), marble, {
+      position: [0, 0.46, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Pheasant Plinth Cap", box(0.56, 0.06, 0.56), marble, {
+      position: [0, 0.77, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Pheasant Plinth Cap Hi", box(0.52, 0.022, 0.52), bronzeHi, {
+      position: [0, 0.812, 0],
+    }, { castShadow: false }),
+  );
+  for (let i = 0; i < 4; i++) {
+    const a = (i / 4) * Math.PI * 2;
+    const fx = Math.cos(a) * 0.235;
+    const fz = Math.sin(a) * 0.235;
+    parts.push(
+      f.mesh(`Pheasant Flute ${i}`, box(0.04, 0.46, 0.04), marbleShade, {
+        position: [fx, 0.46, fz],
+        rotation: [0, a, 0],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Slim rounded rusty-brown body — bronze shell with soft rust inlay.
+  const bodyY = 0.99;
+  parts.push(
+    f.mesh("Pheasant Body", sphere(0.22, 14, 10), bronze, {
+      position: [0, bodyY, 0],
+      scale: [0.82, 0.72, 1.30],
+    }, { castShadow: true, receiveShadow: true }),
+    // Rust inlay panel across the flanks and back for warm body colour.
+    f.mesh("Pheasant Body Rust", sphere(0.20, 12, 8), rust, {
+      position: [0, bodyY + 0.02, 0],
+      scale: [0.86, 0.70, 1.24],
+    }, { castShadow: false }),
+    // Brighter rust highlight strip across the back crown.
+    f.mesh("Pheasant Body Rust Hi", sphere(0.18, 10, 8), rustHi, {
+      position: [0, bodyY + 0.10, 0],
+      scale: [0.75, 0.35, 1.10],
+    }, { castShadow: false }),
+    // Shaded belly seam below the body for cylindrical relief.
+    f.mesh("Pheasant Belly Seam", sphere(0.20, 12, 8), bronzeShade, {
+      position: [0, bodyY - 0.10, 0],
+      scale: [0.80, 0.30, 1.20],
+    }, { castShadow: false }),
+    // Cream breast panel on the front of the body — soft enamel inlay dab.
+    f.mesh("Pheasant Breast", sphere(0.14, 10, 8), breast, {
+      position: [0, bodyY - 0.02, 0.20],
+      scale: [0.80, 0.60, 0.65],
+    }, { castShadow: false }),
+  );
+  // ── Slim curved neck rising forward to the head.
+  parts.push(
+    f.mesh("Pheasant Neck", cylinder(0.058, 0.070, 0.16, 10), bronze, {
+      position: [0, bodyY + 0.14, 0.18],
+      rotation: [Math.PI / 5, 0, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    // White neck-ring pip separating the emerald head from the rust body.
+    f.mesh("Pheasant Neck Ring", cylinder(0.066, 0.066, 0.028, 12), ring, {
+      position: [0, bodyY + 0.19, 0.22],
+      rotation: [Math.PI / 5, 0, 0],
+    }, { castShadow: false }),
+  );
+  // ── Emerald-green head crown at the top of the neck.
+  const headY = bodyY + 0.28;
+  const headZ = 0.32;
+  parts.push(
+    f.mesh("Pheasant Head", sphere(0.10, 12, 10), emerald, {
+      position: [0, headY, headZ],
+      scale: [0.80, 0.92, 1.05],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter highlight cap on the head crown for cocked-head relief.
+    f.mesh("Pheasant Head Hi", sphere(0.075, 10, 6), emeraldHi, {
+      position: [0, headY + 0.06, headZ],
+      scale: [0.85, 0.40, 0.85],
+    }, { castShadow: false }),
+    // Slim tapered bronze bill projecting forward from the face.
+    f.mesh("Pheasant Bill", cone(0.026, 0.11, 8), bronze, {
+      position: [0, headY - 0.02, headZ + 0.11],
+      rotation: [Math.PI / 2, 0, 0],
+    }, { castShadow: true }),
+    // Two glinting eye highlights on the sides of the head.
+    f.mesh("Pheasant Eye L", sphere(0.011, 8, 6), bronzeHi, {
+      position: [-0.045, headY + 0.02, headZ + 0.04],
+    }, { castShadow: false }),
+    f.mesh("Pheasant Eye R", sphere(0.011, 8, 6), bronzeHi, {
+      position: [0.045, headY + 0.02, headZ + 0.04],
+    }, { castShadow: false }),
+    // Two crimson face-wattle pads flanking the head as soft enamel inlay.
+    f.mesh("Pheasant Wattle L", sphere(0.028, 8, 6), faceRed, {
+      position: [-0.06, headY - 0.02, headZ + 0.04],
+      scale: [0.65, 0.55, 0.85],
+    }, { castShadow: false }),
+    f.mesh("Pheasant Wattle R", sphere(0.028, 8, 6), faceRed, {
+      position: [0.06, headY - 0.02, headZ + 0.04],
+      scale: [0.65, 0.55, 0.85],
+    }, { castShadow: false }),
+    // Brighter crimson highlight dabs on the wattles for enamel relief.
+    f.mesh("Pheasant Wattle L Hi", sphere(0.018, 6, 6), faceRedHi, {
+      position: [-0.065, headY - 0.005, headZ + 0.055],
+      scale: [0.55, 0.4, 0.5],
+    }, { castShadow: false }),
+    f.mesh("Pheasant Wattle R Hi", sphere(0.018, 6, 6), faceRedHi, {
+      position: [0.065, headY - 0.005, headZ + 0.055],
+      scale: [0.55, 0.4, 0.5],
+    }, { castShadow: false }),
+  );
+  // ── Four short bronze legs anchoring the pose to the plinth cap.
+  for (const sz of [-1, 1]) {
+    for (const sx of [-1, 1]) {
+      const legZ = sz > 0 ? 0.10 : -0.14;
+      parts.push(
+        f.mesh(`Pheasant Leg ${sx} ${sz}`, cylinder(0.024, 0.028, 0.16, 8), bronze, {
+          position: [sx * 0.07, bodyY - 0.22, legZ],
+        }, { castShadow: true }),
+        // Slim splayed foot pad under each leg for spread-toe relief.
+        f.mesh(`Pheasant Foot ${sx} ${sz}`, cylinder(0.036, 0.030, 0.020, 6), bronzeShade, {
+          position: [sx * 0.07, bodyY - 0.31, legZ + 0.012],
+          scale: [1.0, 1.0, 1.4],
+        }, { castShadow: false }),
+      );
+    }
+  }
+  // ── Long sweeping tapered tail plume — two split feathers arcing back off
+  //    the rear of the body with three dark barring stripes reading as bronze
+  //    enamel inlay against the tail crown.
+  for (const sx of [-1, 1]) {
+    parts.push(
+      f.mesh(`Pheasant Tail Feather ${sx}`, cone(0.06, 0.62, 6), tailBrown, {
+        position: [sx * 0.045, bodyY + 0.02, -0.52],
+        rotation: [-0.65, sx * 0.10, 0],
+      }, { castShadow: true, receiveShadow: true }),
+      // Slim brighter highlight along the feather crown for plume relief.
+      f.mesh(`Pheasant Tail Feather Hi ${sx}`, box(0.030, 0.010, 0.56), tailBrownHi, {
+        position: [sx * 0.045, bodyY + 0.14, -0.52],
+        rotation: [-0.65, sx * 0.10, 0],
+      }, { castShadow: false }),
+    );
+    // Three dark barring stripes along each feather for iconic silhouette.
+    for (let b = 0; b < 3; b++) {
+      const off = -0.30 - b * 0.12;
+      parts.push(
+        f.mesh(`Pheasant Tail Bar ${sx}-${b}`, box(0.058, 0.006, 0.020), tailBar, {
+          position: [
+            sx * 0.045 + Math.sin(-0.65) * off * 0,
+            bodyY + 0.02 + Math.sin(0.65) * off,
+            -0.52 + Math.cos(0.65) * off,
+          ],
+          rotation: [-0.65, sx * 0.10, 0],
+        }, { castShadow: false }),
+      );
+    }
+  }
+  // ── Slim engraved plaque tablet on the plinth's south face.
+  parts.push(
+    f.mesh("Pheasant Plaque", box(0.30, 0.10, 0.018), bronzeHi, {
+      position: [0, 0.50, 0.235],
+    }, { castShadow: false }),
+    f.mesh("Pheasant Plaque Bead L", sphere(0.012, 8, 6), bronzeHi, {
+      position: [-0.1, 0.50, 0.245],
+    }, { castShadow: false }),
+    f.mesh("Pheasant Plaque Bead C", sphere(0.012, 8, 6), bronzeHi, {
+      position: [0, 0.50, 0.245],
+    }, { castShadow: false }),
+    f.mesh("Pheasant Plaque Bead R", sphere(0.012, 8, 6), bronzeHi, {
+      position: [0.1, 0.50, 0.245],
+    }, { castShadow: false }),
+  );
+  return f.group("Pheasant Statue", parts, { position: pos });
+}
+
+/* ────────────────────── pass 45 — door threshold sill ────────────────────── */
+
+/**
+ * Forty-fifth-pass house detail — a polished brass Victorian threshold sill
+ * plate pinned across the base of the front door slab, sitting just below
+ * the brass kickplate as a companion trim strip flush with the porch step.
+ * A slim broad brass sill plate with a slim raised highlight rail running
+ * its length, three small pintle-cap studs along the front edge and four
+ * corner rivets pinning the plate to the door slab. Reuses the copper-
+ * patina pair tinted toward warm brass so the polished metal reads as
+ * fitted relief against the door slab base.
+ */
+function buildDoorThresholdSill(f: NodeFactory): SceneNode {
+  const brass: MaterialDef = {
+    color: C.doorThresholdBrass,
+    roughness: 0.42,
+    metalness: 0.85,
+    texture: "copper-patina",
+    textureScale: [0.4, 0.4],
+    bumpMap: "copper-patina-bump",
+    bumpScale: 0.012,
+  };
+  const brassHi = std(C.doorThresholdHi, 0.32, { metalness: 0.92 });
+  const brassShade = std(C.doorThresholdShade, 0.85, { metalness: 0.55, flatShading: true });
+  const parts: SceneNode[] = [];
+  const px = DOOR_THRESHOLD_POS[0];
+  const py = DOOR_THRESHOLD_POS[1];
+  const pz = DOOR_THRESHOLD_POS[2];
+  const plateW = 0.92;
+  const plateH = 0.06;
+  // ── Slim broad brass sill plate flush with the door base.
+  parts.push(
+    f.mesh("Door Threshold Plate", box(plateW, plateH, 0.014), brass, {
+      position: [px, py, pz],
+    }, { castShadow: false, receiveShadow: true }),
+    // Slim brighter highlight rail running along the plate crown.
+    f.mesh("Door Threshold Hi", box(plateW - 0.06, 0.014, 0.016), brassHi, {
+      position: [px, py + plateH / 2 - 0.014, pz + 0.001],
+    }, { castShadow: false }),
+    // Slim darker shaded rail running along the plate base.
+    f.mesh("Door Threshold Shade", box(plateW - 0.06, 0.010, 0.016), brassShade, {
+      position: [px, py - plateH / 2 + 0.010, pz + 0.001],
+    }, { castShadow: false }),
+  );
+  // Three small pintle-cap studs along the front edge of the plate crown.
+  for (let i = -1; i <= 1; i++) {
+    parts.push(
+      f.mesh(`Threshold Pintle ${i}`, sphere(0.012, 8, 6), brassHi, {
+        position: [px + i * 0.20, py + plateH / 2 - 0.010, pz + 0.014],
+        scale: [1.0, 1.0, 0.5],
+      }, { castShadow: false }),
+    );
+  }
+  // Four corner rivets pinning the sill plate to the door slab.
+  for (const sx of [-1, 1]) {
+    for (const sy of [-1, 1]) {
+      parts.push(
+        f.mesh(`Threshold Rivet ${sx} ${sy}`, sphere(0.010, 8, 6), brassHi, {
+          position: [
+            px + sx * (plateW / 2 - 0.04),
+            py + sy * (plateH / 2 - 0.014),
+            pz + 0.008,
+          ],
+        }, { castShadow: false }),
+      );
+    }
+  }
+  return f.group("Door Threshold Sill", parts);
+}
+
+/* ────────────────────── pass 45 — cranberry bog ────────────────────── */
+
+/**
+ * Far-east cranberry bog plane east of the water-lily pond. Carries a peat-
+ * toned muddy bog floor, a slim peat-mud west apron overlapping the water-
+ * lily pond east edge so the ground layer has no holes at the seam, a broad
+ * shallow bog pool at the plot centre with a darker deep-water core and a
+ * foam-fringe rim, six drifting cranberry vine mats trailing across the
+ * pool surface, eight red-purple berry clusters bobbing at the vine tips,
+ * a peaked-thatch harvester's shack at the northeast corner on four short
+ * stilt posts with a glowing front window, and a slim long-handled wooden
+ * scoop rake leaning against the shack east wall.
+ */
+function buildFarEastCranberryBog(f: NodeFactory): SceneNode {
+  return f.group("Far East Cranberry Bog", [
+    // Cranberry-bog peat-toned muddy ground plane.
+    f.mesh(
+      "Cranberry Ground",
+      plane(CRANBERRY_BOG_W, CRANBERRY_BOG_D),
+      std(C.cranberryMud, 0.95, {
+        texture: "peat-moor",
+        textureScale: [3, 3],
+        bumpMap: "peat-moor-bump",
+        bumpScale: 0.06,
+        metalness: 0.04,
+      }),
+      { position: CRANBERRY_BOG_POS, rotation: [-Math.PI / 2, 0, 0] },
+      { receiveShadow: true },
+    ),
+    // West apron — overlaps the water-lily pond east edge with a slim peat-
+    // mud strip so the seam reads as a continuous mud-into-mud join with no
+    // holes at the ground layer.
+    f.mesh(
+      "Cranberry West Apron",
+      plane(3, CRANBERRY_BOG_D),
+      std(C.cranberryApronMud, 0.95, {
+        texture: "peat-moor",
+        textureScale: [1, 4],
+        bumpMap: "peat-moor-bump",
+        bumpScale: 0.05,
+      }),
+      {
+        position: [
+          CRANBERRY_BOG_POS[0] - CRANBERRY_BOG_W / 2 + 1.5,
+          -0.055,
+          CRANBERRY_BOG_POS[2],
+        ],
+        rotation: [-Math.PI / 2, 0, 0],
+      },
+      { receiveShadow: true },
+    ),
+    buildCranberryPool(f, CRANBERRY_POOL_POS),
+    buildCranberryVineMats(f),
+    buildCranberryBerries(f),
+    buildCranberryShack(f, CRANBERRY_SHACK_POS),
+    buildCranberryScoop(f, CRANBERRY_SCOOP_POS),
+  ]);
+}
+
+/**
+ * Broad shallow bog pool at the plot centre — a translucent dark water disc
+ * with a darker deep-water core and a foam-fringe rim of rimmed silt dabs.
+ */
+function buildCranberryPool(f: NodeFactory, pos: [number, number, number]): SceneNode {
+  const water: MaterialDef = {
+    color: C.cranberryWater,
+    roughness: 0.28,
+    metalness: 0.2,
+    transparent: true,
+    opacity: 0.88,
+  };
+  const waterDeep: MaterialDef = {
+    color: C.cranberryWaterDeep,
+    roughness: 0.32,
+    metalness: 0.2,
+    transparent: true,
+    opacity: 0.92,
+  };
+  const foam = std(C.cranberryWaterFoam, 0.6, { metalness: 0.08 });
+  const parts: SceneNode[] = [];
+  parts.push(
+    f.mesh("Cranberry Water", cylinder(CRANBERRY_POOL_R, CRANBERRY_POOL_R, 0.024, 32), water, {
+      position: [0, 0.05, 0],
+    }, { castShadow: false }),
+    f.mesh("Cranberry Deep Core", cylinder(CRANBERRY_POOL_R * 0.5, CRANBERRY_POOL_R * 0.5, 0.016, 28), waterDeep, {
+      position: [0, 0.058, 0],
+    }, { castShadow: false }),
+  );
+  // Foam-fringe silt dabs ringing the shoreline of the bog pool.
+  const dabs = 18;
+  for (let i = 0; i < dabs; i++) {
+    const a = (i / dabs) * Math.PI * 2 + (i % 2) * 0.11;
+    const rr = CRANBERRY_POOL_R + 0.05 + (i % 3) * 0.06;
+    parts.push(
+      f.mesh(`Cranberry Foam ${i}`, sphere(0.10, 6, 5), foam, {
+        position: [Math.cos(a) * rr, 0.06, Math.sin(a) * rr],
+        scale: [1.0, 0.28, 0.9],
+      }, { castShadow: false }),
+    );
+  }
+  return f.group("Cranberry Pool", parts, { position: pos });
+}
+
+/**
+ * Six drifting cranberry vine mats trailing across the pool surface — each
+ * mat a thin fan of low ovoid leaves with a brighter crown highlight and a
+ * darker shaded underside so the leaf raft reads as flat plant relief on
+ * the water.
+ */
+function buildCranberryVineMats(f: NodeFactory): SceneNode {
+  const leaf: MaterialDef = {
+    color: C.cranberryVineGreen,
+    roughness: 0.78,
+    metalness: 0.05,
+    flatShading: true,
+  };
+  const leafHi = std(C.cranberryVineGreenHi, 0.6, { flatShading: true });
+  const leafShade = std(C.cranberryVineShade, 0.9, { flatShading: true });
+  const parts: SceneNode[] = [];
+  for (let i = 0; i < CRANBERRY_VINE_MATS.length; i++) {
+    const m = CRANBERRY_VINE_MATS[i]!;
+    parts.push(
+      f.mesh(`Cranberry Mat ${i}`, cylinder(m.r, m.r, 0.010, 12), leaf, {
+        position: [m.x, 0.072, m.z],
+      }, { castShadow: true, receiveShadow: true }),
+      // Slim brighter crown highlight on the mat centre for leaf relief.
+      f.mesh(`Cranberry Mat Hi ${i}`, cylinder(m.r * 0.6, m.r * 0.6, 0.010, 10), leafHi, {
+        position: [m.x, 0.080, m.z],
+      }, { castShadow: false }),
+      // Slim shaded fringe dabs around the perimeter for leaf-raft edging.
+      f.mesh(`Cranberry Mat Fringe ${i}`, cylinder(m.r * 1.05, m.r * 1.05, 0.006, 10), leafShade, {
+        position: [m.x, 0.066, m.z],
+      }, { castShadow: false }),
+    );
+  }
+  return f.group("Cranberry Vine Mats", parts);
+}
+
+/**
+ * Eight red-purple berry clusters bobbing at the vine mat tips — each cluster
+ * a tight trio of small bulbous crimson berries with a brighter highlight
+ * dab and a darker shaded seam reading as ripe cranberries against the mat.
+ */
+function buildCranberryBerries(f: NodeFactory): SceneNode {
+  const berry = std(C.cranberryBerry, 0.5, { metalness: 0.15 });
+  const berryHi = std(C.cranberryBerryHi, 0.4, { metalness: 0.25 });
+  const berryShade = std(C.cranberryBerryShade, 0.85, { flatShading: true });
+  const parts: SceneNode[] = [];
+  for (let i = 0; i < CRANBERRY_BERRIES.length; i++) {
+    const p = CRANBERRY_BERRIES[i]!;
+    const x = p[0];
+    const z = p[1];
+    // Trio of three bulbous berries at each cluster point.
+    for (let k = 0; k < 3; k++) {
+      const a = (k / 3) * Math.PI * 2 + i * 0.4;
+      const dx = Math.cos(a) * 0.06;
+      const dz = Math.sin(a) * 0.06;
+      parts.push(
+        f.mesh(`Cranberry Berry ${i}-${k}`, sphere(0.036, 8, 6), berry, {
+          position: [x + dx, 0.10, z + dz],
+        }, { castShadow: true, receiveShadow: true }),
+        // Slim brighter highlight dab on the berry crown.
+        f.mesh(`Cranberry Berry Hi ${i}-${k}`, sphere(0.020, 6, 5), berryHi, {
+          position: [x + dx, 0.12, z + dz],
+          scale: [1.0, 0.6, 1.0],
+        }, { castShadow: false }),
+        // Slim shaded seam at the berry base for cluster relief.
+        f.mesh(`Cranberry Berry Shade ${i}-${k}`, sphere(0.024, 6, 5), berryShade, {
+          position: [x + dx, 0.088, z + dz],
+          scale: [0.9, 0.4, 0.9],
+        }, { castShadow: false }),
+      );
+    }
+  }
+  return f.group("Cranberry Berries", parts);
+}
+
+/**
+ * Peaked-thatch harvester's shack at the northeast corner of the bog on four
+ * short stilt posts with a slim wattle wall, a glowing front window and a
+ * pyramidal thatch cap crown.
+ */
+function buildCranberryShack(f: NodeFactory, pos: [number, number, number]): SceneNode {
+  const wall: MaterialDef = {
+    color: C.cranberryShackWood,
+    roughness: 0.85,
+    metalness: 0.02,
+    texture: "wood",
+    textureScale: [1.2, 1.2],
+    flatShading: true,
+  };
+  const wallHi = std(C.cranberryShackWoodHi, 0.7, { flatShading: true });
+  const thatch = std(C.cranberryShackThatch, 0.9, { flatShading: true });
+  const thatchHi = std(C.cranberryShackThatchHi, 0.72, { flatShading: true });
+  const post = std(C.cranberryShackWood, 0.9, { flatShading: true });
+  const glow = std(C.cranberryShackGlow, 0.32, { metalness: 0.15 });
+  const parts: SceneNode[] = [];
+  // ── Four stilt posts pressed into the mud below the cabin floor.
+  for (const sx of [-1, 1]) {
+    for (const sz of [-1, 1]) {
+      parts.push(
+        f.mesh(`Shack Post ${sx} ${sz}`, cylinder(0.06, 0.07, 1.05, 8), post, {
+          position: [sx * 0.55, 0.53, sz * 0.55],
+        }, { castShadow: true, receiveShadow: true }),
+      );
+    }
+  }
+  // ── Cabin floor slab across the stilts.
+  parts.push(
+    f.mesh("Shack Floor", box(1.36, 0.06, 1.36), post, {
+      position: [0, 1.06, 0],
+    }, { castShadow: true, receiveShadow: true }),
+  );
+  // ── Four wattle walls above the floor.
+  parts.push(
+    f.mesh("Shack Front Wall", box(1.30, 0.90, 0.05), wall, {
+      position: [0, 1.54, 0.65],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Shack Back Wall", box(1.30, 0.90, 0.05), wall, {
+      position: [0, 1.54, -0.65],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Shack Left Wall", box(0.05, 0.90, 1.30), wall, {
+      position: [-0.65, 1.54, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Shack Right Wall", box(0.05, 0.90, 1.30), wall, {
+      position: [0.65, 1.54, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim highlight cap along the top of each wall for eave relief.
+    f.mesh("Shack Eave Hi F", box(1.32, 0.03, 0.06), wallHi, {
+      position: [0, 1.97, 0.66],
+    }, { castShadow: false }),
+    f.mesh("Shack Eave Hi B", box(1.32, 0.03, 0.06), wallHi, {
+      position: [0, 1.97, -0.66],
+    }, { castShadow: false }),
+  );
+  // ── Glowing front observation window.
+  parts.push(
+    f.mesh("Shack Window", box(0.44, 0.32, 0.02), glow, {
+      position: [0, 1.60, 0.685],
+    }, { castShadow: false }),
+    f.mesh("Shack Window Trim T", box(0.48, 0.03, 0.03), wallHi, {
+      position: [0, 1.78, 0.69],
+    }, { castShadow: false }),
+    f.mesh("Shack Window Trim B", box(0.48, 0.03, 0.03), wallHi, {
+      position: [0, 1.42, 0.69],
+    }, { castShadow: false }),
+  );
+  // ── Peaked pyramidal thatch cap crown — four sloped panels forming an apex.
+  const capH = 0.85;
+  const capY = 1.99 + capH / 2;
+  parts.push(
+    f.mesh("Shack Thatch Cap", cone(1.05, capH, 4), thatch, {
+      position: [0, capY, 0],
+      rotation: [0, Math.PI / 4, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter ridge highlight at the apex of the cap.
+    f.mesh("Shack Thatch Ridge Hi", cone(0.30, capH * 0.4, 4), thatchHi, {
+      position: [0, capY + capH * 0.30, 0],
+      rotation: [0, Math.PI / 4, 0],
+    }, { castShadow: false }),
+  );
+  return f.group("Cranberry Shack", parts, { position: pos });
+}
+
+/**
+ * Slim long-handled wooden scoop rake leaning against the shack east wall —
+ * a slim long wooden handle rising diagonally to a broad toothed scoop head
+ * at the base reading as a berry harvester's rake with a row of raised
+ * teeth along the scoop lip.
+ */
+function buildCranberryScoop(f: NodeFactory, pos: [number, number, number]): SceneNode {
+  const wood: MaterialDef = {
+    color: C.cranberryScoopWood,
+    roughness: 0.85,
+    metalness: 0.02,
+    texture: "wood",
+    textureScale: [1.0, 1.0],
+    flatShading: true,
+  };
+  const teeth = std(C.cranberryScoopTeeth, 0.72, { flatShading: true });
+  const parts: SceneNode[] = [];
+  // ── Long wooden handle rising diagonally with a slight lean.
+  parts.push(
+    f.mesh("Scoop Handle", cylinder(0.024, 0.024, 1.40, 8), wood, {
+      position: [0, 0.72, 0],
+      rotation: [0.28, 0, 0.12],
+    }, { castShadow: true, receiveShadow: true }),
+    // Broad scoop head at the base of the handle.
+    f.mesh("Scoop Head", box(0.30, 0.10, 0.24), wood, {
+      position: [-0.08, 0.10, 0.06],
+      rotation: [0.28, 0, 0.12],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim shaded scoop belly for depth relief on the head.
+    f.mesh("Scoop Head Belly", box(0.26, 0.04, 0.22), teeth, {
+      position: [-0.08, 0.13, 0.06],
+      rotation: [0.28, 0, 0.12],
+    }, { castShadow: false }),
+  );
+  // Row of six raised teeth along the scoop lip.
+  for (let i = 0; i < 6; i++) {
+    const tx = -0.20 + i * 0.05;
+    parts.push(
+      f.mesh(`Scoop Tooth ${i}`, cone(0.014, 0.06, 6), teeth, {
+        position: [tx - 0.08, 0.07, 0.18],
+        rotation: [-1.30, 0, 0.12],
+      }, { castShadow: false }),
+    );
+  }
+  return f.group("Cranberry Scoop", parts, { position: pos });
+}
+
 /* ───────────────────────── document ───────────────────────── */
 
 /**
@@ -37207,6 +37945,8 @@ export function buildDollhouseDocument(): DollhouseDocument {
     { x: FAWN_STATUE_POS[0], z: FAWN_STATUE_POS[2], r: 0.9 },
     // Forty-fourth-pass keep-out — bronze mallard drake duck statue east of the squirrel.
     { x: DUCK_STATUE_POS[0], z: DUCK_STATUE_POS[2], r: 0.9 },
+    // Forty-fifth-pass keep-out — bronze pheasant statue west of the doe on the back-west outside-fence lawn.
+    { x: PHEASANT_STATUE_POS[0], z: PHEASANT_STATUE_POS[2], r: 0.9 },
   ];
   const garden = f.group("Garden", [
     buildLawn(f),
@@ -37292,6 +38032,7 @@ export function buildDollhouseDocument(): DollhouseDocument {
     buildDoeStatue(f, DOE_STATUE_POS),
     buildFawnStatue(f, FAWN_STATUE_POS),
     buildDuckStatue(f, DUCK_STATUE_POS),
+    buildPheasantStatue(f, PHEASANT_STATUE_POS),
   ]);
   const meadow = buildBackMeadow(f);
   const orchard = buildSideOrchard(f);
@@ -37332,6 +38073,7 @@ export function buildDollhouseDocument(): DollhouseDocument {
   const feZenGarden = buildFarEastZenGarden(f);
   const feReedMarsh = buildFarEastReedMarsh(f);
   const feWaterLilyPond = buildFarEastWaterLilyPond(f);
+  const feCranberryBog = buildFarEastCranberryBog(f);
   const house = f.group("House", [
     buildFloors(f),
     buildBackWall(f),
@@ -37396,6 +38138,7 @@ export function buildDollhouseDocument(): DollhouseDocument {
     buildDoorEscutcheon(f),
     buildDoorKnob(f),
     buildDoorHinges(f),
+    buildDoorThresholdSill(f),
   ]);
   const root: SceneNode = {
     id: "dh-root",
@@ -37443,6 +38186,7 @@ export function buildDollhouseDocument(): DollhouseDocument {
       feZenGarden,
       feReedMarsh,
       feWaterLilyPond,
+      feCranberryBog,
       house,
     ],
   };
