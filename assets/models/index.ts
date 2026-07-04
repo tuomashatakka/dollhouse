@@ -1,6 +1,6 @@
 // Enhanced dollhouse model — a snapshot imported from
 // packages/editor/src/presets/, with incrementally enhanced meshes for the
-// house and its courtyard, layered over forty-four enhancement passes.
+// house and its courtyard, layered over forty-five enhancement passes.
 //   Pass 1 — courtyard: flower beds, path hedges, a slatted bench, a stone
 //   bird bath, a lamp post and a picket garden gate; house: a brick chimney,
 //   window dressing (shutters + flower boxes) and a tiled roof ridge.
@@ -1371,6 +1371,54 @@
 //   statue arching out of the water at the pond centre with a curved
 //   crescent body, a tapered head, a fanned tail and a scatter of
 //   soft cream enamel scale dabs across the flank.
+//   Pass 45 — courtyard: a Victorian bronze pheasant statue on a
+//   fluted marble pedestal, parked on the back-west outside-fence lawn
+//   west of the doe (at x=-12.5) so the marching line of marble-
+//   pedestal bestiary sentinels extends westward along the back
+//   perimeter — the pheasant stands four-square on the plinth cap in
+//   an alert cocked-head pose with a slim rounded rusty-brown body, an
+//   emerald-green head crown with a slim brighter highlight cap, two
+//   small crimson face-wattle pads flanking the head, a slim white
+//   neck-ring pip, a cream chest breast panel, a slim tapered bronze
+//   bill, two glinting eye highlights, four short bronze legs and a
+//   long sweeping tapered tail plume of two split feathers arcing back
+//   off the rear with three dark barring stripes reading as bronze
+//   enamel inlay against the tail crown (the bronze body, head, legs,
+//   bill and tail reuse the existing `copper-patina` colour + bump
+//   pair so the verdigris reads as crusted relief on the cast metal,
+//   the emerald head crown, cream neck ring, cream breast, rusty body
+//   and crimson face wattle read as soft enamel inlay panels against
+//   the bronze, and the plinth reuses the existing `marble` colour +
+//   bump pair for veined stone relief). House: a polished brass
+//   Victorian threshold sill plate pinned across the base of the
+//   front door slab, sitting just below the brass kickplate as a
+//   companion trim strip flush with the porch step — a slim broad
+//   brass sill plate with a slim raised highlight rail running its
+//   length, three small pintle-cap studs along the front edge and
+//   four corner rivets pinning the plate to the door slab (companion
+//   to the kickplate, bell pull, knocker, letter slot, number plate,
+//   peephole, pull handle, escutcheon, knob, hinges, carriage
+//   lanterns, address plaque and pine-needle wreath). The sill plate
+//   reuses the existing `copper-patina` colour + bump pair tinted
+//   toward warm brass (sharing the pass-38 brass palette) so the
+//   polished metal reads as fitted relief against the door slab base.
+//   Scene: a far-east cranberry bog plane east of the water-lily pond
+//   — a peat-toned muddy bog floor surfaced with the existing
+//   `peat-moor` colour map paired with its bump depth map so the
+//   boggy earth reads as raised relief at glancing sun, a slim peat-
+//   mud west apron along the water-lily pond east edge so the ground
+//   layer has no holes at the seam, a broad shallow bog pool at the
+//   plot centre with a darker deep-water core and a foam-fringe rim,
+//   six drifting cranberry vine mats trailing across the pool surface
+//   (each a thin fan of low ovoid leaves with a brighter crown
+//   highlight and a darker shaded underside), eight red-purple berry
+//   clusters bobbing at the vine tips (each a tight trio of bulbous
+//   crimson berries with a brighter highlight dab and a darker shaded
+//   seam), a peaked-thatch harvester's shack at the northeast corner
+//   of the plot on four short stilt posts with a slim wattle wall, a
+//   glowing front window and a pyramidal thatch cap crown, and a slim
+//   long-handled wooden scoop rake leaning against the shack east
+//   wall with a broad toothed scoop head at the base.
 export { NodeFactory, mulberry32 } from "./builder.js";
 export {
   bakeBufferGeometry,
