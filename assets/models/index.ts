@@ -1419,6 +1419,55 @@
 //   glowing front window and a pyramidal thatch cap crown, and a slim
 //   long-handled wooden scoop rake leaning against the shack east
 //   wall with a broad toothed scoop head at the base.
+//   Pass 46 — courtyard: a Victorian bronze kingfisher statue on a
+//   fluted marble pedestal, parked on the back-east outside-fence lawn
+//   east of the duck (at x=14.0) so the marching line of marble-
+//   pedestal bestiary sentinels extends eastward along the back
+//   perimeter — the kingfisher stands four-square on the plinth cap in
+//   an alert perched pose with a compact rounded bronze body, a broad
+//   flat head crown surfaced in jewel-tone azure blue (with a slim
+//   brighter head-cap highlight for iridescent relief), two swept
+//   darker cobalt wing panels reading as inlay against the bronze, a
+//   rust-orange chest breast panel, a slim white chin pip, a long
+//   tapered dark bronze dagger bill, two glinting eye highlights, four
+//   short bronze legs and a short tapered tail plume flicked back at
+//   the rear (the bronze body, wings, legs and tail reuse the existing
+//   `copper-patina` colour + bump pair so the verdigris reads as
+//   crusted relief, the azure head crown, cobalt wings, rust breast
+//   and white chin read as soft enamel inlay panels against the
+//   bronze, and the plinth reuses the existing `marble` colour + bump
+//   pair for veined stone relief). House: a polished brass Victorian
+//   doorbell push-button plate mounted on the pink plaster wall just
+//   to the right of the arched front door — a slim rectangular brass
+//   backplate carries a raised polished domed push button ringed by a
+//   slim brass bezel, four corner rivets pin the plate to the wall
+//   and a small warm-glow indicator dab beside the button reads as
+//   lit at low light (companion to the kickplate, bell pull, knocker,
+//   letter slot, number plate, peephole, pull handle, escutcheon,
+//   knob, hinges, threshold sill, carriage lanterns, address plaque
+//   and pine-needle wreath). The doorbell reuses the existing `copper-
+//   patina` colour + bump pair tinted toward warm brass (sharing the
+//   pass-38 brass palette) so the polished metal reads as fitted
+//   relief against the plaster wall. Scene: a far-east tidal oyster
+//   bed mudflat plane east of the cranberry bog — a peat-toned muddy
+//   tidal-flat floor surfaced with the existing `peat-moor` colour
+//   map paired with its bump depth map so the silty tidal mud reads
+//   as raised relief at glancing sun, a slim peat-mud west apron
+//   overlapping the cranberry bog east edge so the ground layer has
+//   no holes at the seam, a broad shallow tidal wash pool at the
+//   plot centre with a darker deep-water core and a foam-fringe rim,
+//   four wooden picket-fenced oyster rack frames arranged in a grid
+//   across the flats (each a slim rectangular timber frame on four
+//   short stilt posts carrying a cluster of cream oyster-shell dabs
+//   across its bed), three scattered oyster shell mounds heaped
+//   between the racks (each a cluster of six cream shell dabs with
+//   brighter crown highlights and darker shaded seams reading as
+//   harvested piles), a peaked-shingle oysterman's shack at the
+//   northeast corner on four short stilt posts with a slim plank
+//   wall, a glowing front lantern window and a pitched shingle roof
+//   cap crown, and a slim long-handled wooden oyster-tong pole
+//   leaning against the shack east wall with a broad splayed tong
+//   scoop head at the base.
 export { NodeFactory, mulberry32 } from "./builder.js";
 export {
   bakeBufferGeometry,
