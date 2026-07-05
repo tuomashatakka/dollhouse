@@ -22,28 +22,29 @@ import {
  *
  * This module is a snapshot of packages/editor/src/presets/dollhouse.ts with
  * incrementally enhanced meshes — see {@link buildDollhouseDocument}. The
- * latest enhancement (pass 45) extends the back-west outside-fence bestiary
- * line westward past the doe (at x=-12.5) with a companion Victorian bronze
- * pheasant statue on a fluted marble pedestal (a slim rounded rusty-brown
- * body, an emerald-green head crown, two small crimson face-wattle pads,
- * a white neck-ring pip, a cream chest breast panel, a slim tapered bronze
- * bill, two glinting eye highlights, four short bronze legs and a long
- * sweeping tapered tail plume of two split feathers arcing back off the
- * rear with three dark barring stripes reading as bronze enamel inlay
- * against the tail crown), adds a polished brass Victorian threshold sill
- * plate pinned across the base of the front door slab as a companion trim
- * strip flush with the porch step (a slim broad brass plate with a raised
- * highlight rail, three pintle-cap studs along the front edge and four
- * corner rivets, companion to the kickplate, bell pull, knocker, letter
- * slot, number plate, peephole, pull handle, escutcheon, knob, hinges,
+ * latest enhancement (pass 46) extends the back-east outside-fence bestiary
+ * line eastward past the duck (at x=14.0) with a companion Victorian bronze
+ * kingfisher statue on a fluted marble pedestal (a compact rounded body, a
+ * broad flat azure head crown with a brighter head-cap highlight, two swept
+ * darker cobalt wing panels, a rust-orange chest breast panel, a slim white
+ * chin pip, a long tapered dark bronze dagger bill, two glinting eye
+ * highlights, four short bronze legs and a short tapered tail plume flicked
+ * back at the rear), adds a polished brass Victorian doorbell push-button
+ * plate mounted on the pink plaster wall just to the right of the arched
+ * front door (a slim rectangular backplate carrying a raised polished
+ * domed push button ringed by a slim brass bezel, four corner rivets and
+ * a small warm-glow indicator dab beside the button reading as lit, a
+ * companion to the kickplate, bell pull, knocker, letter slot, number
+ * plate, peephole, pull handle, escutcheon, knob, hinges, threshold sill,
  * carriage lanterns, address plaque and pine-needle wreath) and extends
- * the scene eastward with a far-east cranberry bog ground plane east of
- * the water-lily pond carrying a peat-toned muddy bog floor, a broad
- * shallow bog pool with a darker deep-water core and a foam-fringe rim,
- * six drifting cranberry vine mats, eight red-purple berry clusters
- * bobbing at the vine tips, a peaked-thatch harvester's shack on stilts
- * with a glowing front window and a slim long-handled wooden scoop rake
- * leaning against the shack east wall.
+ * the scene eastward with a far-east tidal oyster bed mudflat ground plane
+ * east of the cranberry bog carrying a peat-toned muddy tidal-flat floor,
+ * a broad shallow tidal wash pool with a darker deep-water core and a
+ * foam-fringe rim, four wooden picket-fenced oyster rack frames arranged
+ * in a grid across the flats, three scattered oyster shell mounds heaped
+ * between the racks, a peaked-shingle oysterman's shack on stilts with a
+ * glowing front lantern window and a slim long-handled wooden oyster-tong
+ * pole leaning against the shack east wall.
  */
 const W = 7;
 const D = 5;
@@ -2267,6 +2268,85 @@ const CRANBERRY_BERRIES: [number, number][] = [
   [244.5, 143.8],
 ];
 
+/**
+ * Forty-sixth-pass courtyard prop — a Victorian bronze kingfisher statue on a
+ * fluted marble pedestal, parked on the back-east outside-fence lawn east of
+ * the duck (at x=14.0) so it extends the marching line of marble-pedestal
+ * bestiary sentinels eastward along the back perimeter and ties thematically
+ * to the neighbouring far-east water-lily pond and oyster bed scene planes.
+ * The kingfisher stands four-square on the plinth cap in an alert perched
+ * pose with a compact rounded body, a broad flat head crown surfaced in
+ * jewel-tone azure blue, a slim brighter head-cap highlight for iridescent
+ * relief, two swept wing panels reading as darker cobalt inlay against the
+ * bronze, a rust-orange chest breast panel, a slim white chin pip separating
+ * the breast from the head, a long tapered dagger bill in dark bronze, two
+ * glinting eye highlights, four short bronze legs and a short tapered tail
+ * plume flicked back at the rear (the bronze body, wings, legs and tail
+ * reuse the existing `copper-patina` colour + bump pair so the verdigris
+ * reads as crusted relief on the cast metal, the azure head crown, cobalt
+ * wings, rust breast and white chin read as soft enamel inlay panels
+ * against the bronze, and the plinth reuses the existing `marble` colour +
+ * bump pair so the stone reads with veined relief).
+ */
+const KINGFISHER_STATUE_POS: [number, number, number] = [15.5, 0, -5.5];
+
+/**
+ * Forty-sixth-pass house detail — a polished brass Victorian doorbell push-
+ * button plate mounted on the pink plaster wall just to the right of the
+ * arched front door, sitting between the bell-pull rosette and the address
+ * plaque so the front-door hardware line reads as a complete Victorian
+ * fitting suite. A slim rectangular brass backplate carries a raised
+ * polished domed push button ringed by a slim brass bezel, four corner
+ * rivets pin the plate to the wall and a small warm-glow indicator dab
+ * beside the button reads as lit at low light (companion to the kickplate,
+ * bell pull, knocker, letter slot, number plate, peephole, pull handle,
+ * escutcheon, knob, hinges, threshold sill, carriage lanterns, address
+ * plaque and pine-needle wreath). The doorbell reuses the existing `copper-
+ * patina` colour + bump pair tinted toward warm brass (sharing the pass-38
+ * brass palette) so the polished metal reads as fitted relief against the
+ * plaster wall.
+ */
+const DOORBELL_POS: [number, number, number] = [0.62, 1.42, FRONT_Z + WALL_T / 2 + 0.014];
+
+/**
+ * Forty-sixth-pass scene extension — a far-east tidal oyster bed mudflat plane
+ * east of the cranberry bog. Carries a peat-toned muddy tidal-flat floor
+ * surfaced with the existing `peat-moor` colour map paired with its bump
+ * depth map so the silty tidal mud reads as raised relief at glancing sun,
+ * a slim peat-mud west apron overlapping the cranberry bog east edge so the
+ * ground layer has no holes at the seam, a broad shallow tidal wash pool at
+ * the plot centre with a darker deep-water core and a foam-fringe rim, four
+ * wooden picket-fenced oyster rack frames arranged in a grid across the
+ * flats (each a slim rectangular timber frame on four short stilt posts
+ * carrying a cluster of cream oyster-shell dabs across its bed), three
+ * scattered oyster shell mounds heaped between the racks (each a cluster
+ * of six cream shell dabs with brighter crown highlights and darker shaded
+ * seams reading as harvested piles), a peaked-shingle oysterman's shack at
+ * the northeast corner on four short stilt posts with a slim plank wall, a
+ * glowing front lantern window and a pitched shingle roof cap crown, and a
+ * slim long-handled wooden oyster-tong pole leaning against the shack east
+ * wall with a broad splayed tong scoop head at the base reading as a
+ * harvester's oyster rake.
+ */
+const OYSTER_BED_POS: [number, number, number] = [264, -0.058, 140];
+const OYSTER_BED_W = 20;
+const OYSTER_BED_D = 20;
+const OYSTER_POOL_POS: [number, number, number] = [264, 0, 140];
+const OYSTER_POOL_R = 6.0;
+const OYSTER_HUT_POS: [number, number, number] = [269, 0, 134];
+const OYSTER_TONGS_POS: [number, number, number] = [270.3, 0, 135.2];
+const OYSTER_RACKS: { x: number; z: number; rot: number }[] = [
+  { x: 261.0, z: 138.0, rot: 0.12 },
+  { x: 266.5, z: 138.5, rot: -0.10 },
+  { x: 261.5, z: 142.5, rot: -0.08 },
+  { x: 266.8, z: 143.0, rot: 0.14 },
+];
+const OYSTER_SHELL_MOUNDS: [number, number][] = [
+  [263.0, 141.0],
+  [265.5, 140.0],
+  [263.5, 143.5],
+];
+
 const C = {
   exteriorPink: "#f1aac4",
   wallPinkLight: "#f7c6d9",
@@ -3986,6 +4066,50 @@ const C = {
   cranberryShackGlow: "#ffcf76",
   cranberryScoopWood: "#7a5230",
   cranberryScoopTeeth: "#c8a06a",
+  // Forty-sixth-pass palette — a Victorian bronze kingfisher statue on a
+  // fluted marble pedestal parked on the back-east outside-fence lawn east
+  // of the duck, a polished brass Victorian doorbell push-button plate
+  // mounted on the wall to the right of the front door and a far-east
+  // tidal oyster bed mudflat scene extension east of the cranberry bog
+  // with a shallow tidal wash pool, four wooden picket-fenced oyster rack
+  // frames, three scattered oyster shell mounds, a peaked-shingle
+  // oysterman's shack on stilt posts and a slim wooden long-handled
+  // oyster-tong pole rake leaning against the shack.
+  kingfisherBronze: "#3c4e44",
+  kingfisherBronzeHi: "#82a092",
+  kingfisherBronzeShade: "#1c2620",
+  kingfisherHeadBlue: "#1a5a92",
+  kingfisherHeadBlueHi: "#4aa0e0",
+  kingfisherWingBlue: "#0e4478",
+  kingfisherWingBlueHi: "#3080c0",
+  kingfisherBreastRust: "#c25a2a",
+  kingfisherBreastRustHi: "#f28a4a",
+  kingfisherChinWhite: "#f8f2e4",
+  kingfisherBillDark: "#241814",
+  kingfisherPlinth: "#ede2d0",
+  kingfisherPlinthShade: "#a89776",
+  doorbellBrass: "#e9c072",
+  doorbellHi: "#faeaa4",
+  doorbellShade: "#8a6a2c",
+  doorbellGlow: "#ffd989",
+  oysterMud: "#3a2a1a",
+  oysterMudHi: "#6a4a2c",
+  oysterApronMud: "#4a3320",
+  oysterWater: "#2a3a3a",
+  oysterWaterDeep: "#0e1e1e",
+  oysterWaterFoam: "#d8e0d0",
+  oysterShellCream: "#e8dcb8",
+  oysterShellHi: "#f6f0d8",
+  oysterShellShade: "#8a7a58",
+  oysterRackWood: "#5a3d20",
+  oysterRackWoodHi: "#8a6438",
+  oysterHutWood: "#5a3520",
+  oysterHutWoodHi: "#8a5a3a",
+  oysterHutRoof: "#6a4a2a",
+  oysterHutRoofHi: "#9a7444",
+  oysterHutGlow: "#ffcf76",
+  oysterTongsWood: "#7a5230",
+  oysterTongsBrass: "#c8a06a",
 } as const;
 
 const std = (color: string, roughness = 0.7, extra: Partial<MaterialDef> = {}): MaterialDef => ({
@@ -36716,6 +36840,657 @@ function buildCranberryScoop(f: NodeFactory, pos: [number, number, number]): Sce
   return f.group("Cranberry Scoop", parts, { position: pos });
 }
 
+/* ────────────────────── pass 46 — kingfisher statue ────────────────────── */
+
+/**
+ * Forty-sixth-pass courtyard bestiary statue — a Victorian bronze kingfisher
+ * on a fluted marble pedestal, parked on the back-east outside-fence lawn
+ * east of the duck (at x=14.0) so it extends the marching line of marble-
+ * pedestal bestiary sentinels eastward along the back perimeter. The
+ * kingfisher stands four-square on the plinth cap in an alert perched pose
+ * with a compact rounded body, a broad flat head crown in jewel-tone azure
+ * blue with a brighter head-cap highlight for iridescent relief, two swept
+ * darker cobalt wing panels as inlay against the bronze, a rust-orange
+ * chest breast panel, a slim white chin pip, a long tapered dark bronze
+ * dagger bill, two glinting eye highlights, four short bronze legs and a
+ * short tapered tail plume flicked back at the rear. Reuses the copper-
+ * patina pair on the bronze hardware and the marble pair on the plinth so
+ * both read with crusted / veined relief at glancing sun.
+ */
+function buildKingfisherStatue(f: NodeFactory, pos: [number, number, number]): SceneNode {
+  const bronze: MaterialDef = {
+    color: C.kingfisherBronze,
+    roughness: 0.55,
+    metalness: 0.65,
+    texture: "copper-patina",
+    textureScale: [0.8, 0.8],
+    bumpMap: "copper-patina-bump",
+    bumpScale: 0.02,
+  };
+  const bronzeHi = std(C.kingfisherBronzeHi, 0.4, { metalness: 0.85 });
+  const bronzeShade = std(C.kingfisherBronzeShade, 0.95, { flatShading: true });
+  const azure = std(C.kingfisherHeadBlue, 0.45, { metalness: 0.55 });
+  const azureHi = std(C.kingfisherHeadBlueHi, 0.35, { metalness: 0.7 });
+  const cobalt = std(C.kingfisherWingBlue, 0.5, { metalness: 0.55 });
+  const cobaltHi = std(C.kingfisherWingBlueHi, 0.4, { metalness: 0.65 });
+  const rust = std(C.kingfisherBreastRust, 0.55, { metalness: 0.4 });
+  const rustHi = std(C.kingfisherBreastRustHi, 0.4, { metalness: 0.5 });
+  const chin = std(C.kingfisherChinWhite, 0.55, { metalness: 0.35 });
+  const billDark = std(C.kingfisherBillDark, 0.85, { metalness: 0.15, flatShading: true });
+  const marble: MaterialDef = {
+    color: C.kingfisherPlinth,
+    roughness: 0.5,
+    metalness: 0.1,
+    texture: "marble",
+    textureScale: [1.5, 1.5],
+    bumpMap: "marble-bump",
+    bumpScale: 0.025,
+  };
+  const marbleShade = std(C.kingfisherPlinthShade, 0.95, { flatShading: true });
+  const parts: SceneNode[] = [];
+  // ── Fluted marble plinth — matches the rest of the bestiary marching line.
+  parts.push(
+    f.mesh("Kingfisher Plinth Base", box(0.72, 0.14, 0.72), marble, {
+      position: [0, 0.07, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Kingfisher Plinth Base Shade", box(0.66, 0.04, 0.66), marbleShade, {
+      position: [0, 0.16, 0],
+    }, { receiveShadow: true }),
+    f.mesh("Kingfisher Plinth Shaft", box(0.46, 0.56, 0.46), marble, {
+      position: [0, 0.46, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Kingfisher Plinth Cap", box(0.56, 0.06, 0.56), marble, {
+      position: [0, 0.77, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Kingfisher Plinth Cap Hi", box(0.52, 0.022, 0.52), bronzeHi, {
+      position: [0, 0.812, 0],
+    }, { castShadow: false }),
+  );
+  for (let i = 0; i < 4; i++) {
+    const a = (i / 4) * Math.PI * 2;
+    const fx = Math.cos(a) * 0.235;
+    const fz = Math.sin(a) * 0.235;
+    parts.push(
+      f.mesh(`Kingfisher Flute ${i}`, box(0.04, 0.46, 0.04), marbleShade, {
+        position: [fx, 0.46, fz],
+        rotation: [0, a, 0],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Compact rounded body — bronze shell with rust breast and cobalt wings.
+  const bodyY = 0.99;
+  parts.push(
+    f.mesh("Kingfisher Body", sphere(0.20, 14, 10), bronze, {
+      position: [0, bodyY, 0],
+      scale: [0.78, 0.86, 1.15],
+    }, { castShadow: true, receiveShadow: true }),
+    // Shaded belly seam below the body for cylindrical relief.
+    f.mesh("Kingfisher Belly Seam", sphere(0.18, 12, 8), bronzeShade, {
+      position: [0, bodyY - 0.10, 0],
+      scale: [0.80, 0.28, 1.10],
+    }, { castShadow: false }),
+    // Rust-orange breast panel wrapping the front of the body.
+    f.mesh("Kingfisher Breast", sphere(0.15, 10, 8), rust, {
+      position: [0, bodyY - 0.03, 0.14],
+      scale: [0.82, 0.75, 0.65],
+    }, { castShadow: false }),
+    // Brighter rust highlight on the breast crown for enamel relief.
+    f.mesh("Kingfisher Breast Hi", sphere(0.12, 8, 6), rustHi, {
+      position: [0, bodyY + 0.02, 0.16],
+      scale: [0.75, 0.45, 0.55],
+    }, { castShadow: false }),
+    // Slim white chin pip separating the breast from the head.
+    f.mesh("Kingfisher Chin", sphere(0.06, 10, 6), chin, {
+      position: [0, bodyY + 0.15, 0.20],
+      scale: [1.0, 0.65, 0.65],
+    }, { castShadow: false }),
+  );
+  // ── Two swept cobalt wing panels reading as darker inlay against the bronze.
+  for (const sx of [-1, 1]) {
+    parts.push(
+      f.mesh(`Kingfisher Wing ${sx}`, sphere(0.14, 10, 8), cobalt, {
+        position: [sx * 0.10, bodyY + 0.03, -0.02],
+        scale: [0.45, 0.85, 1.10],
+        rotation: [0, sx * 0.15, sx * 0.20],
+      }, { castShadow: true, receiveShadow: true }),
+      // Slim brighter highlight strip along the wing crown for feather relief.
+      f.mesh(`Kingfisher Wing Hi ${sx}`, sphere(0.10, 8, 6), cobaltHi, {
+        position: [sx * 0.12, bodyY + 0.10, -0.02],
+        scale: [0.40, 0.30, 0.95],
+        rotation: [0, sx * 0.15, sx * 0.20],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Broad flat azure head crown at the top of the compact body.
+  const headY = bodyY + 0.24;
+  const headZ = 0.19;
+  parts.push(
+    f.mesh("Kingfisher Head", sphere(0.13, 12, 10), azure, {
+      position: [0, headY, headZ],
+      scale: [0.95, 0.80, 1.10],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter head-cap highlight for iridescent kingfisher crown.
+    f.mesh("Kingfisher Head Hi", sphere(0.10, 10, 6), azureHi, {
+      position: [0, headY + 0.05, headZ],
+      scale: [0.90, 0.40, 0.85],
+    }, { castShadow: false }),
+    // Long tapered dark bronze dagger bill projecting forward from the face.
+    f.mesh("Kingfisher Bill", cone(0.028, 0.20, 8), billDark, {
+      position: [0, headY - 0.03, headZ + 0.20],
+      rotation: [Math.PI / 2, 0, 0],
+    }, { castShadow: true }),
+    // Slim bright highlight strip along the bill top for polished relief.
+    f.mesh("Kingfisher Bill Hi", cylinder(0.006, 0.006, 0.18, 6), bronzeHi, {
+      position: [0, headY, headZ + 0.20],
+      rotation: [Math.PI / 2, 0, 0],
+    }, { castShadow: false }),
+    // Two glinting eye highlights on the sides of the head.
+    f.mesh("Kingfisher Eye L", sphere(0.012, 8, 6), bronzeHi, {
+      position: [-0.055, headY + 0.03, headZ + 0.05],
+    }, { castShadow: false }),
+    f.mesh("Kingfisher Eye R", sphere(0.012, 8, 6), bronzeHi, {
+      position: [0.055, headY + 0.03, headZ + 0.05],
+    }, { castShadow: false }),
+  );
+  // ── Four short bronze legs anchoring the perched pose to the plinth cap.
+  for (const sz of [-1, 1]) {
+    for (const sx of [-1, 1]) {
+      const legZ = sz > 0 ? 0.08 : -0.12;
+      parts.push(
+        f.mesh(`Kingfisher Leg ${sx} ${sz}`, cylinder(0.022, 0.024, 0.14, 8), bronze, {
+          position: [sx * 0.06, bodyY - 0.22, legZ],
+        }, { castShadow: true }),
+        // Slim splayed foot pad under each leg for gripped-toe relief.
+        f.mesh(`Kingfisher Foot ${sx} ${sz}`, cylinder(0.030, 0.028, 0.018, 6), bronzeShade, {
+          position: [sx * 0.06, bodyY - 0.30, legZ + 0.010],
+          scale: [1.0, 1.0, 1.30],
+        }, { castShadow: false }),
+      );
+    }
+  }
+  // ── Short tapered tail plume flicked back at the rear of the body.
+  parts.push(
+    f.mesh("Kingfisher Tail", cone(0.05, 0.24, 6), cobalt, {
+      position: [0, bodyY + 0.02, -0.28],
+      rotation: [-0.40, 0, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter highlight strip along the tail crown for plume relief.
+    f.mesh("Kingfisher Tail Hi", box(0.024, 0.008, 0.22), cobaltHi, {
+      position: [0, bodyY + 0.09, -0.28],
+      rotation: [-0.40, 0, 0],
+    }, { castShadow: false }),
+  );
+  // ── Slim engraved plaque tablet on the plinth's south face.
+  parts.push(
+    f.mesh("Kingfisher Plaque", box(0.30, 0.10, 0.018), bronzeHi, {
+      position: [0, 0.50, 0.235],
+    }, { castShadow: false }),
+    f.mesh("Kingfisher Plaque Bead L", sphere(0.012, 8, 6), bronzeHi, {
+      position: [-0.1, 0.50, 0.245],
+    }, { castShadow: false }),
+    f.mesh("Kingfisher Plaque Bead C", sphere(0.012, 8, 6), bronzeHi, {
+      position: [0, 0.50, 0.245],
+    }, { castShadow: false }),
+    f.mesh("Kingfisher Plaque Bead R", sphere(0.012, 8, 6), bronzeHi, {
+      position: [0.1, 0.50, 0.245],
+    }, { castShadow: false }),
+  );
+  return f.group("Kingfisher Statue", parts, { position: pos });
+}
+
+/* ────────────────────── pass 46 — doorbell ────────────────────── */
+
+/**
+ * Forty-sixth-pass house detail — a polished brass Victorian doorbell push-
+ * button plate mounted on the pink plaster wall just to the right of the
+ * arched front door. A slim rectangular brass backplate carries a raised
+ * polished domed push button ringed by a slim brass bezel, four corner
+ * rivets pin the plate to the wall and a small warm-glow indicator dab
+ * beside the button reads as lit at low light. Reuses the copper-patina
+ * pair tinted toward warm brass so the polished metal reads as fitted
+ * relief against the plaster wall.
+ */
+function buildDoorBell(f: NodeFactory): SceneNode {
+  const brass: MaterialDef = {
+    color: C.doorbellBrass,
+    roughness: 0.42,
+    metalness: 0.85,
+    texture: "copper-patina",
+    textureScale: [0.4, 0.4],
+    bumpMap: "copper-patina-bump",
+    bumpScale: 0.012,
+  };
+  const brassHi = std(C.doorbellHi, 0.32, { metalness: 0.92 });
+  const brassShade = std(C.doorbellShade, 0.85, { metalness: 0.55, flatShading: true });
+  const glow = std(C.doorbellGlow, 0.32, { metalness: 0.15 });
+  const parts: SceneNode[] = [];
+  const px = DOORBELL_POS[0];
+  const py = DOORBELL_POS[1];
+  const pz = DOORBELL_POS[2];
+  const plateW = 0.10;
+  const plateH = 0.18;
+  // ── Slim rectangular brass backplate pinned to the wall.
+  parts.push(
+    f.mesh("Doorbell Plate", box(plateW, plateH, 0.010), brass, {
+      position: [px, py, pz],
+    }, { castShadow: false, receiveShadow: true }),
+    // Slim highlight rail along the plate crown for edge relief.
+    f.mesh("Doorbell Plate Hi", box(plateW - 0.02, 0.010, 0.012), brassHi, {
+      position: [px, py + plateH / 2 - 0.012, pz + 0.001],
+    }, { castShadow: false }),
+    // Slim shaded rail along the plate base for edge relief.
+    f.mesh("Doorbell Plate Shade", box(plateW - 0.02, 0.008, 0.012), brassShade, {
+      position: [px, py - plateH / 2 + 0.010, pz + 0.001],
+    }, { castShadow: false }),
+  );
+  // ── Slim brass bezel ring around the push button.
+  parts.push(
+    f.mesh("Doorbell Bezel", cylinder(0.035, 0.035, 0.010, 16), brass, {
+      position: [px, py + 0.02, pz + 0.006],
+      rotation: [Math.PI / 2, 0, 0],
+    }, { castShadow: false, receiveShadow: true }),
+    // Raised polished domed push button seated in the bezel ring.
+    f.mesh("Doorbell Button", sphere(0.025, 12, 10), brassHi, {
+      position: [px, py + 0.02, pz + 0.012],
+      scale: [1.0, 1.0, 0.55],
+    }, { castShadow: false }),
+    // Slim shaded button seam curving around the base for relief.
+    f.mesh("Doorbell Button Shade", cylinder(0.028, 0.028, 0.006, 12), brassShade, {
+      position: [px, py + 0.02, pz + 0.009],
+      rotation: [Math.PI / 2, 0, 0],
+    }, { castShadow: false }),
+  );
+  // ── Small warm-glow indicator dab beside the button reading as lit.
+  parts.push(
+    f.mesh("Doorbell Glow", sphere(0.010, 8, 6), glow, {
+      position: [px, py - 0.06, pz + 0.010],
+    }, { castShadow: false }),
+    f.mesh("Doorbell Glow Bezel", cylinder(0.014, 0.014, 0.008, 10), brass, {
+      position: [px, py - 0.06, pz + 0.006],
+      rotation: [Math.PI / 2, 0, 0],
+    }, { castShadow: false }),
+  );
+  // ── Four corner rivets pinning the plate to the plaster wall.
+  for (const sx of [-1, 1]) {
+    for (const sy of [-1, 1]) {
+      parts.push(
+        f.mesh(`Doorbell Rivet ${sx} ${sy}`, sphere(0.008, 6, 6), brassHi, {
+          position: [
+            px + sx * (plateW / 2 - 0.014),
+            py + sy * (plateH / 2 - 0.014),
+            pz + 0.006,
+          ],
+        }, { castShadow: false }),
+      );
+    }
+  }
+  return f.group("Doorbell", parts);
+}
+
+/* ────────────────────── pass 46 — oyster bed ────────────────────── */
+
+/**
+ * Far-east tidal oyster bed mudflat plane east of the cranberry bog. Carries
+ * a peat-toned muddy tidal-flat floor, a slim peat-mud west apron
+ * overlapping the cranberry bog east edge so the ground layer has no holes
+ * at the seam, a broad shallow tidal wash pool at the plot centre with a
+ * darker deep-water core and a foam-fringe rim, four wooden picket-fenced
+ * oyster rack frames arranged in a grid across the flats, three scattered
+ * oyster shell mounds heaped between the racks, a peaked-shingle
+ * oysterman's shack at the northeast corner on stilt posts with a glowing
+ * front lantern window, and a slim long-handled wooden oyster-tong pole
+ * leaning against the shack east wall.
+ */
+function buildFarEastOysterBed(f: NodeFactory): SceneNode {
+  return f.group("Far East Oyster Bed", [
+    // Oyster-bed peat-toned muddy tidal-flat ground plane.
+    f.mesh(
+      "Oyster Ground",
+      plane(OYSTER_BED_W, OYSTER_BED_D),
+      std(C.oysterMud, 0.95, {
+        texture: "peat-moor",
+        textureScale: [3, 3],
+        bumpMap: "peat-moor-bump",
+        bumpScale: 0.06,
+        metalness: 0.04,
+      }),
+      { position: OYSTER_BED_POS, rotation: [-Math.PI / 2, 0, 0] },
+      { receiveShadow: true },
+    ),
+    // West apron — overlaps the cranberry bog east edge with a slim peat-mud
+    // strip so the seam reads as a continuous mud-into-mud join with no holes
+    // at the ground layer.
+    f.mesh(
+      "Oyster West Apron",
+      plane(3, OYSTER_BED_D),
+      std(C.oysterApronMud, 0.95, {
+        texture: "peat-moor",
+        textureScale: [1, 4],
+        bumpMap: "peat-moor-bump",
+        bumpScale: 0.05,
+      }),
+      {
+        position: [
+          OYSTER_BED_POS[0] - OYSTER_BED_W / 2 + 1.5,
+          -0.055,
+          OYSTER_BED_POS[2],
+        ],
+        rotation: [-Math.PI / 2, 0, 0],
+      },
+      { receiveShadow: true },
+    ),
+    buildOysterPool(f, OYSTER_POOL_POS),
+    buildOysterRacks(f),
+    buildOysterShellMounds(f),
+    buildOysterHut(f, OYSTER_HUT_POS),
+    buildOysterTongs(f, OYSTER_TONGS_POS),
+  ]);
+}
+
+/**
+ * Broad shallow tidal wash pool at the plot centre — a translucent brackish
+ * water disc with a darker deep-water core and a foam-fringe rim of rimmed
+ * silt dabs reading as tidal wash on the mud.
+ */
+function buildOysterPool(f: NodeFactory, pos: [number, number, number]): SceneNode {
+  const water: MaterialDef = {
+    color: C.oysterWater,
+    roughness: 0.28,
+    metalness: 0.2,
+    transparent: true,
+    opacity: 0.85,
+  };
+  const waterDeep: MaterialDef = {
+    color: C.oysterWaterDeep,
+    roughness: 0.32,
+    metalness: 0.2,
+    transparent: true,
+    opacity: 0.92,
+  };
+  const foam = std(C.oysterWaterFoam, 0.6, { metalness: 0.08 });
+  const parts: SceneNode[] = [];
+  parts.push(
+    f.mesh("Oyster Water", cylinder(OYSTER_POOL_R, OYSTER_POOL_R, 0.024, 32), water, {
+      position: [0, 0.05, 0],
+    }, { castShadow: false }),
+    f.mesh("Oyster Deep Core", cylinder(OYSTER_POOL_R * 0.5, OYSTER_POOL_R * 0.5, 0.016, 28), waterDeep, {
+      position: [0, 0.058, 0],
+    }, { castShadow: false }),
+  );
+  // Foam-fringe silt dabs ringing the shoreline of the tidal wash pool.
+  const dabs = 18;
+  for (let i = 0; i < dabs; i++) {
+    const a = (i / dabs) * Math.PI * 2 + (i % 2) * 0.09;
+    const rr = OYSTER_POOL_R + 0.05 + (i % 3) * 0.06;
+    parts.push(
+      f.mesh(`Oyster Foam ${i}`, sphere(0.10, 6, 5), foam, {
+        position: [Math.cos(a) * rr, 0.06, Math.sin(a) * rr],
+        scale: [1.0, 0.28, 0.9],
+      }, { castShadow: false }),
+    );
+  }
+  return f.group("Oyster Pool", parts, { position: pos });
+}
+
+/**
+ * Four wooden picket-fenced oyster rack frames arranged in a grid across
+ * the flats — each rack a slim rectangular timber frame on four short stilt
+ * posts carrying a cluster of cream oyster-shell dabs across its bed.
+ */
+function buildOysterRacks(f: NodeFactory): SceneNode {
+  const wood: MaterialDef = {
+    color: C.oysterRackWood,
+    roughness: 0.85,
+    metalness: 0.02,
+    texture: "wood",
+    textureScale: [1.0, 1.0],
+    flatShading: true,
+  };
+  const woodHi = std(C.oysterRackWoodHi, 0.7, { flatShading: true });
+  const shell = std(C.oysterShellCream, 0.6, { metalness: 0.12 });
+  const shellHi = std(C.oysterShellHi, 0.45, { metalness: 0.18 });
+  const shellShade = std(C.oysterShellShade, 0.9, { flatShading: true });
+  const parts: SceneNode[] = [];
+  for (let i = 0; i < OYSTER_RACKS.length; i++) {
+    const r = OYSTER_RACKS[i]!;
+    // Four short stilt posts at the corners.
+    for (const sx of [-1, 1]) {
+      for (const sz of [-1, 1]) {
+        const cA = Math.cos(r.rot);
+        const sA = Math.sin(r.rot);
+        const lx = sx * 0.55;
+        const lz = sz * 0.35;
+        const wx = r.x + lx * cA - lz * sA;
+        const wz = r.z + lx * sA + lz * cA;
+        parts.push(
+          f.mesh(`Rack Post ${i}-${sx}-${sz}`, cylinder(0.035, 0.040, 0.42, 8), wood, {
+            position: [wx, 0.21, wz],
+          }, { castShadow: true, receiveShadow: true }),
+        );
+      }
+    }
+    // Rectangular timber frame across the stilts.
+    parts.push(
+      f.mesh(`Rack Frame ${i}`, box(1.20, 0.05, 0.80), wood, {
+        position: [r.x, 0.44, r.z],
+        rotation: [0, r.rot, 0],
+      }, { castShadow: true, receiveShadow: true }),
+      // Slim highlight cap along the frame crown for edge relief.
+      f.mesh(`Rack Frame Hi ${i}`, box(1.10, 0.020, 0.72), woodHi, {
+        position: [r.x, 0.475, r.z],
+        rotation: [0, r.rot, 0],
+      }, { castShadow: false }),
+    );
+    // Cluster of cream oyster-shell dabs strewn across the rack bed.
+    for (let k = 0; k < 7; k++) {
+      const kx = ((k % 4) - 1.5) * 0.24;
+      const kz = (Math.floor(k / 4) - 0.5) * 0.28;
+      const cA = Math.cos(r.rot);
+      const sA = Math.sin(r.rot);
+      const wx = r.x + kx * cA - kz * sA;
+      const wz = r.z + kx * sA + kz * cA;
+      parts.push(
+        f.mesh(`Rack Shell ${i}-${k}`, sphere(0.070, 8, 6), shell, {
+          position: [wx, 0.51, wz],
+          scale: [1.0, 0.36, 0.75],
+          rotation: [0, r.rot + k * 0.4, 0],
+        }, { castShadow: true, receiveShadow: true }),
+        // Brighter shell crown highlight for enamel relief.
+        f.mesh(`Rack Shell Hi ${i}-${k}`, sphere(0.045, 6, 5), shellHi, {
+          position: [wx, 0.535, wz],
+          scale: [1.0, 0.28, 0.65],
+          rotation: [0, r.rot + k * 0.4, 0],
+        }, { castShadow: false }),
+        // Darker shell shaded seam for cluster relief.
+        f.mesh(`Rack Shell Shade ${i}-${k}`, sphere(0.055, 6, 5), shellShade, {
+          position: [wx, 0.495, wz],
+          scale: [1.0, 0.22, 0.60],
+          rotation: [0, r.rot + k * 0.4, 0],
+        }, { castShadow: false }),
+      );
+    }
+  }
+  return f.group("Oyster Racks", parts);
+}
+
+/**
+ * Three scattered oyster shell mounds heaped between the racks — each mound
+ * a cluster of six cream shell dabs with brighter crown highlights and
+ * darker shaded seams reading as harvested piles on the mud.
+ */
+function buildOysterShellMounds(f: NodeFactory): SceneNode {
+  const shell = std(C.oysterShellCream, 0.6, { metalness: 0.12 });
+  const shellHi = std(C.oysterShellHi, 0.45, { metalness: 0.18 });
+  const shellShade = std(C.oysterShellShade, 0.9, { flatShading: true });
+  const parts: SceneNode[] = [];
+  for (let i = 0; i < OYSTER_SHELL_MOUNDS.length; i++) {
+    const p = OYSTER_SHELL_MOUNDS[i]!;
+    const x = p[0];
+    const z = p[1];
+    for (let k = 0; k < 6; k++) {
+      const a = (k / 6) * Math.PI * 2 + i * 0.35;
+      const rr = 0.10 + (k % 2) * 0.06;
+      const dx = Math.cos(a) * rr;
+      const dz = Math.sin(a) * rr;
+      const dy = 0.04 + (k % 3) * 0.02;
+      parts.push(
+        f.mesh(`Shell Mound ${i}-${k}`, sphere(0.080, 8, 6), shell, {
+          position: [x + dx, dy, z + dz],
+          scale: [1.0, 0.42, 0.80],
+          rotation: [0, a + k * 0.3, 0],
+        }, { castShadow: true, receiveShadow: true }),
+        f.mesh(`Shell Mound Hi ${i}-${k}`, sphere(0.052, 6, 5), shellHi, {
+          position: [x + dx, dy + 0.028, z + dz],
+          scale: [1.0, 0.28, 0.70],
+          rotation: [0, a + k * 0.3, 0],
+        }, { castShadow: false }),
+        f.mesh(`Shell Mound Shade ${i}-${k}`, sphere(0.060, 6, 5), shellShade, {
+          position: [x + dx, dy - 0.010, z + dz],
+          scale: [1.0, 0.22, 0.60],
+          rotation: [0, a + k * 0.3, 0],
+        }, { castShadow: false }),
+      );
+    }
+  }
+  return f.group("Oyster Shell Mounds", parts);
+}
+
+/**
+ * Peaked-shingle oysterman's shack at the northeast corner on four short
+ * stilt posts with a slim plank wall, a glowing front lantern window and
+ * a pitched shingle roof cap crown.
+ */
+function buildOysterHut(f: NodeFactory, pos: [number, number, number]): SceneNode {
+  const wall: MaterialDef = {
+    color: C.oysterHutWood,
+    roughness: 0.85,
+    metalness: 0.02,
+    texture: "wood",
+    textureScale: [1.2, 1.2],
+    flatShading: true,
+  };
+  const wallHi = std(C.oysterHutWoodHi, 0.7, { flatShading: true });
+  const roof = std(C.oysterHutRoof, 0.85, { flatShading: true });
+  const roofHi = std(C.oysterHutRoofHi, 0.7, { flatShading: true });
+  const post = std(C.oysterHutWood, 0.9, { flatShading: true });
+  const glow = std(C.oysterHutGlow, 0.32, { metalness: 0.15 });
+  const parts: SceneNode[] = [];
+  // ── Four stilt posts pressed into the mud below the cabin floor.
+  for (const sx of [-1, 1]) {
+    for (const sz of [-1, 1]) {
+      parts.push(
+        f.mesh(`Oyster Hut Post ${sx} ${sz}`, cylinder(0.06, 0.07, 1.05, 8), post, {
+          position: [sx * 0.55, 0.53, sz * 0.55],
+        }, { castShadow: true, receiveShadow: true }),
+      );
+    }
+  }
+  // ── Cabin floor slab across the stilts.
+  parts.push(
+    f.mesh("Oyster Hut Floor", box(1.36, 0.06, 1.36), post, {
+      position: [0, 1.06, 0],
+    }, { castShadow: true, receiveShadow: true }),
+  );
+  // ── Four plank walls above the floor.
+  parts.push(
+    f.mesh("Oyster Hut Front", box(1.30, 0.90, 0.05), wall, {
+      position: [0, 1.54, 0.65],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Oyster Hut Back", box(1.30, 0.90, 0.05), wall, {
+      position: [0, 1.54, -0.65],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Oyster Hut Left", box(0.05, 0.90, 1.30), wall, {
+      position: [-0.65, 1.54, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Oyster Hut Right", box(0.05, 0.90, 1.30), wall, {
+      position: [0.65, 1.54, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim highlight cap along the top of each wall for eave relief.
+    f.mesh("Oyster Hut Eave Hi F", box(1.32, 0.03, 0.06), wallHi, {
+      position: [0, 1.97, 0.66],
+    }, { castShadow: false }),
+    f.mesh("Oyster Hut Eave Hi B", box(1.32, 0.03, 0.06), wallHi, {
+      position: [0, 1.97, -0.66],
+    }, { castShadow: false }),
+  );
+  // ── Glowing front lantern window.
+  parts.push(
+    f.mesh("Oyster Hut Window", box(0.44, 0.32, 0.02), glow, {
+      position: [0, 1.60, 0.685],
+    }, { castShadow: false }),
+    f.mesh("Oyster Hut Window Trim T", box(0.48, 0.03, 0.03), wallHi, {
+      position: [0, 1.78, 0.69],
+    }, { castShadow: false }),
+    f.mesh("Oyster Hut Window Trim B", box(0.48, 0.03, 0.03), wallHi, {
+      position: [0, 1.42, 0.69],
+    }, { castShadow: false }),
+  );
+  // ── Pitched shingle roof cap crown — two sloped panels forming a peak.
+  const roofY = 2.20;
+  parts.push(
+    f.mesh("Oyster Hut Roof L", box(0.86, 0.05, 1.44), roof, {
+      position: [-0.35, roofY, 0],
+      rotation: [0, 0, 0.62],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Oyster Hut Roof R", box(0.86, 0.05, 1.44), roof, {
+      position: [0.35, roofY, 0],
+      rotation: [0, 0, -0.62],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter ridge cap along the roof peak for shingle relief.
+    f.mesh("Oyster Hut Ridge Hi", box(0.08, 0.03, 1.44), roofHi, {
+      position: [0, roofY + 0.30, 0],
+    }, { castShadow: false }),
+  );
+  return f.group("Oyster Hut", parts, { position: pos });
+}
+
+/**
+ * Slim long-handled wooden oyster-tong pole leaning against the shack east
+ * wall — a slim wooden handle rising diagonally to a broad splayed tong
+ * scoop head at the base reading as a harvester's oyster rake with a row
+ * of raised teeth along the tong lip.
+ */
+function buildOysterTongs(f: NodeFactory, pos: [number, number, number]): SceneNode {
+  const wood: MaterialDef = {
+    color: C.oysterTongsWood,
+    roughness: 0.85,
+    metalness: 0.02,
+    texture: "wood",
+    textureScale: [1.0, 1.0],
+    flatShading: true,
+  };
+  const brass = std(C.oysterTongsBrass, 0.5, { metalness: 0.7 });
+  const parts: SceneNode[] = [];
+  // ── Long wooden handle rising diagonally with a slight lean.
+  parts.push(
+    f.mesh("Tongs Handle", cylinder(0.024, 0.024, 1.50, 8), wood, {
+      position: [0, 0.78, 0],
+      rotation: [0.28, 0, -0.16],
+    }, { castShadow: true, receiveShadow: true }),
+    // Broad splayed tong scoop head at the base of the handle.
+    f.mesh("Tongs Head", box(0.36, 0.10, 0.24), wood, {
+      position: [0.08, 0.10, 0.06],
+      rotation: [0.28, 0, -0.16],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brass reinforcement band around the tong head for polished relief.
+    f.mesh("Tongs Head Brass", box(0.38, 0.028, 0.26), brass, {
+      position: [0.08, 0.13, 0.06],
+      rotation: [0.28, 0, -0.16],
+    }, { castShadow: false }),
+  );
+  // Row of six raised teeth along the tong lip for splayed relief.
+  for (let i = 0; i < 6; i++) {
+    const tx = -0.20 + i * 0.05;
+    parts.push(
+      f.mesh(`Tongs Tooth ${i}`, cone(0.014, 0.06, 6), brass, {
+        position: [tx + 0.08, 0.07, 0.18],
+        rotation: [-1.30, 0, -0.16],
+      }, { castShadow: false }),
+    );
+  }
+  return f.group("Oyster Tongs", parts, { position: pos });
+}
+
 /* ───────────────────────── document ───────────────────────── */
 
 /**
@@ -37821,6 +38596,64 @@ function buildCranberryScoop(f: NodeFactory, pos: [number, number, number]): Sce
  *    centre with a curved crescent body, a tapered head, a fanned tail,
  *    four slim fins and a scatter of soft cream enamel scale dabs across
  *    the flank.
+ *  - Forty-fifth pass — courtyard: a Victorian bronze pheasant statue on a
+ *    fluted marble pedestal parked on the back-west outside-fence lawn west
+ *    of the doe (at x=-12.5). House: a polished brass Victorian threshold
+ *    sill plate pinned across the base of the front door slab as a companion
+ *    trim strip flush with the porch step. Scene: a far-east cranberry bog
+ *    plane east of the water-lily pond with a broad shallow bog pool, six
+ *    drifting cranberry vine mats, eight red-purple berry clusters, a
+ *    peaked-thatch harvester's shack on stilts with a glowing front window
+ *    and a slim long-handled wooden scoop rake.
+ *  - Forty-sixth pass — courtyard: a Victorian bronze kingfisher statue on
+ *    a fluted marble pedestal, parked on the back-east outside-fence lawn
+ *    east of the duck (at x=14.0) so it extends the marching line of
+ *    marble-pedestal bestiary sentinels eastward along the back perimeter
+ *    and ties thematically to the neighbouring far-east water-lily pond and
+ *    oyster bed scene planes — the kingfisher stands four-square on the
+ *    plinth cap in an alert perched pose with a compact rounded body, a
+ *    broad flat head crown in jewel-tone azure blue (with a slim brighter
+ *    head-cap highlight for iridescent relief), two swept darker cobalt wing
+ *    panels reading as inlay against the bronze, a rust-orange chest breast
+ *    panel, a slim white chin pip, a long tapered dark bronze dagger bill,
+ *    two glinting eye highlights, four short bronze legs and a short tapered
+ *    tail plume flicked back at the rear (the bronze body, wings, legs and
+ *    tail reuse the existing `copper-patina` colour + bump pair so the
+ *    verdigris reads as crusted relief, the azure head crown, cobalt wings,
+ *    rust breast and white chin read as soft enamel inlay panels against
+ *    the bronze, and the plinth reuses the existing `marble` colour + bump
+ *    pair so the stone reads with veined relief). House: a polished brass
+ *    Victorian doorbell push-button plate mounted on the pink plaster wall
+ *    just to the right of the arched front door, sitting between the bell-
+ *    pull rosette and the address plaque so the front-door hardware line
+ *    reads as a complete Victorian fitting suite — a slim rectangular brass
+ *    backplate carries a raised polished domed push button ringed by a slim
+ *    brass bezel, four corner rivets pin the plate to the wall and a small
+ *    warm-glow indicator dab beside the button reads as lit at low light
+ *    (companion to the kickplate, bell pull, knocker, letter slot, number
+ *    plate, peephole, pull handle, escutcheon, knob, hinges, threshold sill,
+ *    carriage lanterns, address plaque and pine-needle wreath). The
+ *    doorbell reuses the existing `copper-patina` colour + bump pair tinted
+ *    toward warm brass (sharing the pass-38 brass palette) so the polished
+ *    metal reads as fitted relief against the plaster wall. Scene: a far-
+ *    east tidal oyster bed mudflat plane east of the cranberry bog — a
+ *    peat-toned muddy tidal-flat floor surfaced with the existing `peat-
+ *    moor` colour map paired with its bump depth map so the silty tidal
+ *    mud reads as raised relief at glancing sun, a slim peat-mud west
+ *    apron overlapping the cranberry bog east edge so the ground layer has
+ *    no holes at the seam, a broad shallow tidal wash pool at the plot
+ *    centre with a darker deep-water core and a foam-fringe rim, four
+ *    wooden picket-fenced oyster rack frames arranged in a grid across the
+ *    flats (each a slim rectangular timber frame on four short stilt posts
+ *    carrying a cluster of cream oyster-shell dabs across its bed), three
+ *    scattered oyster shell mounds heaped between the racks (each a
+ *    cluster of six cream shell dabs with brighter crown highlights and
+ *    darker shaded seams reading as harvested piles), a peaked-shingle
+ *    oysterman's shack at the northeast corner on four short stilt posts
+ *    with a slim plank wall, a glowing front lantern window and a pitched
+ *    shingle roof cap crown, and a slim long-handled wooden oyster-tong
+ *    pole leaning against the shack east wall with a broad splayed tong
+ *    scoop head at the base reading as a harvester's oyster rake.
  *
  * Trees route around every courtyard prop. Deterministic: every call produces
  * the same ids and randomised positions.
@@ -37947,6 +38780,8 @@ export function buildDollhouseDocument(): DollhouseDocument {
     { x: DUCK_STATUE_POS[0], z: DUCK_STATUE_POS[2], r: 0.9 },
     // Forty-fifth-pass keep-out — bronze pheasant statue west of the doe on the back-west outside-fence lawn.
     { x: PHEASANT_STATUE_POS[0], z: PHEASANT_STATUE_POS[2], r: 0.9 },
+    // Forty-sixth-pass keep-out — bronze kingfisher statue east of the duck on the back-east outside-fence lawn.
+    { x: KINGFISHER_STATUE_POS[0], z: KINGFISHER_STATUE_POS[2], r: 0.9 },
   ];
   const garden = f.group("Garden", [
     buildLawn(f),
@@ -38033,6 +38868,7 @@ export function buildDollhouseDocument(): DollhouseDocument {
     buildFawnStatue(f, FAWN_STATUE_POS),
     buildDuckStatue(f, DUCK_STATUE_POS),
     buildPheasantStatue(f, PHEASANT_STATUE_POS),
+    buildKingfisherStatue(f, KINGFISHER_STATUE_POS),
   ]);
   const meadow = buildBackMeadow(f);
   const orchard = buildSideOrchard(f);
@@ -38074,6 +38910,7 @@ export function buildDollhouseDocument(): DollhouseDocument {
   const feReedMarsh = buildFarEastReedMarsh(f);
   const feWaterLilyPond = buildFarEastWaterLilyPond(f);
   const feCranberryBog = buildFarEastCranberryBog(f);
+  const feOysterBed = buildFarEastOysterBed(f);
   const house = f.group("House", [
     buildFloors(f),
     buildBackWall(f),
@@ -38139,6 +38976,7 @@ export function buildDollhouseDocument(): DollhouseDocument {
     buildDoorKnob(f),
     buildDoorHinges(f),
     buildDoorThresholdSill(f),
+    buildDoorBell(f),
   ]);
   const root: SceneNode = {
     id: "dh-root",
@@ -38187,6 +39025,7 @@ export function buildDollhouseDocument(): DollhouseDocument {
       feReedMarsh,
       feWaterLilyPond,
       feCranberryBog,
+      feOysterBed,
       house,
     ],
   };
