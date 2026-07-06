@@ -22,29 +22,30 @@ import {
  *
  * This module is a snapshot of packages/editor/src/presets/dollhouse.ts with
  * incrementally enhanced meshes — see {@link buildDollhouseDocument}. The
- * latest enhancement (pass 46) extends the back-east outside-fence bestiary
- * line eastward past the duck (at x=14.0) with a companion Victorian bronze
- * kingfisher statue on a fluted marble pedestal (a compact rounded body, a
- * broad flat azure head crown with a brighter head-cap highlight, two swept
- * darker cobalt wing panels, a rust-orange chest breast panel, a slim white
- * chin pip, a long tapered dark bronze dagger bill, two glinting eye
- * highlights, four short bronze legs and a short tapered tail plume flicked
- * back at the rear), adds a polished brass Victorian doorbell push-button
- * plate mounted on the pink plaster wall just to the right of the arched
- * front door (a slim rectangular backplate carrying a raised polished
- * domed push button ringed by a slim brass bezel, four corner rivets and
- * a small warm-glow indicator dab beside the button reading as lit, a
- * companion to the kickplate, bell pull, knocker, letter slot, number
- * plate, peephole, pull handle, escutcheon, knob, hinges, threshold sill,
- * carriage lanterns, address plaque and pine-needle wreath) and extends
- * the scene eastward with a far-east tidal oyster bed mudflat ground plane
- * east of the cranberry bog carrying a peat-toned muddy tidal-flat floor,
- * a broad shallow tidal wash pool with a darker deep-water core and a
- * foam-fringe rim, four wooden picket-fenced oyster rack frames arranged
- * in a grid across the flats, three scattered oyster shell mounds heaped
- * between the racks, a peaked-shingle oysterman's shack on stilts with a
- * glowing front lantern window and a slim long-handled wooden oyster-tong
- * pole leaning against the shack east wall.
+ * latest enhancement (pass 47) extends the back-east outside-fence bestiary
+ * line eastward past the kingfisher (at x=15.5) with a companion Victorian
+ * bronze grey heron statue on a fluted marble pedestal (a tapered ovoid
+ * bronze body upright in a stalking pose on one folded leg, an S-curved
+ * elongated neck rising to a slim head, a long tapered yellow dagger bill,
+ * two slim swept plume-grey wings folded against the flanks, a slim
+ * plume-grey chest breast panel and two long trailing black nape crest
+ * feathers streaming back from the crown), adds a polished brass Victorian
+ * door name-card frame plate pinned to the front door slab above the
+ * number plate (a slim rectangular brass backplate carrying a slim glass
+ * viewing pane over a cream calling-card dab with three raised dark-ink
+ * name-line pips, a slim brass bezel ring surrounding the glass and four
+ * corner rivets pinning the plate, a companion to the doorbell, kickplate,
+ * bell pull, knocker, letter slot, number plate, peephole, pull handle,
+ * escutcheon, knob, hinges, threshold sill, carriage lanterns, address
+ * plaque and pine-needle wreath) and extends the scene eastward with a
+ * far-east tidal salt marsh ground plane east of the oyster bed carrying a
+ * peat-toned muddy salt-marsh floor, a meandering brackish tidal creek
+ * with a darker deep-water core and a foam-fringe rim, six tussocks of
+ * tall salt-hay grass, three woven wooden eel-trap baskets partly
+ * submerged in the creek, a slim stilted boardwalk observation deck with
+ * a warm-glow lantern post, a peaked-shingle marsh watchtower at the
+ * northeast corner on stilt posts and a slim woven jute eel-fishing net
+ * drying on an A-frame pole rack against the watchtower east wall.
  */
 const W = 7;
 const D = 5;
@@ -2347,6 +2348,85 @@ const OYSTER_SHELL_MOUNDS: [number, number][] = [
   [263.5, 143.5],
 ];
 
+/**
+ * Forty-seventh-pass courtyard bestiary — a Victorian bronze grey heron statue
+ * on a fluted marble pedestal, parked on the back-east outside-fence lawn east
+ * of the kingfisher (at x=15.5) so the marching line of marble-pedestal
+ * bestiary sentinels extends a further step eastward along the back
+ * perimeter. The heron stands upright on the plinth cap in a stalking pose,
+ * lifted on one folded bronze leg with the other tucked, an S-curved
+ * elongated bronze neck rising to a slim head with two glinting eye
+ * highlights and a long tapered yellow dagger bill projecting forward, a
+ * slim swept plume-grey wing folded against the flank, a slim tucked
+ * plume-grey chest breast panel and two long trailing black nape crest
+ * feathers streaming back from the crown (the bronze body, legs, neck and
+ * wings reuse the existing `copper-patina` colour + bump pair so the
+ * verdigris reads as crusted relief on the cast metal, the plume-grey wing
+ * and breast panels read as soft enamel inlay against the bronze, and the
+ * plinth reuses the existing `marble` colour + bump pair so the stone
+ * reads with veined relief).
+ */
+const HERON_STATUE_POS: [number, number, number] = [17.0, 0, -5.5];
+
+/**
+ * Forty-seventh-pass house detail — a polished brass Victorian door name-
+ * card frame plate pinned across the front door slab just above the number
+ * plate. A slim rectangular brass backplate carries a slim glass viewing
+ * pane over a cream calling-card dab (with three raised dark-ink name-line
+ * pips reading as an engraved name), a slim brass bezel ring surrounds the
+ * glass pane and four corner rivets pin the plate to the door slab. The
+ * plate sits between the number plate (below) and the peephole (above),
+ * completing the front-door hardware suite (companion to the doorbell,
+ * kickplate, bell pull, knocker, letter slot, number plate, peephole, pull
+ * handle, escutcheon, knob, hinges, threshold sill, carriage lanterns,
+ * address plaque and pine-needle wreath). The frame reuses the existing
+ * `copper-patina` colour + bump pair tinted toward warm brass (sharing the
+ * pass-38 brass palette) so the polished metal reads as fitted relief
+ * against the door slab.
+ */
+const DOOR_NAME_FRAME_POS: [number, number, number] = [0, 1.62, FRONT_Z + WALL_T / 2 + 0.014];
+
+/**
+ * Forty-seventh-pass scene extension — a far-east tidal salt marsh plane east
+ * of the oyster bed. Carries a peat-toned muddy salt-marsh floor surfaced
+ * with the existing `peat-moor` colour map paired with its bump depth map so
+ * the brackish tidal mud reads as raised relief at glancing sun, a slim
+ * peat-mud west apron overlapping the oyster bed east edge so the ground
+ * layer has no holes at the seam, a meandering brackish tidal creek
+ * cutting south-to-north across the plot with a darker deep-water core and
+ * a foam-fringe rim, six tussocks of tall salt-hay grass scattered across
+ * the flats (each a slim fan of upright blades rising from a slim mud
+ * mound), three woven wooden eel-trap baskets partly submerged in the
+ * creek (each a tapered woven cylindrical basket on two short stakes with
+ * a slim funnel mouth), a slim stilted boardwalk observation deck along
+ * the east edge of the creek on six stilt posts with a knotted-rope
+ * handrail and a warm-glow lantern post at the north end, a peaked-shingle
+ * marsh watchtower at the northeast corner on four short stilt posts with
+ * a slim plank wall, a glowing lookout window and a pitched shingle roof
+ * cap crown, and a slim woven jute eel-fishing net drying on an A-frame
+ * pole rack leaning against the watchtower east wall.
+ */
+const SALT_MARSH_POS: [number, number, number] = [284, -0.058, 140];
+const SALT_MARSH_W = 20;
+const SALT_MARSH_D = 20;
+const SALT_MARSH_CREEK_POS: [number, number, number] = [284, 0, 140];
+const SALT_MARSH_TOWER_POS: [number, number, number] = [289, 0, 134];
+const SALT_MARSH_NET_POS: [number, number, number] = [290.3, 0, 135.4];
+const SALT_MARSH_DECK_POS: [number, number, number] = [286.5, 0, 141];
+const SALT_HAY_TUSSOCKS: [number, number][] = [
+  [281.2, 138.4],
+  [286.6, 139.0],
+  [282.0, 142.2],
+  [286.8, 143.6],
+  [283.4, 137.2],
+  [285.4, 144.0],
+];
+const EEL_TRAPS: { x: number; z: number; rot: number }[] = [
+  { x: 283.6, z: 139.6, rot: 0.36 },
+  { x: 284.4, z: 141.0, rot: -0.22 },
+  { x: 283.0, z: 142.4, rot: 0.14 },
+];
+
 const C = {
   exteriorPink: "#f1aac4",
   wallPinkLight: "#f7c6d9",
@@ -4110,6 +4190,55 @@ const C = {
   oysterHutGlow: "#ffcf76",
   oysterTongsWood: "#7a5230",
   oysterTongsBrass: "#c8a06a",
+  // Forty-seventh-pass palette — a Victorian bronze grey heron statue on a
+  // fluted marble pedestal parked on the back-east outside-fence lawn east
+  // of the kingfisher, a polished brass Victorian door name-card plate
+  // fitted to the front door slab above the number plate and a far-east
+  // tidal salt marsh scene extension east of the oyster bed with a
+  // brackish meandering tidal creek, six tussocks of tall salt-hay grass,
+  // three woven wooden eel-trap baskets, a stilted boardwalk observation
+  // deck with a lantern post, a peaked-shingle marsh watchtower on stilts
+  // and a drying eel-fishing net slung on a rack.
+  heronBronze: "#3c4e44",
+  heronBronzeHi: "#82a092",
+  heronBronzeShade: "#1c2620",
+  heronPlumeGrey: "#a8b0b4",
+  heronPlumeGreyHi: "#dce0e0",
+  heronPlumeGreyShade: "#4a5054",
+  heronCrestBlack: "#20221c",
+  heronBillYellow: "#e0a638",
+  heronBillYellowHi: "#f8d074",
+  heronPlinth: "#ede2d0",
+  heronPlinthShade: "#a89776",
+  doorNameBrass: "#e9c072",
+  doorNameHi: "#faeaa4",
+  doorNameShade: "#8a6a2c",
+  doorNameGlass: "#dae4ec",
+  doorNameCard: "#f6ecd6",
+  doorNameInk: "#3a2a1c",
+  saltMarshMud: "#3a3220",
+  saltMarshMudHi: "#5a4a2c",
+  saltMarshApronMud: "#4a3c26",
+  saltMarshCreek: "#3a4a44",
+  saltMarshCreekDeep: "#182428",
+  saltMarshCreekFoam: "#d6dcc8",
+  saltHayGreen: "#98a856",
+  saltHayGreenHi: "#c8d67a",
+  saltHayGreenShade: "#5a6a2c",
+  eelTrapWood: "#6a4a2a",
+  eelTrapWoodHi: "#9a7444",
+  eelTrapWeave: "#8a6c3a",
+  boardwalkWood: "#5a3a20",
+  boardwalkWoodHi: "#8a5a3a",
+  boardwalkLanternGlow: "#ffd48c",
+  watchtowerWood: "#5a3d24",
+  watchtowerWoodHi: "#8a6438",
+  watchtowerRoof: "#3f3a36",
+  watchtowerRoofHi: "#6a604c",
+  watchtowerGlow: "#ffcf76",
+  eelNetJute: "#c8b280",
+  eelNetJuteHi: "#e8d8a8",
+  eelNetKnot: "#8a7050",
 } as const;
 
 const std = (color: string, roughness = 0.7, extra: Partial<MaterialDef> = {}): MaterialDef => ({
@@ -37491,6 +37620,821 @@ function buildOysterTongs(f: NodeFactory, pos: [number, number, number]): SceneN
   return f.group("Oyster Tongs", parts, { position: pos });
 }
 
+/* ────────────────────── pass 47 — heron statue ────────────────────── */
+
+/**
+ * Forty-seventh-pass courtyard bestiary statue — a Victorian bronze grey heron
+ * on a fluted marble pedestal, parked on the back-east outside-fence lawn
+ * east of the kingfisher (at x=15.5) so it extends the marching line of
+ * marble-pedestal bestiary sentinels eastward along the back perimeter. The
+ * heron stands upright on the plinth cap in a stalking pose, lifted on one
+ * folded bronze leg with the other tucked, an S-curved neck rising to a
+ * slim head with a long tapered yellow dagger bill, a slim swept plume-grey
+ * wing folded against the flank, a slim tucked plume-grey chest breast
+ * panel and two long trailing black nape crest feathers streaming back
+ * from the crown. Reuses the copper-patina pair on the bronze hardware and
+ * the marble pair on the plinth so both read with crusted / veined relief.
+ */
+function buildHeronStatue(f: NodeFactory, pos: [number, number, number]): SceneNode {
+  const bronze: MaterialDef = {
+    color: C.heronBronze,
+    roughness: 0.55,
+    metalness: 0.65,
+    texture: "copper-patina",
+    textureScale: [0.8, 0.8],
+    bumpMap: "copper-patina-bump",
+    bumpScale: 0.02,
+  };
+  const bronzeHi = std(C.heronBronzeHi, 0.4, { metalness: 0.85 });
+  const bronzeShade = std(C.heronBronzeShade, 0.95, { flatShading: true });
+  const plume = std(C.heronPlumeGrey, 0.5, { metalness: 0.35 });
+  const plumeHi = std(C.heronPlumeGreyHi, 0.4, { metalness: 0.5 });
+  const plumeShade = std(C.heronPlumeGreyShade, 0.9, { flatShading: true });
+  const crest = std(C.heronCrestBlack, 0.85, { metalness: 0.2, flatShading: true });
+  const billYellow = std(C.heronBillYellow, 0.5, { metalness: 0.35 });
+  const billYellowHi = std(C.heronBillYellowHi, 0.4, { metalness: 0.5 });
+  const marble: MaterialDef = {
+    color: C.heronPlinth,
+    roughness: 0.5,
+    metalness: 0.1,
+    texture: "marble",
+    textureScale: [1.5, 1.5],
+    bumpMap: "marble-bump",
+    bumpScale: 0.025,
+  };
+  const marbleShade = std(C.heronPlinthShade, 0.95, { flatShading: true });
+  const parts: SceneNode[] = [];
+  // ── Fluted marble plinth — matches the rest of the bestiary marching line.
+  parts.push(
+    f.mesh("Heron Plinth Base", box(0.72, 0.14, 0.72), marble, {
+      position: [0, 0.07, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Heron Plinth Base Shade", box(0.66, 0.04, 0.66), marbleShade, {
+      position: [0, 0.16, 0],
+    }, { receiveShadow: true }),
+    f.mesh("Heron Plinth Shaft", box(0.46, 0.56, 0.46), marble, {
+      position: [0, 0.46, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Heron Plinth Cap", box(0.56, 0.06, 0.56), marble, {
+      position: [0, 0.77, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Heron Plinth Cap Hi", box(0.52, 0.022, 0.52), bronzeHi, {
+      position: [0, 0.812, 0],
+    }, { castShadow: false }),
+  );
+  for (let i = 0; i < 4; i++) {
+    const a = (i / 4) * Math.PI * 2;
+    const fx = Math.cos(a) * 0.235;
+    const fz = Math.sin(a) * 0.235;
+    parts.push(
+      f.mesh(`Heron Flute ${i}`, box(0.04, 0.46, 0.04), marbleShade, {
+        position: [fx, 0.46, fz],
+        rotation: [0, a, 0],
+      }, { castShadow: false }),
+    );
+  }
+  // ── One planted folded bronze leg anchoring the stalking pose to the cap.
+  const bodyY = 1.55;
+  parts.push(
+    f.mesh("Heron Leg Down", cylinder(0.028, 0.030, 0.68, 8), bronze, {
+      position: [0.03, 1.16, 0.02],
+    }, { castShadow: true, receiveShadow: true }),
+    // Splayed foot pad at the base of the planted leg on the plinth cap.
+    f.mesh("Heron Foot", cylinder(0.055, 0.045, 0.020, 6), bronzeShade, {
+      position: [0.03, 0.82, 0.04],
+      scale: [1.0, 1.0, 1.6],
+    }, { castShadow: false }),
+    // Tucked second leg folded up against the body underside.
+    f.mesh("Heron Leg Up A", cylinder(0.026, 0.028, 0.28, 8), bronze, {
+      position: [-0.04, 1.28, 0.02],
+      rotation: [0.55, 0, 0],
+    }, { castShadow: true }),
+    f.mesh("Heron Leg Up B", cylinder(0.024, 0.024, 0.22, 8), bronze, {
+      position: [-0.04, 1.40, -0.10],
+      rotation: [-0.60, 0, 0],
+    }, { castShadow: true }),
+  );
+  // ── Slim compact bronze body — the heron's tapered ovoid trunk.
+  parts.push(
+    f.mesh("Heron Body", sphere(0.20, 14, 10), bronze, {
+      position: [0, bodyY, 0],
+      scale: [0.70, 1.10, 0.95],
+    }, { castShadow: true, receiveShadow: true }),
+    // Shaded belly seam curling around the body underside for relief.
+    f.mesh("Heron Belly Seam", sphere(0.18, 12, 8), bronzeShade, {
+      position: [0, bodyY - 0.14, 0],
+      scale: [0.70, 0.34, 0.92],
+    }, { castShadow: false }),
+    // Slim tucked plume-grey chest breast panel wrapping the front.
+    f.mesh("Heron Breast", sphere(0.14, 10, 8), plume, {
+      position: [0, bodyY - 0.02, 0.10],
+      scale: [0.75, 0.85, 0.65],
+    }, { castShadow: false }),
+    // Brighter breast highlight for enamel relief on the panel crown.
+    f.mesh("Heron Breast Hi", sphere(0.10, 8, 6), plumeHi, {
+      position: [0, bodyY + 0.05, 0.12],
+      scale: [0.7, 0.5, 0.55],
+    }, { castShadow: false }),
+  );
+  // ── Two swept plume-grey wings folded against the body flanks.
+  for (const sx of [-1, 1]) {
+    parts.push(
+      f.mesh(`Heron Wing ${sx}`, sphere(0.16, 10, 8), plume, {
+        position: [sx * 0.10, bodyY + 0.02, -0.02],
+        scale: [0.36, 1.10, 0.95],
+        rotation: [0, sx * 0.18, sx * 0.24],
+      }, { castShadow: true, receiveShadow: true }),
+      // Slim darker plume shade strip along the folded wing seam.
+      f.mesh(`Heron Wing Shade ${sx}`, sphere(0.12, 8, 6), plumeShade, {
+        position: [sx * 0.13, bodyY - 0.05, -0.05],
+        scale: [0.30, 0.85, 0.70],
+        rotation: [0, sx * 0.18, sx * 0.24],
+      }, { castShadow: false }),
+      // Slim highlight sliver along the wing crown for feather relief.
+      f.mesh(`Heron Wing Hi ${sx}`, sphere(0.10, 8, 6), plumeHi, {
+        position: [sx * 0.11, bodyY + 0.16, -0.02],
+        scale: [0.30, 0.30, 0.85],
+        rotation: [0, sx * 0.18, sx * 0.24],
+      }, { castShadow: false }),
+    );
+  }
+  // ── S-curved elongated bronze neck rising from the shoulders to the head.
+  parts.push(
+    f.mesh("Heron Neck Lower", cylinder(0.038, 0.036, 0.32, 10), bronze, {
+      position: [0, bodyY + 0.30, 0.04],
+      rotation: [-0.35, 0, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Heron Neck Mid", cylinder(0.036, 0.032, 0.28, 10), bronze, {
+      position: [0, bodyY + 0.52, -0.02],
+      rotation: [0.25, 0, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Heron Neck Upper", cylinder(0.032, 0.030, 0.30, 10), bronze, {
+      position: [0, bodyY + 0.76, 0.06],
+      rotation: [-0.28, 0, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter highlight strip along the neck front for cast relief.
+    f.mesh("Heron Neck Hi", cylinder(0.010, 0.010, 0.82, 6), bronzeHi, {
+      position: [0, bodyY + 0.52, 0.09],
+      rotation: [-0.10, 0, 0],
+    }, { castShadow: false }),
+  );
+  // ── Slim head atop the neck with a long tapered dagger bill.
+  const headY = bodyY + 0.94;
+  const headZ = 0.12;
+  parts.push(
+    f.mesh("Heron Head", sphere(0.070, 12, 10), bronze, {
+      position: [0, headY, headZ],
+      scale: [0.85, 0.75, 1.15],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter head-cap highlight for cast bronze relief.
+    f.mesh("Heron Head Hi", sphere(0.048, 10, 6), bronzeHi, {
+      position: [0, headY + 0.032, headZ],
+      scale: [0.85, 0.42, 0.85],
+    }, { castShadow: false }),
+    // Long tapered yellow dagger bill projecting forward.
+    f.mesh("Heron Bill", cone(0.024, 0.30, 8), billYellow, {
+      position: [0, headY - 0.010, headZ + 0.24],
+      rotation: [Math.PI / 2, 0, 0],
+    }, { castShadow: true }),
+    // Slim brighter yellow highlight along the bill top for polished relief.
+    f.mesh("Heron Bill Hi", cylinder(0.006, 0.006, 0.26, 6), billYellowHi, {
+      position: [0, headY + 0.012, headZ + 0.22],
+      rotation: [Math.PI / 2, 0, 0],
+    }, { castShadow: false }),
+    // Two glinting eye highlights on the sides of the head.
+    f.mesh("Heron Eye L", sphere(0.010, 8, 6), bronzeHi, {
+      position: [-0.048, headY + 0.020, headZ + 0.038],
+    }, { castShadow: false }),
+    f.mesh("Heron Eye R", sphere(0.010, 8, 6), bronzeHi, {
+      position: [0.048, headY + 0.020, headZ + 0.038],
+    }, { castShadow: false }),
+  );
+  // ── Two long trailing black nape crest feathers streaming back from the crown.
+  for (let i = 0; i < 2; i++) {
+    const dx = (i - 0.5) * 0.028;
+    parts.push(
+      f.mesh(`Heron Crest ${i}`, cone(0.014, 0.28, 6), crest, {
+        position: [dx, headY + 0.038, headZ - 0.18],
+        rotation: [0.75, 0, dx * 12],
+      }, { castShadow: true }),
+    );
+  }
+  // ── Short tapered tail plume flicked back at the rear of the body.
+  parts.push(
+    f.mesh("Heron Tail", cone(0.05, 0.22, 6), plume, {
+      position: [0, bodyY - 0.06, -0.22],
+      rotation: [-0.60, 0, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter highlight strip along the tail crown for plume relief.
+    f.mesh("Heron Tail Hi", box(0.020, 0.008, 0.20), plumeHi, {
+      position: [0, bodyY + 0.02, -0.22],
+      rotation: [-0.60, 0, 0],
+    }, { castShadow: false }),
+  );
+  // ── Slim engraved plaque tablet on the plinth's south face.
+  parts.push(
+    f.mesh("Heron Plaque", box(0.30, 0.10, 0.018), bronzeHi, {
+      position: [0, 0.50, 0.235],
+    }, { castShadow: false }),
+    f.mesh("Heron Plaque Bead L", sphere(0.012, 8, 6), bronzeHi, {
+      position: [-0.1, 0.50, 0.245],
+    }, { castShadow: false }),
+    f.mesh("Heron Plaque Bead C", sphere(0.012, 8, 6), bronzeHi, {
+      position: [0, 0.50, 0.245],
+    }, { castShadow: false }),
+    f.mesh("Heron Plaque Bead R", sphere(0.012, 8, 6), bronzeHi, {
+      position: [0.1, 0.50, 0.245],
+    }, { castShadow: false }),
+  );
+  return f.group("Heron Statue", parts, { position: pos });
+}
+
+/* ────────────────────── pass 47 — door name frame ────────────────────── */
+
+/**
+ * Forty-seventh-pass house detail — a polished brass Victorian door name-card
+ * frame plate pinned across the front door slab above the number plate. A
+ * slim rectangular brass backplate carries a slim glass viewing pane over a
+ * cream calling-card dab (with three raised dark-ink name-line pips reading
+ * as engraved name lines), a slim brass bezel ring surrounds the glass pane
+ * and four corner rivets pin the plate to the door slab. Reuses the copper-
+ * patina pair tinted toward warm brass so the polished metal reads as
+ * fitted relief against the door slab.
+ */
+function buildDoorNameFrame(f: NodeFactory): SceneNode {
+  const brass: MaterialDef = {
+    color: C.doorNameBrass,
+    roughness: 0.42,
+    metalness: 0.85,
+    texture: "copper-patina",
+    textureScale: [0.4, 0.4],
+    bumpMap: "copper-patina-bump",
+    bumpScale: 0.012,
+  };
+  const brassHi = std(C.doorNameHi, 0.32, { metalness: 0.92 });
+  const brassShade = std(C.doorNameShade, 0.85, { metalness: 0.55, flatShading: true });
+  const glass: MaterialDef = {
+    color: C.doorNameGlass,
+    roughness: 0.20,
+    metalness: 0.20,
+    transparent: true,
+    opacity: 0.55,
+  };
+  const card = std(C.doorNameCard, 0.72, { metalness: 0.08 });
+  const ink = std(C.doorNameInk, 0.85, { metalness: 0.15, flatShading: true });
+  const parts: SceneNode[] = [];
+  const px = DOOR_NAME_FRAME_POS[0];
+  const py = DOOR_NAME_FRAME_POS[1];
+  const pz = DOOR_NAME_FRAME_POS[2];
+  const plateW = 0.34;
+  const plateH = 0.12;
+  // ── Slim rectangular brass backplate pinned to the door slab.
+  parts.push(
+    f.mesh("Door Name Plate", box(plateW, plateH, 0.012), brass, {
+      position: [px, py, pz],
+    }, { castShadow: false, receiveShadow: true }),
+    // Slim brighter highlight rail along the plate crown for edge relief.
+    f.mesh("Door Name Plate Hi", box(plateW - 0.04, 0.010, 0.014), brassHi, {
+      position: [px, py + plateH / 2 - 0.012, pz + 0.001],
+    }, { castShadow: false }),
+    // Slim darker shaded rail along the plate base for edge relief.
+    f.mesh("Door Name Plate Shade", box(plateW - 0.04, 0.008, 0.014), brassShade, {
+      position: [px, py - plateH / 2 + 0.010, pz + 0.001],
+    }, { castShadow: false }),
+  );
+  // ── Cream calling-card dab tucked behind the glass pane.
+  const cardW = plateW - 0.08;
+  const cardH = plateH - 0.04;
+  parts.push(
+    f.mesh("Door Name Card", box(cardW, cardH, 0.004), card, {
+      position: [px, py, pz + 0.008],
+    }, { castShadow: false }),
+  );
+  // ── Three raised dark-ink name-line pips reading as engraved name lines.
+  for (let i = 0; i < 3; i++) {
+    const dy = (i - 1) * 0.026;
+    const lw = i === 1 ? cardW * 0.72 : cardW * 0.55;
+    parts.push(
+      f.mesh(`Door Name Line ${i}`, box(lw, 0.006, 0.003), ink, {
+        position: [px, py + dy, pz + 0.011],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Glass viewing pane over the card, ringed by a slim brass bezel.
+  parts.push(
+    f.mesh("Door Name Glass", box(cardW + 0.010, cardH + 0.010, 0.004), glass, {
+      position: [px, py, pz + 0.013],
+    }, { castShadow: false }),
+    // Slim brass bezel — a slim rail on each side of the glass pane.
+    f.mesh("Door Name Bezel T", box(cardW + 0.030, 0.008, 0.006), brass, {
+      position: [px, py + cardH / 2 + 0.008, pz + 0.014],
+    }, { castShadow: false }),
+    f.mesh("Door Name Bezel B", box(cardW + 0.030, 0.008, 0.006), brass, {
+      position: [px, py - cardH / 2 - 0.008, pz + 0.014],
+    }, { castShadow: false }),
+    f.mesh("Door Name Bezel L", box(0.008, cardH + 0.010, 0.006), brass, {
+      position: [px - cardW / 2 - 0.008, py, pz + 0.014],
+    }, { castShadow: false }),
+    f.mesh("Door Name Bezel R", box(0.008, cardH + 0.010, 0.006), brass, {
+      position: [px + cardW / 2 + 0.008, py, pz + 0.014],
+    }, { castShadow: false }),
+  );
+  // ── Four corner rivets pinning the plate to the door slab.
+  for (const sx of [-1, 1]) {
+    for (const sy of [-1, 1]) {
+      parts.push(
+        f.mesh(`Door Name Rivet ${sx} ${sy}`, sphere(0.010, 8, 6), brassHi, {
+          position: [
+            px + sx * (plateW / 2 - 0.014),
+            py + sy * (plateH / 2 - 0.014),
+            pz + 0.008,
+          ],
+        }, { castShadow: false }),
+      );
+    }
+  }
+  return f.group("Door Name Frame", parts);
+}
+
+/* ────────────────────── pass 47 — salt marsh ────────────────────── */
+
+/**
+ * Far-east tidal salt marsh plane east of the oyster bed. Carries a peat-
+ * toned muddy salt-marsh floor, a slim peat-mud west apron overlapping the
+ * oyster bed east edge so the ground layer has no holes at the seam, a
+ * meandering brackish tidal creek cutting south-to-north with a darker
+ * deep-water core and a foam-fringe rim, six tussocks of tall salt-hay
+ * grass, three woven wooden eel-trap baskets partly submerged in the creek,
+ * a slim stilted boardwalk observation deck along the east edge of the
+ * creek with a warm-glow lantern post, a peaked-shingle marsh watchtower
+ * at the northeast corner on stilt posts and a slim woven jute eel-fishing
+ * net drying on an A-frame pole rack against the watchtower east wall.
+ */
+function buildFarEastSaltMarsh(f: NodeFactory): SceneNode {
+  return f.group("Far East Salt Marsh", [
+    // Salt-marsh peat-toned muddy tidal ground plane.
+    f.mesh(
+      "Salt Marsh Ground",
+      plane(SALT_MARSH_W, SALT_MARSH_D),
+      std(C.saltMarshMud, 0.95, {
+        texture: "peat-moor",
+        textureScale: [3, 3],
+        bumpMap: "peat-moor-bump",
+        bumpScale: 0.06,
+        metalness: 0.04,
+      }),
+      { position: SALT_MARSH_POS, rotation: [-Math.PI / 2, 0, 0] },
+      { receiveShadow: true },
+    ),
+    // West apron — overlaps the oyster bed east edge with a slim peat-mud
+    // strip so the seam reads as a continuous mud-into-mud join with no
+    // holes at the ground layer.
+    f.mesh(
+      "Salt Marsh West Apron",
+      plane(3, SALT_MARSH_D),
+      std(C.saltMarshApronMud, 0.95, {
+        texture: "peat-moor",
+        textureScale: [1, 4],
+        bumpMap: "peat-moor-bump",
+        bumpScale: 0.05,
+      }),
+      {
+        position: [
+          SALT_MARSH_POS[0] - SALT_MARSH_W / 2 + 1.5,
+          -0.055,
+          SALT_MARSH_POS[2],
+        ],
+        rotation: [-Math.PI / 2, 0, 0],
+      },
+      { receiveShadow: true },
+    ),
+    buildSaltMarshCreek(f, SALT_MARSH_CREEK_POS),
+    buildSaltHayTussocks(f),
+    buildEelTraps(f),
+    buildBoardwalkDeck(f, SALT_MARSH_DECK_POS),
+    buildMarshWatchtower(f, SALT_MARSH_TOWER_POS),
+    buildEelNetRack(f, SALT_MARSH_NET_POS),
+  ]);
+}
+
+/**
+ * Meandering brackish tidal creek cutting south-to-north across the plot —
+ * a slim translucent water strip with a darker deep-water core and a slim
+ * foam-fringe rim of rimmed silt dabs reading as tidal wash on the mud.
+ */
+function buildSaltMarshCreek(f: NodeFactory, pos: [number, number, number]): SceneNode {
+  const water: MaterialDef = {
+    color: C.saltMarshCreek,
+    roughness: 0.28,
+    metalness: 0.2,
+    transparent: true,
+    opacity: 0.85,
+  };
+  const waterDeep: MaterialDef = {
+    color: C.saltMarshCreekDeep,
+    roughness: 0.32,
+    metalness: 0.2,
+    transparent: true,
+    opacity: 0.92,
+  };
+  const foam = std(C.saltMarshCreekFoam, 0.6, { metalness: 0.08 });
+  const parts: SceneNode[] = [];
+  // Three overlapping meandering creek segments running south-to-north.
+  const segments = [
+    { dx: -0.6, dz: -3.0, len: 4.0, rot: 0.20, w: 1.30 },
+    { dx: 0.3, dz: 0.0, len: 4.0, rot: -0.16, w: 1.20 },
+    { dx: -0.2, dz: 3.0, len: 4.0, rot: 0.12, w: 1.30 },
+  ];
+  for (let i = 0; i < segments.length; i++) {
+    const s = segments[i]!;
+    parts.push(
+      f.mesh(`Creek Seg ${i}`, box(s.w, 0.024, s.len), water, {
+        position: [s.dx, 0.05, s.dz],
+        rotation: [0, s.rot, 0],
+      }, { castShadow: false }),
+      f.mesh(`Creek Seg Deep ${i}`, box(s.w * 0.55, 0.016, s.len * 0.85), waterDeep, {
+        position: [s.dx, 0.058, s.dz],
+        rotation: [0, s.rot, 0],
+      }, { castShadow: false }),
+    );
+  }
+  // Foam-fringe silt dabs ringing the creek edges along the western bank.
+  const dabs = 22;
+  for (let i = 0; i < dabs; i++) {
+    const t = i / (dabs - 1);
+    const dz = -5.5 + t * 11.0;
+    const dx = -0.85 + Math.sin(t * 5.5) * 0.35 + (i % 2 === 0 ? -0.04 : 0.04);
+    parts.push(
+      f.mesh(`Creek Foam L ${i}`, sphere(0.10, 6, 5), foam, {
+        position: [dx, 0.06, dz],
+        scale: [1.0, 0.28, 0.9],
+      }, { castShadow: false }),
+      f.mesh(`Creek Foam R ${i}`, sphere(0.10, 6, 5), foam, {
+        position: [-dx + 0.10, 0.06, dz],
+        scale: [1.0, 0.28, 0.9],
+      }, { castShadow: false }),
+    );
+  }
+  return f.group("Salt Marsh Creek", parts, { position: pos });
+}
+
+/**
+ * Six tussocks of tall salt-hay grass scattered across the flats — each
+ * tussock a slim mud mound topped by a fan of five to seven upright green
+ * blades with a brighter crown highlight and a darker shaded base seam.
+ */
+function buildSaltHayTussocks(f: NodeFactory): SceneNode {
+  const hay: MaterialDef = {
+    color: C.saltHayGreen,
+    roughness: 0.78,
+    metalness: 0.05,
+    flatShading: true,
+  };
+  const hayHi = std(C.saltHayGreenHi, 0.6, { flatShading: true });
+  const hayShade = std(C.saltHayGreenShade, 0.9, { flatShading: true });
+  const mud = std(C.saltMarshMudHi, 0.9, { flatShading: true });
+  const parts: SceneNode[] = [];
+  for (let i = 0; i < SALT_HAY_TUSSOCKS.length; i++) {
+    const p = SALT_HAY_TUSSOCKS[i]!;
+    const x = p[0];
+    const z = p[1];
+    // Slim mud mound at the tussock base.
+    parts.push(
+      f.mesh(`Tussock Mound ${i}`, cylinder(0.20, 0.24, 0.06, 8), mud, {
+        position: [x, 0.03, z],
+      }, { castShadow: false, receiveShadow: true }),
+    );
+    // Fan of five to seven upright blades rising from the mound.
+    const blades = 5 + (i % 3);
+    for (let k = 0; k < blades; k++) {
+      const a = (k / blades) * Math.PI * 2 + i * 0.5;
+      const dx = Math.cos(a) * (0.04 + (k % 2) * 0.03);
+      const dz = Math.sin(a) * (0.04 + (k % 2) * 0.03);
+      const bh = 0.28 + (k % 3) * 0.06;
+      const lean = (k % 2 === 0 ? 1 : -1) * 0.10;
+      parts.push(
+        f.mesh(`Tussock Blade ${i}-${k}`, cone(0.014, bh, 5), hay, {
+          position: [x + dx, 0.06 + bh / 2, z + dz],
+          rotation: [lean * 0.6, a, lean],
+        }, { castShadow: true }),
+      );
+    }
+    // Slim brighter crown highlight cap at the top of the blade cluster.
+    parts.push(
+      f.mesh(`Tussock Hi ${i}`, sphere(0.06, 6, 5), hayHi, {
+        position: [x, 0.36, z],
+        scale: [1.0, 0.4, 1.0],
+      }, { castShadow: false }),
+      // Slim darker shaded base seam curling around the mound.
+      f.mesh(`Tussock Shade ${i}`, cylinder(0.19, 0.22, 0.020, 8), hayShade, {
+        position: [x, 0.06, z],
+      }, { castShadow: false }),
+    );
+  }
+  return f.group("Salt Hay Tussocks", parts);
+}
+
+/**
+ * Three woven wooden eel-trap baskets partly submerged in the creek — each
+ * trap a tapered woven cylindrical basket on two short stakes with a slim
+ * funnel mouth pointing upstream and a slim ringed weave hoop girdling the
+ * basket for structural relief.
+ */
+function buildEelTraps(f: NodeFactory): SceneNode {
+  const wood: MaterialDef = {
+    color: C.eelTrapWood,
+    roughness: 0.85,
+    metalness: 0.02,
+    texture: "wood",
+    textureScale: [1.0, 1.0],
+    flatShading: true,
+  };
+  const woodHi = std(C.eelTrapWoodHi, 0.7, { flatShading: true });
+  const weave = std(C.eelTrapWeave, 0.9, { flatShading: true });
+  const parts: SceneNode[] = [];
+  for (let i = 0; i < EEL_TRAPS.length; i++) {
+    const t = EEL_TRAPS[i]!;
+    // Two short stakes anchoring the trap to the creek bed.
+    for (const sz of [-1, 1]) {
+      const cA = Math.cos(t.rot);
+      const sA = Math.sin(t.rot);
+      const lx = 0;
+      const lz = sz * 0.22;
+      const wx = t.x + lx * cA - lz * sA;
+      const wz = t.z + lx * sA + lz * cA;
+      parts.push(
+        f.mesh(`Eel Trap Stake ${i} ${sz}`, cylinder(0.020, 0.024, 0.32, 8), wood, {
+          position: [wx, 0.14, wz],
+        }, { castShadow: true }),
+      );
+    }
+    // Tapered woven cylindrical basket body lying against the stakes.
+    parts.push(
+      f.mesh(`Eel Trap Body ${i}`, cylinder(0.10, 0.06, 0.50, 12), wood, {
+        position: [t.x, 0.16, t.z],
+        rotation: [Math.PI / 2, t.rot, 0],
+      }, { castShadow: true, receiveShadow: true }),
+      // Slim brighter weave highlight along the basket top for hoop relief.
+      f.mesh(`Eel Trap Hi ${i}`, cylinder(0.098, 0.058, 0.010, 12), woodHi, {
+        position: [t.x, 0.20, t.z],
+        rotation: [Math.PI / 2, t.rot, 0],
+      }, { castShadow: false }),
+      // Slim ringed weave hoop girdling the basket mid-span.
+      f.mesh(`Eel Trap Ring ${i}`, cylinder(0.104, 0.104, 0.018, 12), weave, {
+        position: [t.x, 0.16, t.z],
+        rotation: [Math.PI / 2, t.rot, 0],
+      }, { castShadow: false }),
+    );
+    // Slim funnel mouth at the basket end pointing upstream.
+    const cA = Math.cos(t.rot);
+    const sA = Math.sin(t.rot);
+    const fx = t.x + 0.30 * cA;
+    const fz = t.z + 0.30 * sA;
+    parts.push(
+      f.mesh(`Eel Trap Funnel ${i}`, cone(0.08, 0.16, 8), wood, {
+        position: [fx, 0.16, fz],
+        rotation: [Math.PI / 2, t.rot, 0],
+      }, { castShadow: true }),
+    );
+  }
+  return f.group("Eel Traps", parts);
+}
+
+/**
+ * Slim stilted boardwalk observation deck along the east edge of the creek
+ * — a slim plank deck on six stilt posts with a knotted-rope handrail on
+ * both sides and a warm-glow lantern post at the north end reading as a
+ * marsh-walker's lookout.
+ */
+function buildBoardwalkDeck(f: NodeFactory, pos: [number, number, number]): SceneNode {
+  const wood: MaterialDef = {
+    color: C.boardwalkWood,
+    roughness: 0.85,
+    metalness: 0.02,
+    texture: "wood",
+    textureScale: [1.2, 1.2],
+    flatShading: true,
+  };
+  const woodHi = std(C.boardwalkWoodHi, 0.7, { flatShading: true });
+  const rope = std(C.ropeJute, 0.9, { flatShading: true });
+  const glow = std(C.boardwalkLanternGlow, 0.32, { metalness: 0.15 });
+  const parts: SceneNode[] = [];
+  // ── Six stilt posts along the deck length.
+  for (let i = 0; i < 6; i++) {
+    const dz = (i - 2.5) * 0.85;
+    for (const sx of [-1, 1]) {
+      parts.push(
+        f.mesh(`Deck Post ${i} ${sx}`, cylinder(0.045, 0.050, 0.44, 8), wood, {
+          position: [sx * 0.28, 0.22, dz],
+        }, { castShadow: true, receiveShadow: true }),
+      );
+    }
+  }
+  // ── Slim plank deck across the posts.
+  parts.push(
+    f.mesh("Deck Planks", box(0.72, 0.05, 4.60), wood, {
+      position: [0, 0.46, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim highlight rail along the deck crown for edge relief.
+    f.mesh("Deck Planks Hi", box(0.68, 0.020, 4.50), woodHi, {
+      position: [0, 0.488, 0],
+    }, { castShadow: false }),
+  );
+  // ── Knotted-rope handrails on both sides of the deck.
+  for (const sx of [-1, 1]) {
+    parts.push(
+      f.mesh(`Deck Rail ${sx}`, cylinder(0.014, 0.014, 4.60, 6), rope, {
+        position: [sx * 0.34, 0.72, 0],
+        rotation: [Math.PI / 2, 0, 0],
+      }, { castShadow: false }),
+    );
+    // Slim rail posts every stilt for rail support.
+    for (let i = 0; i < 6; i++) {
+      const dz = (i - 2.5) * 0.85;
+      parts.push(
+        f.mesh(`Deck Rail Post ${i} ${sx}`, cylinder(0.020, 0.020, 0.26, 6), wood, {
+          position: [sx * 0.34, 0.58, dz],
+        }, { castShadow: false }),
+      );
+    }
+  }
+  // ── Warm-glow lantern post at the north end of the deck.
+  parts.push(
+    f.mesh("Deck Lantern Post", cylinder(0.028, 0.028, 0.60, 8), wood, {
+      position: [0, 0.78, 2.30],
+    }, { castShadow: true }),
+    f.mesh("Deck Lantern Glow", box(0.16, 0.20, 0.16), glow, {
+      position: [0, 1.14, 2.30],
+    }, { castShadow: false }),
+    // Slim brighter cap crown on top of the lantern for tinsmith relief.
+    f.mesh("Deck Lantern Cap", cone(0.12, 0.08, 4), woodHi, {
+      position: [0, 1.28, 2.30],
+      rotation: [0, Math.PI / 4, 0],
+    }, { castShadow: false }),
+  );
+  return f.group("Boardwalk Deck", parts, { position: pos });
+}
+
+/**
+ * Peaked-shingle marsh watchtower at the northeast corner of the plot on
+ * four short stilt posts with a slim plank wall, a glowing lookout window
+ * and a pitched shingle roof cap crown.
+ */
+function buildMarshWatchtower(f: NodeFactory, pos: [number, number, number]): SceneNode {
+  const wall: MaterialDef = {
+    color: C.watchtowerWood,
+    roughness: 0.85,
+    metalness: 0.02,
+    texture: "wood",
+    textureScale: [1.2, 1.2],
+    flatShading: true,
+  };
+  const wallHi = std(C.watchtowerWoodHi, 0.7, { flatShading: true });
+  const roof = std(C.watchtowerRoof, 0.85, { flatShading: true });
+  const roofHi = std(C.watchtowerRoofHi, 0.7, { flatShading: true });
+  const post = std(C.watchtowerWood, 0.9, { flatShading: true });
+  const glow = std(C.watchtowerGlow, 0.32, { metalness: 0.15 });
+  const parts: SceneNode[] = [];
+  // ── Four stilt posts pressed into the mud below the tower floor.
+  for (const sx of [-1, 1]) {
+    for (const sz of [-1, 1]) {
+      parts.push(
+        f.mesh(`Watchtower Post ${sx} ${sz}`, cylinder(0.06, 0.07, 1.25, 8), post, {
+          position: [sx * 0.55, 0.63, sz * 0.55],
+        }, { castShadow: true, receiveShadow: true }),
+      );
+    }
+  }
+  // ── Cabin floor slab across the stilts.
+  parts.push(
+    f.mesh("Watchtower Floor", box(1.36, 0.06, 1.36), post, {
+      position: [0, 1.26, 0],
+    }, { castShadow: true, receiveShadow: true }),
+  );
+  // ── Four plank walls above the floor.
+  parts.push(
+    f.mesh("Watchtower Front", box(1.30, 0.90, 0.05), wall, {
+      position: [0, 1.74, 0.65],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Watchtower Back", box(1.30, 0.90, 0.05), wall, {
+      position: [0, 1.74, -0.65],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Watchtower Left", box(0.05, 0.90, 1.30), wall, {
+      position: [-0.65, 1.74, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Watchtower Right", box(0.05, 0.90, 1.30), wall, {
+      position: [0.65, 1.74, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim highlight cap along the top of each wall for eave relief.
+    f.mesh("Watchtower Eave Hi F", box(1.32, 0.03, 0.06), wallHi, {
+      position: [0, 2.17, 0.66],
+    }, { castShadow: false }),
+    f.mesh("Watchtower Eave Hi B", box(1.32, 0.03, 0.06), wallHi, {
+      position: [0, 2.17, -0.66],
+    }, { castShadow: false }),
+  );
+  // ── Glowing lookout window.
+  parts.push(
+    f.mesh("Watchtower Window", box(0.44, 0.32, 0.02), glow, {
+      position: [0, 1.80, 0.685],
+    }, { castShadow: false }),
+    f.mesh("Watchtower Window Trim T", box(0.48, 0.03, 0.03), wallHi, {
+      position: [0, 1.98, 0.69],
+    }, { castShadow: false }),
+    f.mesh("Watchtower Window Trim B", box(0.48, 0.03, 0.03), wallHi, {
+      position: [0, 1.62, 0.69],
+    }, { castShadow: false }),
+  );
+  // ── Pitched shingle roof cap crown — two sloped panels forming a peak.
+  const roofY = 2.40;
+  parts.push(
+    f.mesh("Watchtower Roof L", box(0.86, 0.05, 1.44), roof, {
+      position: [-0.35, roofY, 0],
+      rotation: [0, 0, 0.62],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Watchtower Roof R", box(0.86, 0.05, 1.44), roof, {
+      position: [0.35, roofY, 0],
+      rotation: [0, 0, -0.62],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter ridge cap along the roof peak for shingle relief.
+    f.mesh("Watchtower Ridge Hi", box(0.08, 0.03, 1.44), roofHi, {
+      position: [0, roofY + 0.30, 0],
+    }, { castShadow: false }),
+  );
+  return f.group("Marsh Watchtower", parts, { position: pos });
+}
+
+/**
+ * Slim woven jute eel-fishing net drying on an A-frame pole rack leaning
+ * against the watchtower east wall — two crossed A-frame support poles
+ * carry a slim slack jute net panel with a slim ropewalk knot border along
+ * the top and a scatter of six knotted mesh dabs across the net face for
+ * weave relief.
+ */
+function buildEelNetRack(f: NodeFactory, pos: [number, number, number]): SceneNode {
+  const wood: MaterialDef = {
+    color: C.watchtowerWood,
+    roughness: 0.85,
+    metalness: 0.02,
+    flatShading: true,
+  };
+  const jute = std(C.eelNetJute, 0.85, { flatShading: true });
+  const juteHi = std(C.eelNetJuteHi, 0.7, { flatShading: true });
+  const knot = std(C.eelNetKnot, 0.9, { flatShading: true });
+  const parts: SceneNode[] = [];
+  // ── A-frame pole rack — two crossed supports at each end.
+  for (const sx of [-1, 1]) {
+    parts.push(
+      f.mesh(`Net Pole A ${sx}`, cylinder(0.028, 0.028, 1.30, 8), wood, {
+        position: [sx * 0.36, 0.65, -0.05],
+        rotation: [0, 0, -sx * 0.24],
+      }, { castShadow: true }),
+      f.mesh(`Net Pole B ${sx}`, cylinder(0.028, 0.028, 1.30, 8), wood, {
+        position: [sx * 0.36, 0.65, 0.05],
+        rotation: [0, 0, sx * 0.24],
+      }, { castShadow: true }),
+    );
+  }
+  // ── Slim horizontal cross-beam near the top of the A-frame supports.
+  parts.push(
+    f.mesh("Net Cross Beam", cylinder(0.024, 0.024, 0.90, 8), wood, {
+      position: [0, 1.16, 0],
+      rotation: [Math.PI / 2, 0, Math.PI / 2],
+    }, { castShadow: true }),
+  );
+  // ── Slim slack jute net panel draped across the beam.
+  parts.push(
+    f.mesh("Net Panel", box(0.86, 0.60, 0.020), jute, {
+      position: [0, 0.86, 0],
+      scale: [1.0, 1.0, 1.0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter jute highlight rail along the net crown for weave relief.
+    f.mesh("Net Panel Hi", box(0.80, 0.030, 0.024), juteHi, {
+      position: [0, 1.14, 0.001],
+    }, { castShadow: false }),
+  );
+  // ── Scatter of six knotted mesh dabs across the net face.
+  for (let i = 0; i < 6; i++) {
+    const dx = ((i % 3) - 1) * 0.24;
+    const dy = 0.72 + Math.floor(i / 3) * 0.20;
+    parts.push(
+      f.mesh(`Net Knot ${i}`, sphere(0.024, 6, 5), knot, {
+        position: [dx, dy, 0.012],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Slim ropewalk knot border along the net's top edge.
+  for (let i = 0; i < 8; i++) {
+    const dx = -0.36 + i * 0.10;
+    parts.push(
+      f.mesh(`Net Border Knot ${i}`, sphere(0.016, 6, 5), juteHi, {
+        position: [dx, 1.14, 0.014],
+      }, { castShadow: false }),
+    );
+  }
+  return f.group("Eel Net Rack", parts, { position: pos });
+}
+
 /* ───────────────────────── document ───────────────────────── */
 
 /**
@@ -38654,6 +39598,58 @@ function buildOysterTongs(f: NodeFactory, pos: [number, number, number]): SceneN
  *    shingle roof cap crown, and a slim long-handled wooden oyster-tong
  *    pole leaning against the shack east wall with a broad splayed tong
  *    scoop head at the base reading as a harvester's oyster rake.
+ *  - Forty-seventh pass — courtyard: a Victorian bronze grey heron statue
+ *    on a fluted marble pedestal, parked on the back-east outside-fence
+ *    lawn east of the kingfisher (at x=15.5) so it extends the marching
+ *    line of marble-pedestal bestiary sentinels eastward along the back
+ *    perimeter and ties thematically to the neighbouring far-east water-
+ *    lily pond, oyster bed and salt marsh scene planes — the heron stands
+ *    upright on the plinth cap in a stalking pose, lifted on one folded
+ *    bronze leg with the other tucked, an S-curved elongated neck rising
+ *    to a slim head with a long tapered yellow dagger bill, two slim
+ *    swept plume-grey wings folded against the flanks, a slim tucked
+ *    plume-grey chest breast panel and two long trailing black nape crest
+ *    feathers streaming back from the crown (the bronze body, legs, neck
+ *    and wings reuse the existing `copper-patina` colour + bump pair so
+ *    the verdigris reads as crusted relief, the plume-grey wings and
+ *    breast panel read as soft enamel inlay against the bronze, and the
+ *    plinth reuses the existing `marble` colour + bump pair so the stone
+ *    reads with veined relief). House: a polished brass Victorian door
+ *    name-card frame plate pinned across the front door slab above the
+ *    number plate, sitting between the number plate and the peephole so
+ *    the front-door hardware line reads as a complete Victorian fitting
+ *    suite — a slim rectangular brass backplate carries a slim glass
+ *    viewing pane over a cream calling-card dab (with three raised
+ *    dark-ink name-line pips reading as an engraved name), a slim brass
+ *    bezel ring surrounds the glass pane and four corner rivets pin the
+ *    plate to the door slab (companion to the doorbell, kickplate, bell
+ *    pull, knocker, letter slot, number plate, peephole, pull handle,
+ *    escutcheon, knob, hinges, threshold sill, carriage lanterns, address
+ *    plaque and pine-needle wreath). The frame reuses the existing
+ *    `copper-patina` colour + bump pair tinted toward warm brass (sharing
+ *    the pass-38 brass palette) so the polished metal reads as fitted
+ *    relief against the door slab. Scene: a far-east tidal salt marsh
+ *    plane east of the oyster bed — a peat-toned muddy salt-marsh floor
+ *    surfaced with the existing `peat-moor` colour map paired with its
+ *    bump depth map so the brackish tidal mud reads as raised relief at
+ *    glancing sun, a slim peat-mud west apron overlapping the oyster bed
+ *    east edge so the ground layer has no holes at the seam, a
+ *    meandering brackish tidal creek cutting south-to-north across the
+ *    plot with a darker deep-water core and a foam-fringe rim, six
+ *    tussocks of tall salt-hay grass scattered across the flats (each a
+ *    slim mud mound topped by a fan of five to seven upright blades with
+ *    a brighter crown highlight and a darker shaded base seam), three
+ *    woven wooden eel-trap baskets partly submerged in the creek (each a
+ *    tapered woven cylindrical basket on two short stakes with a slim
+ *    funnel mouth pointing upstream and a slim ringed weave hoop
+ *    girdling the basket), a slim stilted boardwalk observation deck
+ *    along the east edge of the creek on six stilt posts with a knotted-
+ *    rope handrail on both sides and a warm-glow lantern post at the
+ *    north end, a peaked-shingle marsh watchtower at the northeast
+ *    corner on four short stilt posts with a slim plank wall, a glowing
+ *    lookout window and a pitched shingle roof cap crown, and a slim
+ *    woven jute eel-fishing net drying on an A-frame pole rack leaning
+ *    against the watchtower east wall.
  *
  * Trees route around every courtyard prop. Deterministic: every call produces
  * the same ids and randomised positions.
@@ -38782,6 +39778,8 @@ export function buildDollhouseDocument(): DollhouseDocument {
     { x: PHEASANT_STATUE_POS[0], z: PHEASANT_STATUE_POS[2], r: 0.9 },
     // Forty-sixth-pass keep-out — bronze kingfisher statue east of the duck on the back-east outside-fence lawn.
     { x: KINGFISHER_STATUE_POS[0], z: KINGFISHER_STATUE_POS[2], r: 0.9 },
+    // Forty-seventh-pass keep-out — bronze grey heron statue east of the kingfisher on the back-east outside-fence lawn.
+    { x: HERON_STATUE_POS[0], z: HERON_STATUE_POS[2], r: 0.9 },
   ];
   const garden = f.group("Garden", [
     buildLawn(f),
@@ -38869,6 +39867,7 @@ export function buildDollhouseDocument(): DollhouseDocument {
     buildDuckStatue(f, DUCK_STATUE_POS),
     buildPheasantStatue(f, PHEASANT_STATUE_POS),
     buildKingfisherStatue(f, KINGFISHER_STATUE_POS),
+    buildHeronStatue(f, HERON_STATUE_POS),
   ]);
   const meadow = buildBackMeadow(f);
   const orchard = buildSideOrchard(f);
@@ -38911,6 +39910,7 @@ export function buildDollhouseDocument(): DollhouseDocument {
   const feWaterLilyPond = buildFarEastWaterLilyPond(f);
   const feCranberryBog = buildFarEastCranberryBog(f);
   const feOysterBed = buildFarEastOysterBed(f);
+  const feSaltMarsh = buildFarEastSaltMarsh(f);
   const house = f.group("House", [
     buildFloors(f),
     buildBackWall(f),
@@ -38977,6 +39977,7 @@ export function buildDollhouseDocument(): DollhouseDocument {
     buildDoorHinges(f),
     buildDoorThresholdSill(f),
     buildDoorBell(f),
+    buildDoorNameFrame(f),
   ]);
   const root: SceneNode = {
     id: "dh-root",
@@ -39026,6 +40027,7 @@ export function buildDollhouseDocument(): DollhouseDocument {
       feWaterLilyPond,
       feCranberryBog,
       feOysterBed,
+      feSaltMarsh,
       house,
     ],
   };
