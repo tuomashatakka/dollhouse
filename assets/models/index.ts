@@ -1,6 +1,6 @@
 // Enhanced dollhouse model — a snapshot imported from
 // packages/editor/src/presets/, with incrementally enhanced meshes for the
-// house and its courtyard, layered over forty-five enhancement passes.
+// house and its courtyard, layered over forty-seven enhancement passes.
 //   Pass 1 — courtyard: flower beds, path hedges, a slatted bench, a stone
 //   bird bath, a lamp post and a picket garden gate; house: a brick chimney,
 //   window dressing (shutters + flower boxes) and a tiled roof ridge.
@@ -1468,6 +1468,52 @@
 //   cap crown, and a slim long-handled wooden oyster-tong pole
 //   leaning against the shack east wall with a broad splayed tong
 //   scoop head at the base.
+//   Pass 47 — courtyard: a Victorian bronze grey heron statue on a
+//   fluted marble pedestal, parked on the back-east outside-fence
+//   lawn east of the kingfisher (at x=17.0) so it extends the
+//   marching line of marble-pedestal bestiary sentinels eastward
+//   along the back perimeter — the heron stands upright on the
+//   plinth cap in a stalking pose, lifted on one folded bronze leg
+//   with the other tucked, an S-curved elongated neck rising to a
+//   slim head with a long tapered yellow dagger bill, two slim
+//   swept plume-grey wings folded against the flanks, a slim
+//   tucked plume-grey chest breast panel and two long trailing
+//   black nape crest feathers streaming back from the crown (the
+//   bronze body, legs, neck and wings reuse the existing `copper-
+//   patina` colour + bump pair for verdigris relief, the plume-
+//   grey wings and breast panel read as soft enamel inlay, and the
+//   plinth reuses the existing `marble` colour + bump pair for
+//   veined stone relief). House: a polished brass Victorian door
+//   name-card frame plate pinned across the front door slab above
+//   the number plate — a slim rectangular brass backplate carries
+//   a slim glass viewing pane over a cream calling-card dab (with
+//   three raised dark-ink name-line pips reading as an engraved
+//   name), a slim brass bezel ring surrounds the glass pane and
+//   four corner rivets pin the plate to the door slab (companion
+//   to the doorbell, kickplate, bell pull, knocker, letter slot,
+//   number plate, peephole, pull handle, escutcheon, knob, hinges,
+//   threshold sill, carriage lanterns, address plaque and pine-
+//   needle wreath). The frame reuses the existing `copper-patina`
+//   colour + bump pair tinted toward warm brass so the polished
+//   metal reads as fitted relief against the door slab. Scene: a
+//   far-east tidal salt marsh plane east of the oyster bed — a
+//   peat-toned muddy salt-marsh floor surfaced with the existing
+//   `peat-moor` colour map paired with its bump depth map so the
+//   brackish tidal mud reads as raised relief at glancing sun, a
+//   slim peat-mud west apron overlapping the oyster bed east edge
+//   so the ground layer has no holes at the seam, a meandering
+//   brackish tidal creek cutting south-to-north across the plot
+//   with a darker deep-water core and a foam-fringe rim, six
+//   tussocks of tall salt-hay grass scattered across the flats,
+//   three woven wooden eel-trap baskets partly submerged in the
+//   creek, a slim stilted boardwalk observation deck along the
+//   east edge of the creek on six stilt posts with a knotted-rope
+//   handrail and a warm-glow lantern post at the north end, a
+//   peaked-shingle marsh watchtower at the northeast corner on
+//   four short stilt posts with a slim plank wall, a glowing
+//   lookout window and a pitched shingle roof cap crown, and a
+//   slim woven jute eel-fishing net drying on an A-frame pole
+//   rack leaning against the watchtower east wall.
 export { NodeFactory, mulberry32 } from "./builder.js";
 export {
   bakeBufferGeometry,
