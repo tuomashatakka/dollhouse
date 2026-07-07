@@ -22,30 +22,32 @@ import {
  *
  * This module is a snapshot of packages/editor/src/presets/dollhouse.ts with
  * incrementally enhanced meshes — see {@link buildDollhouseDocument}. The
- * latest enhancement (pass 47) extends the back-east outside-fence bestiary
- * line eastward past the kingfisher (at x=15.5) with a companion Victorian
- * bronze grey heron statue on a fluted marble pedestal (a tapered ovoid
- * bronze body upright in a stalking pose on one folded leg, an S-curved
- * elongated neck rising to a slim head, a long tapered yellow dagger bill,
- * two slim swept plume-grey wings folded against the flanks, a slim
- * plume-grey chest breast panel and two long trailing black nape crest
- * feathers streaming back from the crown), adds a polished brass Victorian
- * door name-card frame plate pinned to the front door slab above the
- * number plate (a slim rectangular brass backplate carrying a slim glass
- * viewing pane over a cream calling-card dab with three raised dark-ink
- * name-line pips, a slim brass bezel ring surrounding the glass and four
- * corner rivets pinning the plate, a companion to the doorbell, kickplate,
+ * latest enhancement (pass 48) extends the back-east outside-fence bestiary
+ * line eastward past the heron (at x=17.0) with a companion Victorian
+ * bronze osprey (fish hawk) statue on a fluted marble pedestal (a tapered
+ * ovoid bronze body upright in an alert perched pose, two folded plume-
+ * brown wings swept back against the flanks, a slim white breast panel
+ * wrapping the front, a slim hooked black bill and a slim silvered fish
+ * clutched in the talons), adds a slim wrought-iron porch boot-scraper
+ * bar planted on the porch apron just east of the doormat (two short
+ * square iron stakes anchoring a slim horizontal scraper blade with a
+ * slim brighter rail along its crown and a slim darker seam curling
+ * around its base, a companion to the doorbell, kickplate, name plate,
  * bell pull, knocker, letter slot, number plate, peephole, pull handle,
  * escutcheon, knob, hinges, threshold sill, carriage lanterns, address
  * plaque and pine-needle wreath) and extends the scene eastward with a
- * far-east tidal salt marsh ground plane east of the oyster bed carrying a
- * peat-toned muddy salt-marsh floor, a meandering brackish tidal creek
- * with a darker deep-water core and a foam-fringe rim, six tussocks of
- * tall salt-hay grass, three woven wooden eel-trap baskets partly
- * submerged in the creek, a slim stilted boardwalk observation deck with
- * a warm-glow lantern post, a peaked-shingle marsh watchtower at the
- * northeast corner on stilt posts and a slim woven jute eel-fishing net
- * drying on an A-frame pole rack against the watchtower east wall.
+ * far-east kelp cove ground plane east of the salt marsh carrying a warm
+ * sand-and-shingle coastal shore, a shallow translucent tidal water sheet
+ * with a darker deep-water core and a foam-fringe rim, eight slim kelp
+ * fronds rising from the water (each a tall tapered olive stalk with a
+ * slim ovoid float bladder and a slim rippled frond crown), three
+ * barnacle-encrusted grey tide rocks scattered along the west shore, a
+ * slim moored wooden dory beached on the sand with two crossed oars, a
+ * slim woven wooden lobster pot moored to a bobbing painted buoy and a
+ * slim shingled crab-catcher's shack on four stilt posts at the northeast
+ * corner with a pitched shingle roof and a slim drying rack of hung
+ * silvered fish silhouettes strung on a jute line along the shack's west
+ * wall.
  */
 const W = 7;
 const D = 5;
@@ -2427,6 +2429,81 @@ const EEL_TRAPS: { x: number; z: number; rot: number }[] = [
   { x: 283.0, z: 142.4, rot: 0.14 },
 ];
 
+/**
+ * Forty-eighth-pass courtyard prop — a Victorian bronze osprey (fish hawk)
+ * statue on a fluted marble pedestal parked on the back-east outside-fence
+ * lawn east of the heron (at x=17.0), so the marching line of marble-plinth
+ * bestiary sentinels extends one more step eastward along the back
+ * perimeter. The osprey stands upright on the plinth cap in an alert
+ * perched pose, two folded plume-brown wings swept back against the flanks,
+ * a slim white breast panel wrapping the front, a hooked black bill, two
+ * glinting bronze eye highlights and a slim silvered fish (a slim tapered
+ * ovoid clutched in the talons) reading as its just-caught prey. The bronze
+ * body, wings and legs reuse the existing `copper-patina` colour + bump pair
+ * so the verdigris reads as crusted relief on the cast metal, the plume-
+ * brown wing and white breast panels read as soft enamel inlay against the
+ * bronze, and the plinth reuses the existing `marble` colour + bump pair so
+ * the stone reads with veined relief.
+ */
+const OSPREY_STATUE_POS: [number, number, number] = [18.5, 0, -5.5];
+
+/**
+ * Forty-eighth-pass house detail — a slim wrought-iron boot-scraper bar
+ * planted on the porch apron just east of the doormat, so returning walkers
+ * can knock the mud off their boots before crossing the threshold. Two
+ * short square iron stakes anchor a slim horizontal scraper blade with a
+ * slim brighter rail along its crown for polished-iron relief and a slim
+ * darker seam curling around its base for shaded relief. The blade reuses
+ * the existing `copper-patina` colour + bump pair tinted toward dark
+ * wrought iron so the polished metal reads as fitted relief against the
+ * porch apron (a companion to the doorbell, kickplate, name plate, bell
+ * pull, knocker, letter slot, number plate, peephole, pull handle,
+ * escutcheon, knob, hinges, threshold sill, carriage lanterns, address
+ * plaque and pine-needle wreath).
+ */
+const BOOT_SCRAPER_POS: [number, number, number] = [0.62, 0, FRONT_Z + 0.42];
+
+/**
+ * Forty-eighth-pass scene extension — a far-east kelp cove plane east of the
+ * salt marsh. Carries a warm sand-and-shingle coastal shore surfaced with
+ * the existing `tropical-coast` colour map paired with its bump depth map
+ * so the wet shingle reads as raised relief at glancing sun, a slim peat-
+ * mud west apron overlapping the salt marsh east edge so the ground layer
+ * has no holes at the seam, a shallow translucent tidal water sheet
+ * blanketing the eastern half of the plot with a slim darker deep-water
+ * core and a slim foam-fringe rim, eight slim kelp fronds rising from the
+ * water (each a tall tapered olive stalk with a slim ovoid float bladder
+ * and a slim rippled frond crown), three barnacle-encrusted grey tide
+ * rocks scattered along the west shore, a slim moored wooden dory beached
+ * on the sand with two crossed oars, a slim woven wooden lobster pot
+ * moored to a bobbing painted buoy on the shore and a slim shingled crab-
+ * catcher's shack on four stilt posts at the northeast corner with a
+ * pitched shingle roof and a slim drying rack of hung silvered fish
+ * silhouettes strung on a jute line along the shack's west wall.
+ */
+const KELP_COVE_POS: [number, number, number] = [304, -0.058, 140];
+const KELP_COVE_W = 20;
+const KELP_COVE_D = 20;
+const KELP_COVE_WATER_POS: [number, number, number] = [307, 0, 140];
+const KELP_COVE_SHACK_POS: [number, number, number] = [310.5, 0, 133.5];
+const KELP_COVE_DORY_POS: [number, number, number] = [301.5, 0, 143];
+const KELP_COVE_POT_POS: [number, number, number] = [300.5, 0, 138];
+const KELP_FRONDS: [number, number][] = [
+  [306.4, 138.6],
+  [308.2, 139.4],
+  [307.0, 141.6],
+  [309.4, 142.4],
+  [305.6, 143.2],
+  [308.8, 137.6],
+  [306.2, 144.5],
+  [310.0, 140.6],
+];
+const TIDE_ROCKS: [number, number][] = [
+  [301.2, 137.4],
+  [302.4, 141.0],
+  [301.8, 144.2],
+];
+
 const C = {
   exteriorPink: "#f1aac4",
   wallPinkLight: "#f7c6d9",
@@ -4239,6 +4316,63 @@ const C = {
   eelNetJute: "#c8b280",
   eelNetJuteHi: "#e8d8a8",
   eelNetKnot: "#8a7050",
+  // Forty-eighth-pass palette — a Victorian bronze osprey statue on a fluted
+  // marble pedestal parked on the back-east outside-fence lawn east of the
+  // heron, a slim wrought-iron boot-scraper bar planted on the porch apron
+  // just east of the doormat and a far-east kelp cove scene extension east of
+  // the salt marsh with a warm sand-and-shingle coastal shore, a shallow
+  // translucent tidal water sheet, eight slim kelp fronds, three barnacle-
+  // encrusted grey tide rocks, a slim moored wooden dory, a slim woven
+  // wooden lobster pot with a bobbing painted buoy and a slim shingled crab-
+  // catcher's shack on stilts at the northeast corner with a drying rack of
+  // hung silvered fish silhouettes.
+  ospreyBronze: "#3c4e44",
+  ospreyBronzeHi: "#82a092",
+  ospreyBronzeShade: "#1c2620",
+  ospreyPlumeBrown: "#6a4a2c",
+  ospreyPlumeBrownHi: "#a07a4a",
+  ospreyPlumeBrownShade: "#3a2a18",
+  ospreyBreastWhite: "#f4ecd8",
+  ospreyBreastWhiteShade: "#a0967c",
+  ospreyBillDark: "#20180e",
+  ospreyFishSilver: "#c8d0d4",
+  ospreyFishSilverHi: "#e8ecf0",
+  ospreyPlinth: "#ede2d0",
+  ospreyPlinthShade: "#a89776",
+  bootScraperIron: "#2a2422",
+  bootScraperIronHi: "#6a5c58",
+  bootScraperIronShade: "#100c0a",
+  kelpCoveSand: "#c8b48a",
+  kelpCoveSandHi: "#e4d0a8",
+  kelpCoveSandApron: "#8a7a54",
+  kelpCoveWater: "#3a708a",
+  kelpCoveWaterDeep: "#1c3c50",
+  kelpCoveFoam: "#dce8ec",
+  kelpFrondOlive: "#5a7434",
+  kelpFrondOliveHi: "#8ea854",
+  kelpFrondOliveShade: "#2c3a1a",
+  kelpBladder: "#c8a848",
+  kelpBladderHi: "#e8d478",
+  tideRockGrey: "#484a48",
+  tideRockGreyHi: "#7a7c78",
+  tideRockGreyShade: "#242624",
+  tideRockBarnacle: "#c8b8a4",
+  doryWood: "#5a3a24",
+  doryWoodHi: "#8a5a34",
+  doryWoodInside: "#c8a878",
+  doryOar: "#7a5a34",
+  crabPotWood: "#6a4a2a",
+  crabPotWoodHi: "#9a7444",
+  crabPotBuoy: "#c85a3a",
+  crabPotBuoyHi: "#f08a5a",
+  crabPotBuoyRope: "#e8dcb4",
+  crabShackWood: "#5a3d24",
+  crabShackWoodHi: "#8a6438",
+  crabShackRoof: "#4a3a30",
+  crabShackRoofHi: "#7a6448",
+  crabShackGlow: "#ffcf76",
+  crabShackFishSilver: "#c0c8ce",
+  crabShackFishSilverHi: "#e4ecf0",
 } as const;
 
 const std = (color: string, roughness = 0.7, extra: Partial<MaterialDef> = {}): MaterialDef => ({
@@ -38435,6 +38569,778 @@ function buildEelNetRack(f: NodeFactory, pos: [number, number, number]): SceneNo
   return f.group("Eel Net Rack", parts, { position: pos });
 }
 
+/* ────────────────────── pass 48 — osprey statue ────────────────────── */
+
+/**
+ * Forty-eighth-pass courtyard prop — a Victorian bronze osprey (fish hawk)
+ * statue on a fluted marble pedestal parked on the back-east outside-fence
+ * lawn east of the heron. The osprey stands upright on the plinth cap in an
+ * alert perched pose, a tapered ovoid bronze body with two folded plume-
+ * brown wings swept back against the flanks, a slim white breast panel
+ * wrapping the front, a slim hooked black bill, two glinting bronze eye
+ * highlights and a slim silvered fish clutched in the talons reading as its
+ * just-caught prey. Reuses the copper-patina + marble pairs so the bronze
+ * body reads as verdigris relief and the plinth as veined marble.
+ */
+function buildOspreyStatue(f: NodeFactory, pos: [number, number, number]): SceneNode {
+  const bronze: MaterialDef = {
+    color: C.ospreyBronze,
+    roughness: 0.55,
+    metalness: 0.65,
+    texture: "copper-patina",
+    textureScale: [0.8, 0.8],
+    bumpMap: "copper-patina-bump",
+    bumpScale: 0.02,
+  };
+  const bronzeHi = std(C.ospreyBronzeHi, 0.4, { metalness: 0.85 });
+  const bronzeShade = std(C.ospreyBronzeShade, 0.95, { flatShading: true });
+  const plume = std(C.ospreyPlumeBrown, 0.65, { metalness: 0.25 });
+  const plumeHi = std(C.ospreyPlumeBrownHi, 0.5, { metalness: 0.35 });
+  const plumeShade = std(C.ospreyPlumeBrownShade, 0.9, { flatShading: true });
+  const breast = std(C.ospreyBreastWhite, 0.55, { metalness: 0.18 });
+  const breastShade = std(C.ospreyBreastWhiteShade, 0.9, { flatShading: true });
+  const billDark = std(C.ospreyBillDark, 0.7, { metalness: 0.3, flatShading: true });
+  const fish = std(C.ospreyFishSilver, 0.42, { metalness: 0.55 });
+  const fishHi = std(C.ospreyFishSilverHi, 0.32, { metalness: 0.75 });
+  const marble: MaterialDef = {
+    color: C.ospreyPlinth,
+    roughness: 0.5,
+    metalness: 0.1,
+    texture: "marble",
+    textureScale: [1.5, 1.5],
+    bumpMap: "marble-bump",
+    bumpScale: 0.025,
+  };
+  const marbleShade = std(C.ospreyPlinthShade, 0.95, { flatShading: true });
+  const parts: SceneNode[] = [];
+  // ── Fluted marble plinth — matches the rest of the bestiary marching line.
+  parts.push(
+    f.mesh("Osprey Plinth Base", box(0.72, 0.14, 0.72), marble, {
+      position: [0, 0.07, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Osprey Plinth Base Shade", box(0.66, 0.04, 0.66), marbleShade, {
+      position: [0, 0.16, 0],
+    }, { receiveShadow: true }),
+    f.mesh("Osprey Plinth Shaft", box(0.46, 0.56, 0.46), marble, {
+      position: [0, 0.46, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Osprey Plinth Cap", box(0.56, 0.06, 0.56), marble, {
+      position: [0, 0.77, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Osprey Plinth Cap Hi", box(0.52, 0.022, 0.52), bronzeHi, {
+      position: [0, 0.812, 0],
+    }, { castShadow: false }),
+  );
+  for (let i = 0; i < 4; i++) {
+    const a = (i / 4) * Math.PI * 2;
+    const fx = Math.cos(a) * 0.235;
+    const fz = Math.sin(a) * 0.235;
+    parts.push(
+      f.mesh(`Osprey Flute ${i}`, box(0.04, 0.46, 0.04), marbleShade, {
+        position: [fx, 0.46, fz],
+        rotation: [0, a, 0],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Two planted legs anchoring the perched pose to the plinth cap.
+  const bodyY = 1.10;
+  for (const sx of [-1, 1]) {
+    parts.push(
+      f.mesh(`Osprey Leg ${sx}`, cylinder(0.028, 0.032, 0.24, 8), bronze, {
+        position: [sx * 0.06, 0.94, 0.02],
+      }, { castShadow: true, receiveShadow: true }),
+      // Splayed talon foot pad at the base of each leg on the plinth cap.
+      f.mesh(`Osprey Foot ${sx}`, cylinder(0.05, 0.04, 0.020, 6), bronzeShade, {
+        position: [sx * 0.06, 0.825, 0.04],
+        scale: [1.0, 1.0, 1.4],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Slim silvered fish clutched in the talons, hanging forward.
+  parts.push(
+    f.mesh("Osprey Fish Body", sphere(0.08, 12, 8), fish, {
+      position: [0, 0.86, 0.20],
+      scale: [0.6, 0.55, 1.6],
+    }, { castShadow: true, receiveShadow: true }),
+    // Brighter silvered flank highlight for scale relief on the fish.
+    f.mesh("Osprey Fish Hi", sphere(0.06, 10, 6), fishHi, {
+      position: [0, 0.88, 0.22],
+      scale: [0.60, 0.30, 1.30],
+    }, { castShadow: false }),
+    // Slim tapered tail fin curling back from the fish's rear.
+    f.mesh("Osprey Fish Tail", cone(0.04, 0.10, 6), fish, {
+      position: [0, 0.86, 0.35],
+      rotation: [Math.PI / 2, 0, 0],
+    }, { castShadow: false }),
+  );
+  // ── Tapered ovoid bronze body — the osprey's trunk.
+  parts.push(
+    f.mesh("Osprey Body", sphere(0.22, 14, 10), bronze, {
+      position: [0, bodyY, 0],
+      scale: [0.80, 1.10, 0.95],
+    }, { castShadow: true, receiveShadow: true }),
+    // Shaded belly seam curling around the body underside for relief.
+    f.mesh("Osprey Belly Seam", sphere(0.20, 12, 8), bronzeShade, {
+      position: [0, bodyY - 0.14, 0],
+      scale: [0.80, 0.34, 0.92],
+    }, { castShadow: false }),
+    // Slim white chest breast panel wrapping the front.
+    f.mesh("Osprey Breast", sphere(0.15, 10, 8), breast, {
+      position: [0, bodyY - 0.02, 0.10],
+      scale: [0.80, 0.90, 0.65],
+    }, { castShadow: false }),
+    // Slim darker breast seam curling along the panel underside.
+    f.mesh("Osprey Breast Shade", sphere(0.12, 8, 6), breastShade, {
+      position: [0, bodyY - 0.10, 0.12],
+      scale: [0.72, 0.32, 0.60],
+    }, { castShadow: false }),
+  );
+  // ── Two folded plume-brown wings swept back against the body flanks.
+  for (const sx of [-1, 1]) {
+    parts.push(
+      f.mesh(`Osprey Wing ${sx}`, sphere(0.17, 10, 8), plume, {
+        position: [sx * 0.12, bodyY + 0.04, -0.02],
+        scale: [0.42, 1.05, 0.95],
+        rotation: [0, sx * 0.18, sx * 0.20],
+      }, { castShadow: true, receiveShadow: true }),
+      // Slim darker plume shade strip along the folded wing seam.
+      f.mesh(`Osprey Wing Shade ${sx}`, sphere(0.13, 8, 6), plumeShade, {
+        position: [sx * 0.14, bodyY - 0.05, -0.05],
+        scale: [0.32, 0.85, 0.70],
+        rotation: [0, sx * 0.18, sx * 0.20],
+      }, { castShadow: false }),
+      // Slim brighter highlight sliver along the wing crown for feather relief.
+      f.mesh(`Osprey Wing Hi ${sx}`, sphere(0.11, 8, 6), plumeHi, {
+        position: [sx * 0.13, bodyY + 0.18, -0.02],
+        scale: [0.32, 0.32, 0.85],
+        rotation: [0, sx * 0.18, sx * 0.20],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Short compact neck rising to the head.
+  parts.push(
+    f.mesh("Osprey Neck", cylinder(0.048, 0.044, 0.18, 10), bronze, {
+      position: [0, bodyY + 0.22, 0.04],
+      rotation: [-0.14, 0, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter highlight strip along the neck front for cast relief.
+    f.mesh("Osprey Neck Hi", cylinder(0.012, 0.012, 0.16, 6), bronzeHi, {
+      position: [0, bodyY + 0.22, 0.09],
+      rotation: [-0.14, 0, 0],
+    }, { castShadow: false }),
+  );
+  // ── Head atop the neck with a slim hooked black bill and glinting eyes.
+  const headY = bodyY + 0.36;
+  const headZ = 0.06;
+  parts.push(
+    f.mesh("Osprey Head", sphere(0.10, 12, 10), bronze, {
+      position: [0, headY, headZ],
+      scale: [0.90, 0.85, 1.10],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter head-cap highlight for cast bronze relief.
+    f.mesh("Osprey Head Hi", sphere(0.06, 10, 6), bronzeHi, {
+      position: [0, headY + 0.038, headZ],
+      scale: [0.85, 0.42, 0.85],
+    }, { castShadow: false }),
+    // Slim white nape band curling around the crown for masking relief.
+    f.mesh("Osprey Nape Band", sphere(0.08, 10, 8), breast, {
+      position: [0, headY + 0.020, headZ - 0.02],
+      scale: [0.85, 0.34, 0.85],
+    }, { castShadow: false }),
+    // Slim hooked black bill projecting forward.
+    f.mesh("Osprey Bill", cone(0.028, 0.10, 8), billDark, {
+      position: [0, headY - 0.020, headZ + 0.12],
+      rotation: [Math.PI / 2 + 0.35, 0, 0],
+    }, { castShadow: true }),
+    // Two glinting bronze eye highlights on the sides of the head.
+    f.mesh("Osprey Eye L", sphere(0.014, 8, 6), bronzeHi, {
+      position: [-0.055, headY + 0.028, headZ + 0.038],
+    }, { castShadow: false }),
+    f.mesh("Osprey Eye R", sphere(0.014, 8, 6), bronzeHi, {
+      position: [0.055, headY + 0.028, headZ + 0.038],
+    }, { castShadow: false }),
+  );
+  // ── Short tapered tail plume flicked back at the rear of the body.
+  parts.push(
+    f.mesh("Osprey Tail", cone(0.10, 0.30, 6), plume, {
+      position: [0, bodyY - 0.04, -0.26],
+      rotation: [-0.55, 0, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter highlight strip along the tail crown for plume relief.
+    f.mesh("Osprey Tail Hi", box(0.030, 0.010, 0.24), plumeHi, {
+      position: [0, bodyY + 0.02, -0.24],
+      rotation: [-0.55, 0, 0],
+    }, { castShadow: false }),
+  );
+  // ── Slim engraved plaque tablet on the plinth's south face.
+  parts.push(
+    f.mesh("Osprey Plaque", box(0.30, 0.10, 0.018), bronzeHi, {
+      position: [0, 0.50, 0.235],
+    }, { castShadow: false }),
+    f.mesh("Osprey Plaque Bead L", sphere(0.012, 8, 6), bronzeHi, {
+      position: [-0.1, 0.50, 0.245],
+    }, { castShadow: false }),
+    f.mesh("Osprey Plaque Bead C", sphere(0.012, 8, 6), bronzeHi, {
+      position: [0, 0.50, 0.245],
+    }, { castShadow: false }),
+    f.mesh("Osprey Plaque Bead R", sphere(0.012, 8, 6), bronzeHi, {
+      position: [0.1, 0.50, 0.245],
+    }, { castShadow: false }),
+  );
+  return f.group("Osprey Statue", parts, { position: pos });
+}
+
+/* ────────────────────── pass 48 — boot scraper ────────────────────── */
+
+/**
+ * Forty-eighth-pass house detail — a slim wrought-iron boot-scraper bar
+ * planted on the porch apron just east of the doormat. Two short square
+ * iron stakes anchor a slim horizontal scraper blade with a slim brighter
+ * rail along its crown for polished-iron relief and a slim darker seam
+ * curling around its base. The blade reuses the copper-patina + bump pair
+ * tinted toward dark wrought iron so the polished metal reads as fitted
+ * relief against the porch apron.
+ */
+function buildDoorBootScraper(f: NodeFactory): SceneNode {
+  const iron: MaterialDef = {
+    color: C.bootScraperIron,
+    roughness: 0.6,
+    metalness: 0.75,
+    texture: "copper-patina",
+    textureScale: [0.4, 0.4],
+    bumpMap: "copper-patina-bump",
+    bumpScale: 0.012,
+  };
+  const ironHi = std(C.bootScraperIronHi, 0.42, { metalness: 0.85 });
+  const ironShade = std(C.bootScraperIronShade, 0.9, { metalness: 0.4, flatShading: true });
+  const stone = std(C.stone, 0.92, { texture: "cobblestone", flatShading: true });
+  const parts: SceneNode[] = [];
+  const px = BOOT_SCRAPER_POS[0];
+  const py = BOOT_SCRAPER_POS[1];
+  const pz = BOOT_SCRAPER_POS[2];
+  // ── Slim stone base slab tucked under the scraper for a footed anchor.
+  parts.push(
+    f.mesh("Boot Scraper Slab", box(0.28, 0.03, 0.14), stone, {
+      position: [px, py + 0.015, pz],
+    }, { castShadow: false, receiveShadow: true }),
+  );
+  // ── Two short square iron stakes anchoring the scraper blade.
+  for (const sx of [-1, 1]) {
+    parts.push(
+      f.mesh(`Boot Scraper Stake ${sx}`, box(0.020, 0.16, 0.020), iron, {
+        position: [px + sx * 0.10, py + 0.11, pz],
+      }, { castShadow: true, receiveShadow: true }),
+      // Slim iron cap crown atop each stake for finial relief.
+      f.mesh(`Boot Scraper Stake Cap ${sx}`, box(0.030, 0.014, 0.030), ironHi, {
+        position: [px + sx * 0.10, py + 0.20, pz],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Slim horizontal scraper blade running between the stakes.
+  const bladeY = py + 0.17;
+  parts.push(
+    f.mesh("Boot Scraper Blade", box(0.22, 0.020, 0.012), iron, {
+      position: [px, bladeY, pz],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter crown highlight along the blade top for polished relief.
+    f.mesh("Boot Scraper Blade Hi", box(0.22, 0.006, 0.014), ironHi, {
+      position: [px, bladeY + 0.010, pz],
+    }, { castShadow: false }),
+    // Slim darker shaded seam curling around the blade base.
+    f.mesh("Boot Scraper Blade Shade", box(0.22, 0.006, 0.014), ironShade, {
+      position: [px, bladeY - 0.008, pz],
+    }, { castShadow: false }),
+    // Slim horizontal cross-brace beneath the blade for structural relief.
+    f.mesh("Boot Scraper Cross Brace", box(0.20, 0.010, 0.010), iron, {
+      position: [px, py + 0.06, pz],
+    }, { castShadow: false }),
+  );
+  return f.group("Door Boot Scraper", parts);
+}
+
+/* ────────────────────── pass 48 — kelp cove ────────────────────── */
+
+/**
+ * Far-east kelp cove plane east of the salt marsh. Carries a warm sand-and-
+ * shingle coastal shore floor surfaced with the existing `tropical-coast`
+ * colour + bump pair so the wet shingle reads as raised relief at glancing
+ * sun, a slim peat-mud west apron overlapping the salt marsh east edge so
+ * the ground layer has no holes at the seam, a shallow translucent tidal
+ * water sheet across the east half with a darker deep-water core and a
+ * foam-fringe rim, eight slim kelp fronds rising from the water, three
+ * barnacle-encrusted grey tide rocks along the west shore, a slim moored
+ * wooden dory beached on the sand, a slim woven wooden lobster pot moored
+ * to a bobbing painted buoy and a slim shingled crab-catcher's shack on
+ * four stilt posts at the northeast corner with a drying rack of hung
+ * silvered fish silhouettes strung on a jute line along its west wall.
+ */
+function buildFarEastKelpCove(f: NodeFactory): SceneNode {
+  return f.group("Far East Kelp Cove", [
+    // Warm sand-and-shingle coastal shore ground plane.
+    f.mesh(
+      "Kelp Cove Ground",
+      plane(KELP_COVE_W, KELP_COVE_D),
+      std(C.kelpCoveSand, 0.9, {
+        texture: "tropical-coast",
+        textureScale: [3, 3],
+        bumpMap: "tropical-coast-bump",
+        bumpScale: 0.05,
+        metalness: 0.04,
+      }),
+      { position: KELP_COVE_POS, rotation: [-Math.PI / 2, 0, 0] },
+      { receiveShadow: true },
+    ),
+    // West apron — overlaps the salt marsh east edge with a slim peat-mud
+    // strip so the seam reads as a continuous mud-into-sand join with no
+    // holes at the ground layer.
+    f.mesh(
+      "Kelp Cove West Apron",
+      plane(3, KELP_COVE_D),
+      std(C.kelpCoveSandApron, 0.95, {
+        texture: "peat-moor",
+        textureScale: [1, 4],
+        bumpMap: "peat-moor-bump",
+        bumpScale: 0.05,
+      }),
+      {
+        position: [
+          KELP_COVE_POS[0] - KELP_COVE_W / 2 + 1.5,
+          -0.055,
+          KELP_COVE_POS[2],
+        ],
+        rotation: [-Math.PI / 2, 0, 0],
+      },
+      { receiveShadow: true },
+    ),
+    buildKelpCoveWater(f, KELP_COVE_WATER_POS),
+    buildKelpFronds(f),
+    buildTideRocks(f),
+    buildBeachedDory(f, KELP_COVE_DORY_POS),
+    buildLobsterPot(f, KELP_COVE_POT_POS),
+    buildCrabShack(f, KELP_COVE_SHACK_POS),
+  ]);
+}
+
+/**
+ * Shallow translucent tidal water sheet blanketing the east half of the
+ * cove — a slim translucent water strip with a darker deep-water core and
+ * a slim foam-fringe rim of rimmed silt dabs reading as tidal wash on the
+ * shingle.
+ */
+function buildKelpCoveWater(f: NodeFactory, pos: [number, number, number]): SceneNode {
+  const water: MaterialDef = {
+    color: C.kelpCoveWater,
+    roughness: 0.25,
+    metalness: 0.2,
+    transparent: true,
+    opacity: 0.78,
+  };
+  const waterDeep: MaterialDef = {
+    color: C.kelpCoveWaterDeep,
+    roughness: 0.28,
+    metalness: 0.2,
+    transparent: true,
+    opacity: 0.9,
+  };
+  const foam = std(C.kelpCoveFoam, 0.5, { metalness: 0.15 });
+  const parts: SceneNode[] = [];
+  // Wide shallow tidal water sheet across the east half of the cove.
+  parts.push(
+    f.mesh("Cove Water Sheet", box(8.0, 0.02, 12.0), water, {
+      position: [0, 0.05, 0],
+    }, { castShadow: false }),
+    // Slim darker deep-water core along the seaward east strip.
+    f.mesh("Cove Water Deep", box(3.6, 0.014, 10.0), waterDeep, {
+      position: [1.4, 0.058, 0],
+    }, { castShadow: false }),
+  );
+  // Foam-fringe silt dabs ringing the shoreline along the western edge.
+  const dabs = 22;
+  for (let i = 0; i < dabs; i++) {
+    const t = i / (dabs - 1);
+    const dz = -5.6 + t * 11.2;
+    const wobble = Math.sin(t * 6.0) * 0.20;
+    parts.push(
+      f.mesh(`Cove Foam ${i}`, sphere(0.12, 6, 5), foam, {
+        position: [-3.8 + wobble, 0.06, dz],
+        scale: [1.0, 0.28, 0.9],
+      }, { castShadow: false }),
+      // Slim inner-fringe foam dab a step in from the shore for wash relief.
+      f.mesh(`Cove Foam Inner ${i}`, sphere(0.09, 6, 5), foam, {
+        position: [-3.6 + wobble * 0.7, 0.062, dz + 0.15],
+        scale: [1.0, 0.26, 0.85],
+      }, { castShadow: false }),
+    );
+  }
+  return f.group("Kelp Cove Water", parts, { position: pos });
+}
+
+/**
+ * Eight slim kelp fronds rising from the water — each a tall tapered olive
+ * stalk anchored to the seabed, topped by a slim rippled frond crown and
+ * girdled by a slim golden float bladder for buoyancy relief.
+ */
+function buildKelpFronds(f: NodeFactory): SceneNode {
+  const olive = std(C.kelpFrondOlive, 0.75, { flatShading: true });
+  const oliveHi = std(C.kelpFrondOliveHi, 0.55, { flatShading: true });
+  const oliveShade = std(C.kelpFrondOliveShade, 0.9, { flatShading: true });
+  const bladder = std(C.kelpBladder, 0.5, { metalness: 0.2 });
+  const bladderHi = std(C.kelpBladderHi, 0.4, { metalness: 0.3 });
+  const parts: SceneNode[] = [];
+  for (let i = 0; i < KELP_FRONDS.length; i++) {
+    const p = KELP_FRONDS[i]!;
+    const x = p[0];
+    const z = p[1];
+    const h = 1.10 + (i % 3) * 0.28;
+    const lean = ((i % 2 === 0 ? 1 : -1) * 0.08) + Math.sin(i * 0.7) * 0.06;
+    // Slim tapered olive stalk rising from the seabed.
+    parts.push(
+      f.mesh(`Kelp Stalk ${i}`, cylinder(0.020, 0.030, h, 8), olive, {
+        position: [x, 0.07 + h / 2, z],
+        rotation: [lean, i * 0.5, lean * 0.6],
+      }, { castShadow: true, receiveShadow: true }),
+      // Slim darker seam curling around the stalk base for anchor relief.
+      f.mesh(`Kelp Stalk Shade ${i}`, cylinder(0.036, 0.036, 0.06, 8), oliveShade, {
+        position: [x, 0.10, z],
+      }, { castShadow: false }),
+      // Slim golden float bladder girdling the stalk mid-span for buoyancy.
+      f.mesh(`Kelp Bladder ${i}`, sphere(0.06, 8, 6), bladder, {
+        position: [x, 0.30 + h * 0.4, z],
+        scale: [1.0, 0.85, 1.0],
+      }, { castShadow: false }),
+      f.mesh(`Kelp Bladder Hi ${i}`, sphere(0.04, 6, 5), bladderHi, {
+        position: [x, 0.34 + h * 0.4, z + 0.02],
+        scale: [0.9, 0.55, 0.9],
+      }, { castShadow: false }),
+      // Slim rippled frond crown at the stalk top — three slim tapered lobes.
+      f.mesh(`Kelp Crown A ${i}`, cone(0.10, 0.24, 6), olive, {
+        position: [x, 0.10 + h + 0.10, z],
+        rotation: [lean * 0.4, i * 0.5, lean * 0.4],
+      }, { castShadow: true }),
+      f.mesh(`Kelp Crown B ${i}`, cone(0.08, 0.20, 6), oliveHi, {
+        position: [x + 0.05, 0.10 + h + 0.06, z - 0.03],
+        rotation: [lean * 0.4 + 0.3, i * 0.5, lean * 0.4],
+      }, { castShadow: true }),
+      f.mesh(`Kelp Crown C ${i}`, cone(0.08, 0.20, 6), olive, {
+        position: [x - 0.04, 0.10 + h + 0.06, z + 0.03],
+        rotation: [lean * 0.4 - 0.28, i * 0.5, lean * 0.4],
+      }, { castShadow: true }),
+    );
+  }
+  return f.group("Kelp Fronds", parts);
+}
+
+/**
+ * Three barnacle-encrusted grey tide rocks scattered along the west shore —
+ * each a lumpy grey stone mound with a slim brighter crown highlight, a
+ * slim darker shaded seam and a cluster of cream barnacle dabs stippled
+ * across the crown for cast-shell relief.
+ */
+function buildTideRocks(f: NodeFactory): SceneNode {
+  const rock = std(C.tideRockGrey, 0.9, { flatShading: true });
+  const rockHi = std(C.tideRockGreyHi, 0.7, { flatShading: true });
+  const rockShade = std(C.tideRockGreyShade, 0.95, { flatShading: true });
+  const barnacle = std(C.tideRockBarnacle, 0.75, { metalness: 0.1, flatShading: true });
+  const parts: SceneNode[] = [];
+  for (let i = 0; i < TIDE_ROCKS.length; i++) {
+    const p = TIDE_ROCKS[i]!;
+    const x = p[0];
+    const z = p[1];
+    const r = 0.36 + (i % 3) * 0.10;
+    parts.push(
+      f.mesh(`Tide Rock ${i}`, sphere(r, 10, 8), rock, {
+        position: [x, r * 0.55, z],
+        scale: [1.2, 0.75, 1.0],
+        rotation: [0, i * 0.6, 0.1],
+      }, { castShadow: true, receiveShadow: true }),
+      // Slim brighter crown highlight for sun-lit relief.
+      f.mesh(`Tide Rock Hi ${i}`, sphere(r * 0.7, 8, 6), rockHi, {
+        position: [x, r * 0.95, z],
+        scale: [1.15, 0.35, 0.85],
+        rotation: [0, i * 0.6, 0.1],
+      }, { castShadow: false }),
+      // Slim darker shaded seam curling around the rock base for shadow relief.
+      f.mesh(`Tide Rock Shade ${i}`, sphere(r * 0.9, 8, 6), rockShade, {
+        position: [x, r * 0.20, z],
+        scale: [1.20, 0.30, 0.98],
+        rotation: [0, i * 0.6, 0.1],
+      }, { castShadow: false }),
+    );
+    // Cluster of cream barnacle dabs stippled across the rock crown.
+    for (let k = 0; k < 7; k++) {
+      const a = (k / 7) * Math.PI * 2 + i * 0.4;
+      const rr = 0.10 + (k % 3) * 0.08;
+      const dx = Math.cos(a) * rr;
+      const dz = Math.sin(a) * rr * 0.85;
+      parts.push(
+        f.mesh(`Tide Rock Barnacle ${i}-${k}`, cylinder(0.020, 0.014, 0.028, 6), barnacle, {
+          position: [x + dx, r * 0.98, z + dz],
+        }, { castShadow: false }),
+      );
+    }
+  }
+  return f.group("Tide Rocks", parts);
+}
+
+/**
+ * Slim moored wooden dory beached on the sand with two crossed oars — a
+ * slim curved hull with a slim brighter gunwale rail along the top, an
+ * interior cream planked floor, two short thwart benches and two slim
+ * crossed oars leaning against the boat's east side.
+ */
+function buildBeachedDory(f: NodeFactory, pos: [number, number, number]): SceneNode {
+  const wood: MaterialDef = {
+    color: C.doryWood,
+    roughness: 0.85,
+    metalness: 0.02,
+    texture: "wood",
+    textureScale: [1.0, 1.0],
+    flatShading: true,
+  };
+  const woodHi = std(C.doryWoodHi, 0.7, { flatShading: true });
+  const inside = std(C.doryWoodInside, 0.82, { flatShading: true });
+  const oar = std(C.doryOar, 0.85, { flatShading: true });
+  const parts: SceneNode[] = [];
+  // ── Slim curved hull — a shallow tapered ovoid on its long axis.
+  parts.push(
+    f.mesh("Dory Hull", sphere(0.60, 14, 8), wood, {
+      position: [0, 0.14, 0],
+      scale: [0.55, 0.42, 1.60],
+      rotation: [0, 0.20, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter gunwale rail along the hull top for edge relief.
+    f.mesh("Dory Gunwale Hi", box(0.72, 0.020, 1.90), woodHi, {
+      position: [0, 0.36, 0],
+      rotation: [0, 0.20, 0],
+    }, { castShadow: false }),
+    // Slim interior cream planked floor lining the hull cavity.
+    f.mesh("Dory Floor", box(0.44, 0.030, 1.60), inside, {
+      position: [0, 0.20, 0],
+      rotation: [0, 0.20, 0],
+    }, { castShadow: false, receiveShadow: true }),
+  );
+  // ── Two short thwart benches spanning the hull cavity.
+  for (let i = 0; i < 2; i++) {
+    const dz = (i - 0.5) * 0.90;
+    parts.push(
+      f.mesh(`Dory Thwart ${i}`, box(0.44, 0.030, 0.10), wood, {
+        position: [0, 0.30, dz],
+        rotation: [0, 0.20, 0],
+      }, { castShadow: true, receiveShadow: true }),
+    );
+  }
+  // ── Two slim crossed oars leaning against the boat's east side.
+  for (let i = 0; i < 2; i++) {
+    const sign = i === 0 ? 1 : -1;
+    parts.push(
+      // Oar shaft.
+      f.mesh(`Dory Oar Shaft ${i}`, cylinder(0.016, 0.020, 1.30, 6), oar, {
+        position: [0.42, 0.34, sign * 0.28],
+        rotation: [0, 0.20 + sign * 0.28, sign * 0.65],
+      }, { castShadow: true }),
+      // Oar blade — a slim flat paddle at the end.
+      f.mesh(`Dory Oar Blade ${i}`, box(0.08, 0.014, 0.28), oar, {
+        position: [0.92, 0.28, sign * 0.52],
+        rotation: [0, 0.20 + sign * 0.28, sign * 0.65],
+      }, { castShadow: true }),
+    );
+  }
+  return f.group("Beached Dory", parts, { position: pos });
+}
+
+/**
+ * Slim woven wooden lobster pot moored to a bobbing painted buoy on the
+ * shore — a slim woven ovoid basket resting on the sand, roped to a slim
+ * red-and-white painted buoy sphere with a slim jute rope arcing between
+ * them.
+ */
+function buildLobsterPot(f: NodeFactory, pos: [number, number, number]): SceneNode {
+  const wood: MaterialDef = {
+    color: C.crabPotWood,
+    roughness: 0.85,
+    metalness: 0.02,
+    texture: "wood",
+    textureScale: [0.8, 0.8],
+    flatShading: true,
+  };
+  const woodHi = std(C.crabPotWoodHi, 0.7, { flatShading: true });
+  const buoy = std(C.crabPotBuoy, 0.55, { metalness: 0.12 });
+  const buoyHi = std(C.crabPotBuoyHi, 0.4, { metalness: 0.2 });
+  const rope = std(C.crabPotBuoyRope, 0.9, { flatShading: true });
+  const parts: SceneNode[] = [];
+  // ── Slim woven ovoid lobster pot resting on the sand.
+  parts.push(
+    f.mesh("Lobster Pot Body", sphere(0.24, 12, 8), wood, {
+      position: [0, 0.16, 0],
+      scale: [1.0, 0.70, 1.15],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter weave highlight along the pot crown for hoop relief.
+    f.mesh("Lobster Pot Hi", cylinder(0.22, 0.20, 0.014, 12), woodHi, {
+      position: [0, 0.28, 0],
+    }, { castShadow: false }),
+    // Slim ringed weave hoop girdling the pot mid-span.
+    f.mesh("Lobster Pot Ring", cylinder(0.24, 0.24, 0.020, 12), woodHi, {
+      position: [0, 0.14, 0],
+    }, { castShadow: false }),
+    // Slim funnel mouth aperture at the pot top.
+    f.mesh("Lobster Pot Mouth", cone(0.08, 0.12, 8), wood, {
+      position: [0, 0.34, 0],
+    }, { castShadow: true }),
+  );
+  // ── Slim red-and-white painted buoy sphere floating beside the pot.
+  parts.push(
+    f.mesh("Lobster Buoy", sphere(0.14, 10, 8), buoy, {
+      position: [0.48, 0.10, 0.10],
+      scale: [1.0, 1.10, 1.0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter buoy crown highlight for polished relief.
+    f.mesh("Lobster Buoy Hi", sphere(0.10, 8, 6), buoyHi, {
+      position: [0.48, 0.16, 0.12],
+      scale: [1.0, 0.50, 1.0],
+    }, { castShadow: false }),
+    // Slim white belt band around the buoy midriff.
+    f.mesh("Lobster Buoy Band", cylinder(0.145, 0.145, 0.028, 10), rope, {
+      position: [0.48, 0.10, 0.10],
+    }, { castShadow: false }),
+    // Slim jute rope arcing between the pot ring and the buoy.
+    f.mesh("Lobster Rope", cylinder(0.008, 0.008, 0.44, 6), rope, {
+      position: [0.24, 0.20, 0.06],
+      rotation: [0, 0.3, Math.PI / 2 + 0.4],
+    }, { castShadow: false }),
+  );
+  return f.group("Lobster Pot", parts, { position: pos });
+}
+
+/**
+ * Slim shingled crab-catcher's shack on four stilt posts at the northeast
+ * corner of the cove — a slim plank cabin with a glowing window, a pitched
+ * shingle roof cap crown and a slim drying rack of hung silvered fish
+ * silhouettes strung on a jute line along the shack's west wall.
+ */
+function buildCrabShack(f: NodeFactory, pos: [number, number, number]): SceneNode {
+  const wall: MaterialDef = {
+    color: C.crabShackWood,
+    roughness: 0.85,
+    metalness: 0.02,
+    texture: "wood",
+    textureScale: [1.2, 1.2],
+    flatShading: true,
+  };
+  const wallHi = std(C.crabShackWoodHi, 0.7, { flatShading: true });
+  const roof = std(C.crabShackRoof, 0.85, { flatShading: true });
+  const roofHi = std(C.crabShackRoofHi, 0.7, { flatShading: true });
+  const post = std(C.crabShackWood, 0.9, { flatShading: true });
+  const glow = std(C.crabShackGlow, 0.32, { metalness: 0.15 });
+  const fish = std(C.crabShackFishSilver, 0.45, { metalness: 0.55 });
+  const fishHi = std(C.crabShackFishSilverHi, 0.32, { metalness: 0.7 });
+  const rope = std(C.crabPotBuoyRope, 0.9, { flatShading: true });
+  const parts: SceneNode[] = [];
+  // ── Four stilt posts pressed into the sand below the shack floor.
+  for (const sx of [-1, 1]) {
+    for (const sz of [-1, 1]) {
+      parts.push(
+        f.mesh(`Shack Post ${sx} ${sz}`, cylinder(0.06, 0.07, 1.15, 8), post, {
+          position: [sx * 0.60, 0.58, sz * 0.60],
+        }, { castShadow: true, receiveShadow: true }),
+      );
+    }
+  }
+  // ── Cabin floor slab across the stilts.
+  parts.push(
+    f.mesh("Shack Floor", box(1.44, 0.06, 1.44), post, {
+      position: [0, 1.16, 0],
+    }, { castShadow: true, receiveShadow: true }),
+  );
+  // ── Four plank walls above the floor.
+  parts.push(
+    f.mesh("Shack Front", box(1.36, 0.86, 0.05), wall, {
+      position: [0, 1.62, 0.68],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Shack Back", box(1.36, 0.86, 0.05), wall, {
+      position: [0, 1.62, -0.68],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Shack Left", box(0.05, 0.86, 1.36), wall, {
+      position: [-0.68, 1.62, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Shack Right", box(0.05, 0.86, 1.36), wall, {
+      position: [0.68, 1.62, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim highlight cap along the top of each wall for eave relief.
+    f.mesh("Shack Eave Hi F", box(1.40, 0.03, 0.06), wallHi, {
+      position: [0, 2.03, 0.69],
+    }, { castShadow: false }),
+    f.mesh("Shack Eave Hi B", box(1.40, 0.03, 0.06), wallHi, {
+      position: [0, 2.03, -0.69],
+    }, { castShadow: false }),
+  );
+  // ── Glowing seaward-facing window on the shack front wall.
+  parts.push(
+    f.mesh("Shack Window", box(0.44, 0.30, 0.02), glow, {
+      position: [0, 1.66, 0.715],
+    }, { castShadow: false }),
+    f.mesh("Shack Window Trim T", box(0.48, 0.03, 0.03), wallHi, {
+      position: [0, 1.83, 0.72],
+    }, { castShadow: false }),
+    f.mesh("Shack Window Trim B", box(0.48, 0.03, 0.03), wallHi, {
+      position: [0, 1.49, 0.72],
+    }, { castShadow: false }),
+  );
+  // ── Pitched shingle roof cap crown — two sloped panels forming a peak.
+  const roofY = 2.26;
+  parts.push(
+    f.mesh("Shack Roof L", box(0.90, 0.05, 1.52), roof, {
+      position: [-0.36, roofY, 0],
+      rotation: [0, 0, 0.62],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Shack Roof R", box(0.90, 0.05, 1.52), roof, {
+      position: [0.36, roofY, 0],
+      rotation: [0, 0, -0.62],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter ridge cap along the roof peak for shingle relief.
+    f.mesh("Shack Ridge Hi", box(0.08, 0.03, 1.52), roofHi, {
+      position: [0, roofY + 0.30, 0],
+    }, { castShadow: false }),
+  );
+  // ── Slim drying rack of hung silvered fish silhouettes strung on a jute
+  //    line along the shack's west wall.
+  const lineX = -0.72;
+  parts.push(
+    // Slim horizontal jute line strung along the west wall between two nails.
+    f.mesh("Shack Fish Line", cylinder(0.006, 0.006, 1.36, 6), rope, {
+      position: [lineX, 1.90, 0],
+      rotation: [Math.PI / 2, 0, 0],
+    }, { castShadow: false }),
+  );
+  // Five slim silvered fish silhouettes hung from the line.
+  for (let i = 0; i < 5; i++) {
+    const dz = (i - 2) * 0.24;
+    parts.push(
+      // Slim jute tie strand hanging from the line.
+      f.mesh(`Shack Fish Tie ${i}`, cylinder(0.004, 0.004, 0.10, 6), rope, {
+        position: [lineX, 1.85, dz],
+      }, { castShadow: false }),
+      // Slim silvered fish body — a slim tapered ovoid hanging vertically.
+      f.mesh(`Shack Fish Body ${i}`, sphere(0.06, 10, 6), fish, {
+        position: [lineX, 1.72, dz],
+        scale: [0.30, 1.80, 0.55],
+        rotation: [0, 0, 0.08 * (i - 2)],
+      }, { castShadow: true, receiveShadow: true }),
+      // Slim brighter scale highlight for polished relief on the fish.
+      f.mesh(`Shack Fish Hi ${i}`, sphere(0.04, 8, 5), fishHi, {
+        position: [lineX + 0.02, 1.72, dz],
+        scale: [0.20, 1.55, 0.40],
+        rotation: [0, 0, 0.08 * (i - 2)],
+      }, { castShadow: false }),
+      // Slim tail fin at the bottom of the fish for tapered relief.
+      f.mesh(`Shack Fish Tail ${i}`, cone(0.04, 0.06, 4), fish, {
+        position: [lineX, 1.60, dz],
+        rotation: [Math.PI, 0, 0.08 * (i - 2)],
+      }, { castShadow: false }),
+    );
+  }
+  return f.group("Crab Shack", parts, { position: pos });
+}
+
 /* ───────────────────────── document ───────────────────────── */
 
 /**
@@ -39780,6 +40686,8 @@ export function buildDollhouseDocument(): DollhouseDocument {
     { x: KINGFISHER_STATUE_POS[0], z: KINGFISHER_STATUE_POS[2], r: 0.9 },
     // Forty-seventh-pass keep-out — bronze grey heron statue east of the kingfisher on the back-east outside-fence lawn.
     { x: HERON_STATUE_POS[0], z: HERON_STATUE_POS[2], r: 0.9 },
+    // Forty-eighth-pass keep-out — bronze osprey statue east of the heron on the back-east outside-fence lawn.
+    { x: OSPREY_STATUE_POS[0], z: OSPREY_STATUE_POS[2], r: 0.9 },
   ];
   const garden = f.group("Garden", [
     buildLawn(f),
@@ -39868,6 +40776,7 @@ export function buildDollhouseDocument(): DollhouseDocument {
     buildPheasantStatue(f, PHEASANT_STATUE_POS),
     buildKingfisherStatue(f, KINGFISHER_STATUE_POS),
     buildHeronStatue(f, HERON_STATUE_POS),
+    buildOspreyStatue(f, OSPREY_STATUE_POS),
   ]);
   const meadow = buildBackMeadow(f);
   const orchard = buildSideOrchard(f);
@@ -39911,6 +40820,7 @@ export function buildDollhouseDocument(): DollhouseDocument {
   const feCranberryBog = buildFarEastCranberryBog(f);
   const feOysterBed = buildFarEastOysterBed(f);
   const feSaltMarsh = buildFarEastSaltMarsh(f);
+  const feKelpCove = buildFarEastKelpCove(f);
   const house = f.group("House", [
     buildFloors(f),
     buildBackWall(f),
@@ -39978,6 +40888,7 @@ export function buildDollhouseDocument(): DollhouseDocument {
     buildDoorThresholdSill(f),
     buildDoorBell(f),
     buildDoorNameFrame(f),
+    buildDoorBootScraper(f),
   ]);
   const root: SceneNode = {
     id: "dh-root",
@@ -40028,6 +40939,7 @@ export function buildDollhouseDocument(): DollhouseDocument {
       feCranberryBog,
       feOysterBed,
       feSaltMarsh,
+      feKelpCove,
       house,
     ],
   };

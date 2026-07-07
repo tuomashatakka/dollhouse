@@ -1,6 +1,6 @@
 // Enhanced dollhouse model — a snapshot imported from
 // packages/editor/src/presets/, with incrementally enhanced meshes for the
-// house and its courtyard, layered over forty-seven enhancement passes.
+// house and its courtyard, layered over forty-eight enhancement passes.
 //   Pass 1 — courtyard: flower beds, path hedges, a slatted bench, a stone
 //   bird bath, a lamp post and a picket garden gate; house: a brick chimney,
 //   window dressing (shutters + flower boxes) and a tiled roof ridge.
@@ -1514,6 +1514,47 @@
 //   lookout window and a pitched shingle roof cap crown, and a
 //   slim woven jute eel-fishing net drying on an A-frame pole
 //   rack leaning against the watchtower east wall.
+//   Pass 48 — courtyard: a Victorian bronze osprey (fish hawk) statue
+//   on a fluted marble pedestal, parked on the back-east outside-fence
+//   lawn east of the heron (at x=18.5) so it extends the marching
+//   line of marble-pedestal bestiary sentinels one more step eastward
+//   along the back perimeter — the osprey stands upright on the plinth
+//   cap in an alert perched pose, a tapered ovoid bronze body with
+//   two folded plume-brown wings swept back against the flanks, a
+//   slim white breast panel wrapping the front, a slim hooked black
+//   bill and a slim silvered fish clutched in the talons reading as
+//   its just-caught prey (the bronze body, wings and legs reuse the
+//   existing `copper-patina` colour + bump pair for verdigris relief,
+//   the plume-brown wings and white breast panel read as soft enamel
+//   inlay, and the plinth reuses the existing `marble` colour + bump
+//   pair for veined stone relief). House: a slim wrought-iron porch
+//   boot-scraper bar planted on the porch apron just east of the
+//   doormat, so returning walkers can knock the mud off their boots
+//   before crossing the threshold — two short square iron stakes
+//   anchor a slim horizontal scraper blade with a slim brighter rail
+//   along its crown for polished-iron relief and a slim darker seam
+//   curling around its base for shaded relief (companion to the
+//   doorbell, kickplate, name plate, bell pull, knocker, letter slot,
+//   number plate, peephole, pull handle, escutcheon, knob, hinges,
+//   threshold sill, carriage lanterns, address plaque and pine-
+//   needle wreath). Scene: a far-east kelp cove plane east of the
+//   salt marsh — a warm sand-and-shingle coastal shore surfaced with
+//   the existing `tropical-coast` colour map paired with its bump
+//   depth map so the wet shingle reads as raised relief at glancing
+//   sun, a slim peat-mud west apron overlapping the salt marsh east
+//   edge so the ground layer has no holes at the seam, a shallow
+//   translucent tidal water sheet blanketing the eastern half of the
+//   plot with a slim darker deep-water core and a slim foam-fringe
+//   rim, eight slim kelp fronds rising from the water (each a tall
+//   tapered olive stalk with a slim ovoid float bladder and a slim
+//   rippled frond crown), three barnacle-encrusted grey tide rocks
+//   scattered along the west shore, a slim moored wooden dory
+//   beached on the sand with two crossed oars, a slim woven wooden
+//   lobster pot moored to a bobbing painted buoy and a slim shingled
+//   crab-catcher's shack on four stilt posts at the northeast corner
+//   with a pitched shingle roof and a slim drying rack of hung
+//   silvered fish silhouettes strung on a jute line along the
+//   shack's west wall.
 export { NodeFactory, mulberry32 } from "./builder.js";
 export {
   bakeBufferGeometry,
