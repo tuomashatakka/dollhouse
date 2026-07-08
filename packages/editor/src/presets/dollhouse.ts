@@ -22,32 +22,27 @@ import {
  *
  * This module is a snapshot of packages/editor/src/presets/dollhouse.ts with
  * incrementally enhanced meshes — see {@link buildDollhouseDocument}. The
- * latest enhancement (pass 48) extends the back-east outside-fence bestiary
- * line eastward past the heron (at x=17.0) with a companion Victorian
- * bronze osprey (fish hawk) statue on a fluted marble pedestal (a tapered
- * ovoid bronze body upright in an alert perched pose, two folded plume-
- * brown wings swept back against the flanks, a slim white breast panel
- * wrapping the front, a slim hooked black bill and a slim silvered fish
- * clutched in the talons), adds a slim wrought-iron porch boot-scraper
- * bar planted on the porch apron just east of the doormat (two short
- * square iron stakes anchoring a slim horizontal scraper blade with a
- * slim brighter rail along its crown and a slim darker seam curling
- * around its base, a companion to the doorbell, kickplate, name plate,
- * bell pull, knocker, letter slot, number plate, peephole, pull handle,
- * escutcheon, knob, hinges, threshold sill, carriage lanterns, address
- * plaque and pine-needle wreath) and extends the scene eastward with a
- * far-east kelp cove ground plane east of the salt marsh carrying a warm
- * sand-and-shingle coastal shore, a shallow translucent tidal water sheet
- * with a darker deep-water core and a foam-fringe rim, eight slim kelp
- * fronds rising from the water (each a tall tapered olive stalk with a
- * slim ovoid float bladder and a slim rippled frond crown), three
- * barnacle-encrusted grey tide rocks scattered along the west shore, a
- * slim moored wooden dory beached on the sand with two crossed oars, a
- * slim woven wooden lobster pot moored to a bobbing painted buoy and a
- * slim shingled crab-catcher's shack on four stilt posts at the northeast
- * corner with a pitched shingle roof and a slim drying rack of hung
- * silvered fish silhouettes strung on a jute line along the shack's west
- * wall.
+ * latest enhancement (pass 49) extends the back-east outside-fence bestiary
+ * line eastward past the osprey (at x=18.5) with a companion Victorian
+ * bronze peregrine falcon statue on a fluted marble pedestal (a compact
+ * tapered bronze body upright in an alert perched pose, a rounded slate-
+ * blue head crown with a dark malar mask, a cream chest breast panel
+ * dotted with dark plume spots, a slim hooked yellow bill with a dark
+ * tip, two folded slate-grey wings swept back against the flanks, four
+ * short bronze legs anchoring the pose to the plinth cap with a slim
+ * brown leather jesses band around one leg and a slim tapered barred
+ * tail plume flicked back at the rear), and adds a polished brass
+ * Victorian umbrella stand parked on the porch apron just west of the
+ * doormat as a mirror companion to the boot scraper — a slim
+ * cylindrical brass body on a square brass base plate with four corner
+ * rivets, a slim brighter rim ring along its crown, a slim darker seam
+ * curling around its base, two rolled umbrella heads poking out the top
+ * (one a rich burgundy, one a soft teal) each on a slim dark walnut
+ * haft, and a slim walking cane leaning inside beside them (a companion
+ * to the boot scraper, doorbell, kickplate, name plate, bell pull,
+ * knocker, letter slot, number plate, peephole, pull handle, escutcheon,
+ * knob, hinges, threshold sill, carriage lanterns, address plaque and
+ * pine-needle wreath).
  */
 const W = 7;
 const D = 5;
@@ -2504,6 +2499,52 @@ const TIDE_ROCKS: [number, number][] = [
   [301.8, 144.2],
 ];
 
+/**
+ * Forty-ninth-pass courtyard prop — a Victorian bronze peregrine falcon
+ * statue on a fluted marble pedestal, parked on the back-east outside-fence
+ * lawn east of the osprey (at x=20.0) so it extends the marching line of
+ * marble-pedestal bestiary sentinels eastward along the back perimeter and
+ * ties thematically to the neighbouring far-east kelp cove scene plane —
+ * the falcon stands upright on the plinth cap in an alert perched pose
+ * with a compact tapered bronze body, a rounded slate-blue head crown
+ * (with a slim brighter crown highlight for cast bronze relief), a slim
+ * dark-slate malar streak curling down each cheek reading as the iconic
+ * peregrine mask, a cream chest breast panel dotted with slim dark
+ * plume-spot pips, a slim hooked yellow bill with a dark tip, two
+ * glinting gold eye highlights, two folded slate-grey wings swept back
+ * against the body flanks, four short bronze legs anchoring the pose to
+ * the plinth cap with a slim brown leather jesses band around one leg
+ * (falconry reference) and a slim tapered barred tail plume flicked back
+ * at the rear (the bronze body, wings, legs and tail reuse the existing
+ * `copper-patina` colour + bump pair so the verdigris reads as crusted
+ * relief on the cast metal, the slate head crown, dark malar mask, cream
+ * breast panel and yellow bill read as soft enamel inlay against the
+ * bronze, and the plinth reuses the existing `marble` colour + bump pair
+ * so the stone reads with veined relief).
+ */
+const FALCON_STATUE_POS: [number, number, number] = [20.0, 0, -5.5];
+
+/**
+ * Forty-ninth-pass house detail — a polished brass Victorian umbrella
+ * stand parked on the porch apron just west of the doormat as a mirror
+ * companion to the boot scraper, so returning walkers can slot away
+ * their brolly before crossing the threshold. A slim cylindrical brass
+ * body sits on a square brass base plate with four corner rivets, a
+ * slim brighter rim ring along its crown for polished relief and a slim
+ * darker seam curling around its base for shaded relief. Two rolled
+ * umbrella heads poke out the top — one a rich burgundy, one a soft
+ * teal — each on a slim dark walnut haft, and a slim walking cane leans
+ * inside beside them for good measure. The brass reuses the existing
+ * `copper-patina` colour + bump pair tinted toward warm brass (sharing
+ * the pass-38 brass palette) so the polished metal reads as fitted
+ * relief against the porch apron (a companion to the boot scraper,
+ * doorbell, kickplate, name plate, bell pull, knocker, letter slot,
+ * number plate, peephole, pull handle, escutcheon, knob, hinges,
+ * threshold sill, carriage lanterns, address plaque and pine-needle
+ * wreath).
+ */
+const UMBRELLA_STAND_POS: [number, number, number] = [-0.62, 0, FRONT_Z + 0.42];
+
 const C = {
   exteriorPink: "#f1aac4",
   wallPinkLight: "#f7c6d9",
@@ -4373,6 +4414,39 @@ const C = {
   crabShackGlow: "#ffcf76",
   crabShackFishSilver: "#c0c8ce",
   crabShackFishSilverHi: "#e4ecf0",
+  // Forty-ninth-pass palette — a Victorian bronze peregrine falcon statue on
+  // a fluted marble pedestal parked on the back-east outside-fence lawn east
+  // of the osprey, and a polished brass Victorian umbrella stand parked on
+  // the porch apron just west of the doormat as a mirror companion to the
+  // boot scraper.
+  falconBronze: "#3e4a3e",
+  falconBronzeHi: "#8ea08a",
+  falconBronzeShade: "#1a221a",
+  falconSlateBlue: "#4c586a",
+  falconSlateBlueHi: "#7a8698",
+  falconSlateBlueShade: "#242c38",
+  falconMalarDark: "#141820",
+  falconBreastCream: "#f4ead4",
+  falconBreastCreamShade: "#a0967c",
+  falconBreastSpot: "#4a3620",
+  falconBillYellow: "#e8b048",
+  falconBillDark: "#20180e",
+  falconEyeGold: "#f4d878",
+  falconJessesBrown: "#6a4224",
+  falconTailBar: "#28241e",
+  falconPlinth: "#ede2d0",
+  falconPlinthShade: "#a89776",
+  umbrellaBrass: "#b48540",
+  umbrellaBrassHi: "#e8c078",
+  umbrellaBrassShade: "#6a4a1e",
+  umbrellaClothBurgundy: "#6a2434",
+  umbrellaClothBurgundyHi: "#a0445a",
+  umbrellaClothTeal: "#2c6a72",
+  umbrellaClothTealHi: "#5aa0a8",
+  umbrellaHaft: "#4a2e1a",
+  umbrellaHaftHi: "#8a5a34",
+  umbrellaCaneWood: "#7a4a2c",
+  umbrellaCaneKnob: "#e8c078",
 } as const;
 
 const std = (color: string, roughness = 0.7, extra: Partial<MaterialDef> = {}): MaterialDef => ({
@@ -40556,10 +40630,441 @@ function buildCrabShack(f: NodeFactory, pos: [number, number, number]): SceneNod
  *    lookout window and a pitched shingle roof cap crown, and a slim
  *    woven jute eel-fishing net drying on an A-frame pole rack leaning
  *    against the watchtower east wall.
+ *  - Forty-ninth pass — courtyard: a Victorian bronze peregrine falcon
+ *    statue on a fluted marble pedestal, parked on the back-east outside-
+ *    fence lawn east of the osprey (at x=20.0) so it extends the marching
+ *    line of marble-pedestal bestiary sentinels eastward along the back
+ *    perimeter and ties thematically to the neighbouring far-east kelp
+ *    cove scene plane — the falcon stands upright on the plinth cap in
+ *    an alert perched pose with a compact tapered bronze body, a rounded
+ *    slate-blue head crown (with a slim brighter crown highlight for cast
+ *    bronze relief), a slim dark-slate malar streak curling down each
+ *    cheek reading as the iconic peregrine mask, a cream chest breast
+ *    panel dotted with slim dark plume-spot pips, a slim hooked yellow
+ *    bill with a dark tip, two glinting gold eye highlights, two folded
+ *    slate-grey wings swept back against the body flanks, four short
+ *    bronze legs anchoring the pose to the plinth cap with a slim brown
+ *    leather jesses band around one leg (a falconry reference) and a
+ *    slim tapered barred tail plume flicked back at the rear (the bronze
+ *    body, wings, legs and tail reuse the existing `copper-patina`
+ *    colour + bump pair so the verdigris reads as crusted relief, the
+ *    slate head crown, dark malar mask, cream breast panel and yellow
+ *    bill read as soft enamel inlay against the bronze, and the plinth
+ *    reuses the existing `marble` colour + bump pair so the stone reads
+ *    with veined relief). House: a polished brass Victorian umbrella
+ *    stand parked on the porch apron just west of the doormat as a
+ *    mirror companion to the boot scraper, a slim cylindrical brass body
+ *    on a square brass base plate with four corner rivets, a slim
+ *    brighter rim ring along its crown, a slim darker seam curling
+ *    around its base, two rolled umbrella heads poking out the top (one
+ *    a rich burgundy, one a soft teal) each on a slim dark walnut haft,
+ *    and a slim walking cane leaning inside beside them. The brass
+ *    reuses the existing `copper-patina` colour + bump pair tinted
+ *    toward warm brass (sharing the pass-38 brass palette) so the
+ *    polished metal reads as fitted relief against the porch apron
+ *    (companion to the boot scraper, doorbell, kickplate, name plate,
+ *    bell pull, knocker, letter slot, number plate, peephole, pull
+ *    handle, escutcheon, knob, hinges, threshold sill, carriage
+ *    lanterns, address plaque and pine-needle wreath).
  *
  * Trees route around every courtyard prop. Deterministic: every call produces
  * the same ids and randomised positions.
  */
+
+/* ────────────────────── pass 49 — falcon statue ────────────────────── */
+
+/**
+ * Forty-ninth-pass courtyard bestiary statue — a Victorian bronze
+ * peregrine falcon on a fluted marble pedestal. Extends the marching
+ * line of bestiary sentinels along the back-east outside-fence lawn one
+ * step further east of the osprey. Bronze body, wings, legs and tail
+ * reuse the `copper-patina` colour + bump pair; the slate crown, dark
+ * malar mask, cream breast and yellow bill read as soft enamel inlay;
+ * the plinth reuses the `marble` colour + bump pair for veined relief.
+ */
+function buildFalconStatue(f: NodeFactory, pos: [number, number, number]): SceneNode {
+  const bronze: MaterialDef = {
+    color: C.falconBronze,
+    roughness: 0.55,
+    metalness: 0.65,
+    texture: "copper-patina",
+    textureScale: [0.8, 0.8],
+    bumpMap: "copper-patina-bump",
+    bumpScale: 0.02,
+  };
+  const bronzeHi = std(C.falconBronzeHi, 0.4, { metalness: 0.85 });
+  const bronzeShade = std(C.falconBronzeShade, 0.95, { flatShading: true });
+  const slate = std(C.falconSlateBlue, 0.6, { metalness: 0.3 });
+  const slateHi = std(C.falconSlateBlueHi, 0.5, { metalness: 0.35 });
+  const slateShade = std(C.falconSlateBlueShade, 0.9, { flatShading: true });
+  const malar = std(C.falconMalarDark, 0.85, { flatShading: true });
+  const breast = std(C.falconBreastCream, 0.55, { metalness: 0.18 });
+  const breastShade = std(C.falconBreastCreamShade, 0.9, { flatShading: true });
+  const spot = std(C.falconBreastSpot, 0.85, { flatShading: true });
+  const billLight = std(C.falconBillYellow, 0.55, { metalness: 0.28 });
+  const billDark = std(C.falconBillDark, 0.7, { metalness: 0.3, flatShading: true });
+  const eyeGold = std(C.falconEyeGold, 0.32, { metalness: 0.8 });
+  const jesses = std(C.falconJessesBrown, 0.9, { flatShading: true });
+  const barred = std(C.falconTailBar, 0.85, { flatShading: true });
+  const marble: MaterialDef = {
+    color: C.falconPlinth,
+    roughness: 0.5,
+    metalness: 0.1,
+    texture: "marble",
+    textureScale: [1.5, 1.5],
+    bumpMap: "marble-bump",
+    bumpScale: 0.025,
+  };
+  const marbleShade = std(C.falconPlinthShade, 0.95, { flatShading: true });
+  const parts: SceneNode[] = [];
+  // ── Fluted marble plinth — matches the rest of the bestiary marching line.
+  parts.push(
+    f.mesh("Falcon Plinth Base", box(0.72, 0.14, 0.72), marble, {
+      position: [0, 0.07, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Falcon Plinth Base Shade", box(0.66, 0.04, 0.66), marbleShade, {
+      position: [0, 0.16, 0],
+    }, { receiveShadow: true }),
+    f.mesh("Falcon Plinth Shaft", box(0.46, 0.56, 0.46), marble, {
+      position: [0, 0.46, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Falcon Plinth Cap", box(0.56, 0.06, 0.56), marble, {
+      position: [0, 0.77, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Falcon Plinth Cap Hi", box(0.52, 0.022, 0.52), bronzeHi, {
+      position: [0, 0.812, 0],
+    }, { castShadow: false }),
+  );
+  for (let i = 0; i < 4; i++) {
+    const a = (i / 4) * Math.PI * 2;
+    const fx = Math.cos(a) * 0.235;
+    const fz = Math.sin(a) * 0.235;
+    parts.push(
+      f.mesh(`Falcon Flute ${i}`, box(0.04, 0.46, 0.04), marbleShade, {
+        position: [fx, 0.46, fz],
+        rotation: [0, a, 0],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Two planted legs anchoring the perched pose to the plinth cap.
+  const bodyY = 1.08;
+  for (const sx of [-1, 1]) {
+    parts.push(
+      f.mesh(`Falcon Leg ${sx}`, cylinder(0.026, 0.030, 0.22, 8), bronze, {
+        position: [sx * 0.06, 0.93, 0.02],
+      }, { castShadow: true, receiveShadow: true }),
+      // Splayed talon foot pad at the base of each leg on the plinth cap.
+      f.mesh(`Falcon Foot ${sx}`, cylinder(0.05, 0.04, 0.020, 6), bronzeShade, {
+        position: [sx * 0.06, 0.825, 0.04],
+        scale: [1.0, 1.0, 1.4],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Slim brown leather jesses band around the right leg for falconry ref.
+  parts.push(
+    f.mesh("Falcon Jesses", cylinder(0.034, 0.034, 0.020, 8), jesses, {
+      position: [0.06, 0.90, 0.02],
+    }, { castShadow: false }),
+    // Slim trailing leather strap dangling from the jesses band.
+    f.mesh("Falcon Jesses Strap", box(0.010, 0.06, 0.008), jesses, {
+      position: [0.08, 0.86, 0.06],
+      rotation: [0.3, 0, 0.2],
+    }, { castShadow: false }),
+  );
+  // ── Compact tapered bronze body — the falcon's trunk in a perched pose.
+  parts.push(
+    f.mesh("Falcon Body", sphere(0.20, 14, 10), bronze, {
+      position: [0, bodyY, 0],
+      scale: [0.82, 1.15, 0.95],
+    }, { castShadow: true, receiveShadow: true }),
+    // Shaded belly seam curling around the body underside for relief.
+    f.mesh("Falcon Belly Seam", sphere(0.18, 12, 8), bronzeShade, {
+      position: [0, bodyY - 0.14, 0],
+      scale: [0.82, 0.34, 0.92],
+    }, { castShadow: false }),
+    // Cream chest breast panel wrapping the front.
+    f.mesh("Falcon Breast", sphere(0.14, 10, 8), breast, {
+      position: [0, bodyY - 0.02, 0.10],
+      scale: [0.85, 0.95, 0.65],
+    }, { castShadow: false }),
+    // Slim darker breast seam curling along the panel underside.
+    f.mesh("Falcon Breast Shade", sphere(0.11, 8, 6), breastShade, {
+      position: [0, bodyY - 0.10, 0.12],
+      scale: [0.72, 0.32, 0.60],
+    }, { castShadow: false }),
+  );
+  // ── Slim dark plume-spot pips dotted across the cream breast panel.
+  for (let k = 0; k < 6; k++) {
+    const a = (k / 6) * Math.PI * 1.4 - 0.7;
+    const dx = Math.sin(a) * 0.08;
+    const dy = -0.02 + Math.cos(a) * 0.06 - (k % 2) * 0.04;
+    parts.push(
+      f.mesh(`Falcon Breast Spot ${k}`, sphere(0.010, 6, 5), spot, {
+        position: [dx, bodyY + dy, 0.16],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Two folded slate-grey wings swept back against the body flanks.
+  for (const sx of [-1, 1]) {
+    parts.push(
+      f.mesh(`Falcon Wing ${sx}`, sphere(0.16, 10, 8), slate, {
+        position: [sx * 0.11, bodyY + 0.04, -0.02],
+        scale: [0.40, 1.05, 0.95],
+        rotation: [0, sx * 0.20, sx * 0.18],
+      }, { castShadow: true, receiveShadow: true }),
+      // Slim darker slate shade strip along the folded wing seam.
+      f.mesh(`Falcon Wing Shade ${sx}`, sphere(0.12, 8, 6), slateShade, {
+        position: [sx * 0.13, bodyY - 0.06, -0.05],
+        scale: [0.30, 0.85, 0.70],
+        rotation: [0, sx * 0.20, sx * 0.18],
+      }, { castShadow: false }),
+      // Slim brighter highlight sliver along the wing crown for feather relief.
+      f.mesh(`Falcon Wing Hi ${sx}`, sphere(0.10, 8, 6), slateHi, {
+        position: [sx * 0.12, bodyY + 0.16, -0.02],
+        scale: [0.30, 0.32, 0.85],
+        rotation: [0, sx * 0.20, sx * 0.18],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Short compact neck rising to the head.
+  parts.push(
+    f.mesh("Falcon Neck", cylinder(0.046, 0.042, 0.14, 10), bronze, {
+      position: [0, bodyY + 0.20, 0.04],
+      rotation: [-0.10, 0, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter highlight strip along the neck front for cast relief.
+    f.mesh("Falcon Neck Hi", cylinder(0.012, 0.012, 0.12, 6), bronzeHi, {
+      position: [0, bodyY + 0.20, 0.09],
+      rotation: [-0.10, 0, 0],
+    }, { castShadow: false }),
+  );
+  // ── Head atop the neck with slate crown, malar mask, hooked bill and eyes.
+  const headY = bodyY + 0.32;
+  const headZ = 0.06;
+  parts.push(
+    f.mesh("Falcon Head", sphere(0.095, 12, 10), bronze, {
+      position: [0, headY, headZ],
+      scale: [0.90, 0.90, 1.05],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slate-blue head crown reading as a soft enamel inlay cap.
+    f.mesh("Falcon Head Crown", sphere(0.075, 10, 8), slate, {
+      position: [0, headY + 0.032, headZ - 0.01],
+      scale: [0.95, 0.55, 0.95],
+    }, { castShadow: false }),
+    // Slim brighter head-crown highlight for cast bronze relief.
+    f.mesh("Falcon Head Crown Hi", sphere(0.05, 8, 6), slateHi, {
+      position: [0, headY + 0.048, headZ - 0.01],
+      scale: [0.90, 0.34, 0.90],
+    }, { castShadow: false }),
+    // Slim hooked yellow bill with dark tip projecting forward.
+    f.mesh("Falcon Bill", cone(0.024, 0.075, 8), billLight, {
+      position: [0, headY - 0.018, headZ + 0.11],
+      rotation: [Math.PI / 2 + 0.28, 0, 0],
+    }, { castShadow: true }),
+    // Slim dark tip pip at the bill's hooked point.
+    f.mesh("Falcon Bill Tip", cone(0.014, 0.028, 6), billDark, {
+      position: [0, headY - 0.032, headZ + 0.15],
+      rotation: [Math.PI / 2 + 0.45, 0, 0],
+    }, { castShadow: false }),
+    // Two glinting gold eye highlights on the sides of the head.
+    f.mesh("Falcon Eye L", sphere(0.014, 8, 6), eyeGold, {
+      position: [-0.05, headY + 0.028, headZ + 0.038],
+    }, { castShadow: false }),
+    f.mesh("Falcon Eye R", sphere(0.014, 8, 6), eyeGold, {
+      position: [0.05, headY + 0.028, headZ + 0.038],
+    }, { castShadow: false }),
+  );
+  // ── Slim dark-slate malar streak curling down each cheek — peregrine mask.
+  for (const sx of [-1, 1]) {
+    parts.push(
+      f.mesh(`Falcon Malar ${sx}`, box(0.020, 0.06, 0.014), malar, {
+        position: [sx * 0.058, headY - 0.01, headZ + 0.028],
+        rotation: [0.15, sx * 0.15, sx * 0.12],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Slim tapered barred tail plume flicked back at the rear of the body.
+  parts.push(
+    f.mesh("Falcon Tail", cone(0.09, 0.28, 6), bronze, {
+      position: [0, bodyY - 0.06, -0.24],
+      rotation: [-0.60, 0, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter highlight strip along the tail crown for plume relief.
+    f.mesh("Falcon Tail Hi", box(0.028, 0.010, 0.22), slateHi, {
+      position: [0, bodyY, -0.22],
+      rotation: [-0.60, 0, 0],
+    }, { castShadow: false }),
+    // Three slim dark tail-bar pips reading as the peregrine's banded tail.
+    f.mesh("Falcon Tail Bar A", box(0.070, 0.006, 0.014), barred, {
+      position: [0, bodyY - 0.03, -0.20],
+      rotation: [-0.60, 0, 0],
+    }, { castShadow: false }),
+    f.mesh("Falcon Tail Bar B", box(0.070, 0.006, 0.014), barred, {
+      position: [0, bodyY - 0.09, -0.28],
+      rotation: [-0.60, 0, 0],
+    }, { castShadow: false }),
+    f.mesh("Falcon Tail Bar C", box(0.070, 0.006, 0.014), barred, {
+      position: [0, bodyY - 0.15, -0.35],
+      rotation: [-0.60, 0, 0],
+    }, { castShadow: false }),
+  );
+  // ── Slim engraved plaque tablet on the plinth's south face.
+  parts.push(
+    f.mesh("Falcon Plaque", box(0.30, 0.10, 0.018), bronzeHi, {
+      position: [0, 0.50, 0.235],
+    }, { castShadow: false }),
+    f.mesh("Falcon Plaque Bead L", sphere(0.012, 8, 6), bronzeHi, {
+      position: [-0.1, 0.50, 0.245],
+    }, { castShadow: false }),
+    f.mesh("Falcon Plaque Bead C", sphere(0.012, 8, 6), bronzeHi, {
+      position: [0, 0.50, 0.245],
+    }, { castShadow: false }),
+    f.mesh("Falcon Plaque Bead R", sphere(0.012, 8, 6), bronzeHi, {
+      position: [0.1, 0.50, 0.245],
+    }, { castShadow: false }),
+  );
+  return f.group("Falcon Statue", parts, { position: pos });
+}
+
+/* ────────────────────── pass 49 — umbrella stand ────────────────────── */
+
+/**
+ * Forty-ninth-pass house detail — a polished brass Victorian umbrella
+ * stand parked on the porch apron just west of the doormat as a mirror
+ * companion to the boot scraper. A slim cylindrical brass body sits on
+ * a square brass base plate with four corner rivets, a slim brighter
+ * rim ring along its crown for polished relief, a slim darker seam
+ * curling around its base. Two rolled umbrella heads poke out the top
+ * — one burgundy, one teal — each on a slim dark walnut haft, and a
+ * slim walking cane leans inside beside them.
+ */
+function buildDoorUmbrellaStand(f: NodeFactory): SceneNode {
+  const brass: MaterialDef = {
+    color: C.umbrellaBrass,
+    roughness: 0.4,
+    metalness: 0.85,
+    texture: "copper-patina",
+    textureScale: [0.4, 0.4],
+    bumpMap: "copper-patina-bump",
+    bumpScale: 0.012,
+  };
+  const brassHi = std(C.umbrellaBrassHi, 0.3, { metalness: 0.92 });
+  const brassShade = std(C.umbrellaBrassShade, 0.9, { metalness: 0.5, flatShading: true });
+  const burgundy = std(C.umbrellaClothBurgundy, 0.75, { flatShading: true });
+  const burgundyHi = std(C.umbrellaClothBurgundyHi, 0.65, { flatShading: true });
+  const teal = std(C.umbrellaClothTeal, 0.75, { flatShading: true });
+  const tealHi = std(C.umbrellaClothTealHi, 0.65, { flatShading: true });
+  const haft = std(C.umbrellaHaft, 0.85, { flatShading: true });
+  const haftHi = std(C.umbrellaHaftHi, 0.7, { flatShading: true });
+  const cane = std(C.umbrellaCaneWood, 0.85, { flatShading: true });
+  const caneKnob = std(C.umbrellaCaneKnob, 0.32, { metalness: 0.9 });
+  const parts: SceneNode[] = [];
+  const px = UMBRELLA_STAND_POS[0];
+  const py = UMBRELLA_STAND_POS[1];
+  const pz = UMBRELLA_STAND_POS[2];
+  // ── Square brass base plate seating the stand on the porch apron.
+  parts.push(
+    f.mesh("Umbrella Base Plate", box(0.24, 0.020, 0.24), brass, {
+      position: [px, py + 0.010, pz],
+    }, { castShadow: false, receiveShadow: true }),
+    // Slim brighter plate crown highlight for polished relief.
+    f.mesh("Umbrella Base Plate Hi", box(0.20, 0.006, 0.20), brassHi, {
+      position: [px, py + 0.023, pz],
+    }, { castShadow: false }),
+  );
+  // ── Four corner rivets pinning the base plate to the porch apron.
+  for (const sx of [-1, 1]) for (const sz of [-1, 1]) {
+    parts.push(
+      f.mesh(`Umbrella Rivet ${sx}${sz}`, sphere(0.012, 6, 5), brassHi, {
+        position: [px + sx * 0.098, py + 0.028, pz + sz * 0.098],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Slim cylindrical brass body — the stand's trunk.
+  const bodyH = 0.42;
+  const bodyR = 0.075;
+  parts.push(
+    f.mesh("Umbrella Body", cylinder(bodyR, bodyR, bodyH, 12), brass, {
+      position: [px, py + 0.020 + bodyH / 2, pz],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim darker shaded seam curling around the body base for shadow relief.
+    f.mesh("Umbrella Body Shade", cylinder(bodyR + 0.004, bodyR + 0.004, 0.030, 12), brassShade, {
+      position: [px, py + 0.035, pz],
+    }, { castShadow: false }),
+    // Slim brighter rim ring along the body crown for polished relief.
+    f.mesh("Umbrella Body Rim", cylinder(bodyR + 0.006, bodyR + 0.006, 0.024, 12), brassHi, {
+      position: [px, py + 0.020 + bodyH - 0.012, pz],
+    }, { castShadow: false }),
+    // Slim mid-band girdling the body for repoussé relief.
+    f.mesh("Umbrella Body Band", cylinder(bodyR + 0.005, bodyR + 0.005, 0.014, 12), brassHi, {
+      position: [px, py + 0.020 + bodyH * 0.55, pz],
+    }, { castShadow: false }),
+  );
+  // ── Burgundy umbrella — rolled head, haft and a slim tip peeking below.
+  const uAY = py + 0.020 + bodyH;
+  parts.push(
+    // Rolled burgundy head poking above the rim.
+    f.mesh("Umbrella A Head", cylinder(0.028, 0.020, 0.16, 10), burgundy, {
+      position: [px - 0.030, uAY + 0.12, pz - 0.008],
+      rotation: [-0.08, 0, -0.10],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter fold highlight along the rolled head crown.
+    f.mesh("Umbrella A Head Hi", cylinder(0.010, 0.010, 0.16, 6), burgundyHi, {
+      position: [px - 0.030, uAY + 0.12, pz + 0.014],
+      rotation: [-0.08, 0, -0.10],
+    }, { castShadow: false }),
+    // Dark walnut haft rising through the stand's interior into the head.
+    f.mesh("Umbrella A Haft", cylinder(0.010, 0.010, 0.30, 6), haft, {
+      position: [px - 0.030, uAY + 0.05, pz - 0.008],
+      rotation: [-0.08, 0, -0.10],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brass ferrule cap crowning the umbrella head.
+    f.mesh("Umbrella A Ferrule", sphere(0.014, 6, 5), brassHi, {
+      position: [px - 0.030, uAY + 0.21, pz - 0.010],
+    }, { castShadow: false }),
+  );
+  // ── Teal umbrella — rolled head, haft, leaning the other way.
+  parts.push(
+    f.mesh("Umbrella B Head", cylinder(0.028, 0.020, 0.16, 10), teal, {
+      position: [px + 0.032, uAY + 0.12, pz + 0.010],
+      rotation: [0.10, 0, 0.10],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter fold highlight along the rolled teal head crown.
+    f.mesh("Umbrella B Head Hi", cylinder(0.010, 0.010, 0.16, 6), tealHi, {
+      position: [px + 0.032, uAY + 0.12, pz - 0.012],
+      rotation: [0.10, 0, 0.10],
+    }, { castShadow: false }),
+    // Dark walnut haft rising through the stand's interior into the head.
+    f.mesh("Umbrella B Haft", cylinder(0.010, 0.010, 0.30, 6), haft, {
+      position: [px + 0.032, uAY + 0.05, pz + 0.010],
+      rotation: [0.10, 0, 0.10],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brass ferrule cap crowning the umbrella head.
+    f.mesh("Umbrella B Ferrule", sphere(0.014, 6, 5), brassHi, {
+      position: [px + 0.032, uAY + 0.21, pz + 0.012],
+    }, { castShadow: false }),
+    // Slim brighter haft highlight sliver for polished walnut relief.
+    f.mesh("Umbrella B Haft Hi", box(0.004, 0.24, 0.004), haftHi, {
+      position: [px + 0.032, uAY + 0.05, pz + 0.018],
+      rotation: [0.10, 0, 0.10],
+    }, { castShadow: false }),
+  );
+  // ── Slim walking cane leaning inside beside the umbrellas — dark wood
+  // shaft with a brass crook knob at the head.
+  parts.push(
+    f.mesh("Umbrella Cane Shaft", cylinder(0.008, 0.010, 0.44, 6), cane, {
+      position: [px + 0.005, uAY + 0.10, pz + 0.038],
+      rotation: [0.14, 0, 0.06],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brass crook knob at the cane head.
+    f.mesh("Umbrella Cane Knob", sphere(0.022, 8, 6), caneKnob, {
+      position: [px + 0.010, uAY + 0.30, pz + 0.056],
+      scale: [1.0, 1.15, 1.0],
+    }, { castShadow: true }),
+  );
+  return f.group("Door Umbrella Stand", parts);
+}
+
 export function buildDollhouseDocument(): DollhouseDocument {
   const f = new NodeFactory("dh");
   const treeKeepOut: KeepOut[] = [
@@ -40688,6 +41193,8 @@ export function buildDollhouseDocument(): DollhouseDocument {
     { x: HERON_STATUE_POS[0], z: HERON_STATUE_POS[2], r: 0.9 },
     // Forty-eighth-pass keep-out — bronze osprey statue east of the heron on the back-east outside-fence lawn.
     { x: OSPREY_STATUE_POS[0], z: OSPREY_STATUE_POS[2], r: 0.9 },
+    // Forty-ninth-pass keep-out — bronze peregrine falcon statue east of the osprey on the back-east outside-fence lawn.
+    { x: FALCON_STATUE_POS[0], z: FALCON_STATUE_POS[2], r: 0.9 },
   ];
   const garden = f.group("Garden", [
     buildLawn(f),
@@ -40777,6 +41284,7 @@ export function buildDollhouseDocument(): DollhouseDocument {
     buildKingfisherStatue(f, KINGFISHER_STATUE_POS),
     buildHeronStatue(f, HERON_STATUE_POS),
     buildOspreyStatue(f, OSPREY_STATUE_POS),
+    buildFalconStatue(f, FALCON_STATUE_POS),
   ]);
   const meadow = buildBackMeadow(f);
   const orchard = buildSideOrchard(f);
@@ -40889,6 +41397,7 @@ export function buildDollhouseDocument(): DollhouseDocument {
     buildDoorBell(f),
     buildDoorNameFrame(f),
     buildDoorBootScraper(f),
+    buildDoorUmbrellaStand(f),
   ]);
   const root: SceneNode = {
     id: "dh-root",
