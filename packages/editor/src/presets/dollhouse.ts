@@ -22,27 +22,42 @@ import {
  *
  * This module is a snapshot of packages/editor/src/presets/dollhouse.ts with
  * incrementally enhanced meshes — see {@link buildDollhouseDocument}. The
- * latest enhancement (pass 49) extends the back-east outside-fence bestiary
- * line eastward past the osprey (at x=18.5) with a companion Victorian
- * bronze peregrine falcon statue on a fluted marble pedestal (a compact
- * tapered bronze body upright in an alert perched pose, a rounded slate-
- * blue head crown with a dark malar mask, a cream chest breast panel
- * dotted with dark plume spots, a slim hooked yellow bill with a dark
- * tip, two folded slate-grey wings swept back against the flanks, four
- * short bronze legs anchoring the pose to the plinth cap with a slim
- * brown leather jesses band around one leg and a slim tapered barred
- * tail plume flicked back at the rear), and adds a polished brass
- * Victorian umbrella stand parked on the porch apron just west of the
- * doormat as a mirror companion to the boot scraper — a slim
- * cylindrical brass body on a square brass base plate with four corner
- * rivets, a slim brighter rim ring along its crown, a slim darker seam
- * curling around its base, two rolled umbrella heads poking out the top
- * (one a rich burgundy, one a soft teal) each on a slim dark walnut
- * haft, and a slim walking cane leaning inside beside them (a companion
- * to the boot scraper, doorbell, kickplate, name plate, bell pull,
- * knocker, letter slot, number plate, peephole, pull handle, escutcheon,
- * knob, hinges, threshold sill, carriage lanterns, address plaque and
- * pine-needle wreath).
+ * latest enhancement (pass 50) extends the back-east outside-fence bestiary
+ * line one step further east past the peregrine falcon (at x=20.0) with a
+ * companion Victorian bronze golden eagle statue on a fluted marble
+ * pedestal (a compact upright majestic pose with a proud dark-bronze
+ * body, a golden-nape crown reading as the iconic golden-eagle mantle,
+ * a slim brighter head-crown highlight for cast bronze relief, a slim
+ * hooked yellow bill with a dark tip, two glinting gold eye highlights,
+ * two folded broad wings swept back against the flanks with a slim
+ * paler primary-feather bar sliver, two stout bronze legs anchoring the
+ * pose to the plinth cap on splayed dark talons and a slim tapered
+ * fanned tail plume flicked out at the rear — the bronze body, wings,
+ * legs and tail reuse the existing `copper-patina` colour + bump pair
+ * tinted toward warm dark bronze so the verdigris reads as crusted
+ * relief on the cast metal, the golden-nape crown and yellow bill read
+ * as soft enamel inlay against the bronze, and the plinth reuses the
+ * existing `marble` colour + bump pair so the stone reads with veined
+ * relief). Pass 49 added the Victorian bronze peregrine falcon statue
+ * on a fluted marble pedestal (a compact tapered bronze body upright
+ * in an alert perched pose, a rounded slate-blue head crown with a
+ * dark malar mask, a cream chest breast panel dotted with dark plume
+ * spots, a slim hooked yellow bill with a dark tip, two folded slate-
+ * grey wings swept back against the flanks, four short bronze legs
+ * anchoring the pose to the plinth cap with a slim brown leather
+ * jesses band around one leg and a slim tapered barred tail plume
+ * flicked back at the rear), and a polished brass Victorian umbrella
+ * stand parked on the porch apron just west of the doormat as a mirror
+ * companion to the boot scraper — a slim cylindrical brass body on a
+ * square brass base plate with four corner rivets, a slim brighter rim
+ * ring along its crown, a slim darker seam curling around its base,
+ * two rolled umbrella heads poking out the top (one a rich burgundy,
+ * one a soft teal) each on a slim dark walnut haft, and a slim walking
+ * cane leaning inside beside them (a companion to the boot scraper,
+ * doorbell, kickplate, name plate, bell pull, knocker, letter slot,
+ * number plate, peephole, pull handle, escutcheon, knob, hinges,
+ * threshold sill, carriage lanterns, address plaque and pine-needle
+ * wreath).
  */
 const W = 7;
 const D = 5;
@@ -2525,6 +2540,29 @@ const TIDE_ROCKS: [number, number][] = [
 const FALCON_STATUE_POS: [number, number, number] = [20.0, 0, -5.5];
 
 /**
+ * Fiftieth-pass courtyard prop — a Victorian bronze golden eagle statue on
+ * a fluted marble pedestal, parked on the back-east outside-fence lawn east
+ * of the peregrine falcon (at x=21.5) so it extends the marching line of
+ * marble-pedestal bestiary sentinels one step further east along the back
+ * perimeter — the eagle stands upright on the plinth cap in a compact
+ * majestic pose with a stout dark-bronze body, a golden-nape crown reading
+ * as the iconic golden-eagle mantle (with a slim brighter head-crown
+ * highlight for cast bronze relief), a slim hooked yellow bill with a dark
+ * tip, two glinting gold eye highlights, two folded broad wings swept back
+ * against the body flanks (each with a slim paler primary-feather bar
+ * sliver near the wingtip), two stout bronze legs anchoring the pose to
+ * the plinth cap with splayed dark talons, and a slim tapered fanned tail
+ * plume flicked out at the rear (the bronze body, wings, legs and tail
+ * reuse the existing `copper-patina` colour + bump pair tinted toward
+ * warm dark bronze so the verdigris reads as crusted relief on the cast
+ * metal, the golden-nape crown, yellow bill and gold eye pips read as
+ * soft enamel inlay against the bronze, and the plinth reuses the
+ * existing `marble` colour + bump pair so the stone reads with veined
+ * relief).
+ */
+const EAGLE_STATUE_POS: [number, number, number] = [21.5, 0, -5.5];
+
+/**
  * Forty-ninth-pass house detail — a polished brass Victorian umbrella
  * stand parked on the porch apron just west of the doormat as a mirror
  * companion to the boot scraper, so returning walkers can slot away
@@ -4447,6 +4485,25 @@ const C = {
   umbrellaHaftHi: "#8a5a34",
   umbrellaCaneWood: "#7a4a2c",
   umbrellaCaneKnob: "#e8c078",
+  // Fiftieth-pass palette — a Victorian bronze golden eagle statue on a
+  // fluted marble pedestal parked on the back-east outside-fence lawn east
+  // of the peregrine falcon, extending the marching line of marble-pedestal
+  // bestiary sentinels one step further east along the back perimeter.
+  eagleBronze: "#4a3628",
+  eagleBronzeHi: "#a08858",
+  eagleBronzeShade: "#221812",
+  eagleFeatherBrown: "#5c4028",
+  eagleFeatherBrownHi: "#9c7848",
+  eagleGoldNape: "#c4923a",
+  eagleGoldNapeHi: "#e8c880",
+  eagleBreast: "#8a6438",
+  eagleBreastShade: "#4a3020",
+  eagleBillYellow: "#e8b048",
+  eagleBillDark: "#20180e",
+  eagleEyeGold: "#f4d878",
+  eagleTalonDark: "#141014",
+  eaglePlinth: "#ede2d0",
+  eaglePlinthShade: "#a89776",
 } as const;
 
 const std = (color: string, roughness = 0.7, extra: Partial<MaterialDef> = {}): MaterialDef => ({
@@ -40666,6 +40723,25 @@ function buildCrabShack(f: NodeFactory, pos: [number, number, number]): SceneNod
  *    bell pull, knocker, letter slot, number plate, peephole, pull
  *    handle, escutcheon, knob, hinges, threshold sill, carriage
  *    lanterns, address plaque and pine-needle wreath).
+ *  - Fiftieth pass — courtyard: a Victorian bronze golden eagle statue on a
+ *    fluted marble pedestal, parked on the back-east outside-fence lawn east
+ *    of the peregrine falcon (at x=21.5) so it extends the marching line of
+ *    marble-pedestal bestiary sentinels one step further east along the back
+ *    perimeter — the eagle stands upright on the plinth cap in a compact
+ *    majestic pose with a stout dark-bronze body, a golden-nape crown
+ *    reading as the iconic golden-eagle mantle (with a slim brighter head-
+ *    crown highlight for cast bronze relief), a slim hooked yellow bill
+ *    with a dark tip, two glinting gold eye highlights, two folded broad
+ *    wings swept back against the body flanks (each with a slim paler
+ *    primary-feather bar sliver near the wingtip), two stout bronze legs
+ *    anchoring the pose to the plinth cap with splayed dark talons, and a
+ *    slim tapered fanned tail plume flicked out at the rear (the bronze
+ *    body, wings, legs and tail reuse the existing `copper-patina` colour
+ *    + bump pair tinted toward warm dark bronze so the verdigris reads as
+ *    crusted relief on the cast metal, the golden-nape crown, yellow bill
+ *    and gold eye pips read as soft enamel inlay against the bronze, and
+ *    the plinth reuses the existing `marble` colour + bump pair so the
+ *    stone reads with veined relief).
  *
  * Trees route around every courtyard prop. Deterministic: every call produces
  * the same ids and randomised positions.
@@ -41065,6 +41141,238 @@ function buildDoorUmbrellaStand(f: NodeFactory): SceneNode {
   return f.group("Door Umbrella Stand", parts);
 }
 
+/* ────────────────────── pass 50 — eagle statue ────────────────────── */
+
+/**
+ * Fiftieth-pass courtyard bestiary statue — a Victorian bronze golden
+ * eagle on a fluted marble pedestal. Extends the marching line of
+ * bestiary sentinels along the back-east outside-fence lawn one step
+ * further east of the peregrine falcon (at x=21.5). Bronze body,
+ * wings, legs and tail reuse the `copper-patina` colour + bump pair
+ * tinted toward warm dark bronze; the golden-nape crown, yellow bill
+ * and gold eye pips read as soft enamel inlay against the bronze; the
+ * plinth reuses the `marble` colour + bump pair for veined relief.
+ */
+function buildEagleStatue(f: NodeFactory, pos: [number, number, number]): SceneNode {
+  const bronze: MaterialDef = {
+    color: C.eagleBronze,
+    roughness: 0.55,
+    metalness: 0.65,
+    texture: "copper-patina",
+    textureScale: [0.8, 0.8],
+    bumpMap: "copper-patina-bump",
+    bumpScale: 0.02,
+  };
+  const bronzeHi = std(C.eagleBronzeHi, 0.4, { metalness: 0.85 });
+  const bronzeShade = std(C.eagleBronzeShade, 0.95, { flatShading: true });
+  const feather = std(C.eagleFeatherBrown, 0.6, { metalness: 0.3 });
+  const featherHi = std(C.eagleFeatherBrownHi, 0.5, { metalness: 0.35 });
+  const gold = std(C.eagleGoldNape, 0.5, { metalness: 0.55 });
+  const goldHi = std(C.eagleGoldNapeHi, 0.35, { metalness: 0.75 });
+  const breast = std(C.eagleBreast, 0.65, { metalness: 0.25 });
+  const breastShade = std(C.eagleBreastShade, 0.9, { flatShading: true });
+  const billLight = std(C.eagleBillYellow, 0.55, { metalness: 0.28 });
+  const billDark = std(C.eagleBillDark, 0.7, { metalness: 0.3, flatShading: true });
+  const eyeGold = std(C.eagleEyeGold, 0.32, { metalness: 0.8 });
+  const talon = std(C.eagleTalonDark, 0.85, { metalness: 0.3, flatShading: true });
+  const marble: MaterialDef = {
+    color: C.eaglePlinth,
+    roughness: 0.5,
+    metalness: 0.1,
+    texture: "marble",
+    textureScale: [1.5, 1.5],
+    bumpMap: "marble-bump",
+    bumpScale: 0.025,
+  };
+  const marbleShade = std(C.eaglePlinthShade, 0.95, { flatShading: true });
+  const parts: SceneNode[] = [];
+  // ── Fluted marble plinth — matches the rest of the bestiary marching line.
+  parts.push(
+    f.mesh("Eagle Plinth Base", box(0.72, 0.14, 0.72), marble, {
+      position: [0, 0.07, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Eagle Plinth Base Shade", box(0.66, 0.04, 0.66), marbleShade, {
+      position: [0, 0.16, 0],
+    }, { receiveShadow: true }),
+    f.mesh("Eagle Plinth Shaft", box(0.46, 0.56, 0.46), marble, {
+      position: [0, 0.46, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Eagle Plinth Cap", box(0.56, 0.06, 0.56), marble, {
+      position: [0, 0.77, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Eagle Plinth Cap Hi", box(0.52, 0.022, 0.52), bronzeHi, {
+      position: [0, 0.812, 0],
+    }, { castShadow: false }),
+  );
+  for (let i = 0; i < 4; i++) {
+    const a = (i / 4) * Math.PI * 2;
+    const fx = Math.cos(a) * 0.235;
+    const fz = Math.sin(a) * 0.235;
+    parts.push(
+      f.mesh(`Eagle Flute ${i}`, box(0.04, 0.46, 0.04), marbleShade, {
+        position: [fx, 0.46, fz],
+        rotation: [0, a, 0],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Two stout planted legs anchoring the pose to the plinth cap.
+  const bodyY = 1.14;
+  for (const sx of [-1, 1]) {
+    parts.push(
+      f.mesh(`Eagle Leg ${sx}`, cylinder(0.030, 0.034, 0.26, 8), bronze, {
+        position: [sx * 0.07, 0.95, 0.02],
+      }, { castShadow: true, receiveShadow: true }),
+      // Splayed talon foot pad at the base of each leg on the plinth cap.
+      f.mesh(`Eagle Foot ${sx}`, cylinder(0.06, 0.048, 0.024, 6), bronzeShade, {
+        position: [sx * 0.07, 0.825, 0.05],
+        scale: [1.0, 1.0, 1.5],
+      }, { castShadow: false }),
+      // Three splayed talon claws poking from each foot pad.
+      f.mesh(`Eagle Talon ${sx} F`, cone(0.012, 0.045, 5), talon, {
+        position: [sx * 0.07, 0.82, 0.115],
+        rotation: [Math.PI / 2 + 0.4, 0, 0],
+      }, { castShadow: false }),
+      f.mesh(`Eagle Talon ${sx} L`, cone(0.010, 0.038, 5), talon, {
+        position: [sx * 0.07 + sx * 0.028, 0.82, 0.07],
+        rotation: [Math.PI / 2 + 0.35, sx * 0.4, 0],
+      }, { castShadow: false }),
+      f.mesh(`Eagle Talon ${sx} B`, cone(0.010, 0.032, 5), talon, {
+        position: [sx * 0.07, 0.82, 0.005],
+        rotation: [-Math.PI / 2 - 0.35, 0, 0],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Stout upright bronze body — the eagle's trunk in a majestic pose.
+  parts.push(
+    f.mesh("Eagle Body", sphere(0.22, 14, 10), bronze, {
+      position: [0, bodyY, 0],
+      scale: [0.90, 1.22, 1.00],
+    }, { castShadow: true, receiveShadow: true }),
+    // Shaded belly seam curling around the body underside for relief.
+    f.mesh("Eagle Belly Seam", sphere(0.20, 12, 8), bronzeShade, {
+      position: [0, bodyY - 0.15, 0],
+      scale: [0.85, 0.36, 0.95],
+    }, { castShadow: false }),
+    // Warm brown breast panel wrapping the front chest.
+    f.mesh("Eagle Breast", sphere(0.16, 10, 8), breast, {
+      position: [0, bodyY - 0.02, 0.11],
+      scale: [0.88, 1.00, 0.68],
+    }, { castShadow: false }),
+    // Slim darker breast seam curling along the panel underside.
+    f.mesh("Eagle Breast Shade", sphere(0.13, 8, 6), breastShade, {
+      position: [0, bodyY - 0.12, 0.13],
+      scale: [0.72, 0.34, 0.60],
+    }, { castShadow: false }),
+  );
+  // ── Two folded broad wings swept back against the body flanks with a
+  //    slim paler primary-feather bar sliver near each wingtip.
+  for (const sx of [-1, 1]) {
+    parts.push(
+      f.mesh(`Eagle Wing ${sx}`, sphere(0.18, 10, 8), feather, {
+        position: [sx * 0.13, bodyY + 0.04, -0.03],
+        scale: [0.42, 1.15, 1.00],
+        rotation: [0, sx * 0.22, sx * 0.18],
+      }, { castShadow: true, receiveShadow: true }),
+      // Slim brighter primary-feather bar sliver near the wingtip.
+      f.mesh(`Eagle Wing Primary ${sx}`, box(0.028, 0.010, 0.24), featherHi, {
+        position: [sx * 0.16, bodyY - 0.06, -0.10],
+        rotation: [0.15, sx * 0.22, sx * 0.18],
+      }, { castShadow: false }),
+      // Slim darker seam sliver along the folded wing underside for shadow.
+      f.mesh(`Eagle Wing Shade ${sx}`, sphere(0.14, 8, 6), bronzeShade, {
+        position: [sx * 0.15, bodyY - 0.08, -0.06],
+        scale: [0.32, 0.85, 0.70],
+        rotation: [0, sx * 0.22, sx * 0.18],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Short compact neck rising to the head.
+  parts.push(
+    f.mesh("Eagle Neck", cylinder(0.052, 0.048, 0.16, 10), bronze, {
+      position: [0, bodyY + 0.23, 0.03],
+      rotation: [-0.08, 0, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Golden-nape crown collar reading as the golden-eagle mantle.
+    f.mesh("Eagle Nape Crown", sphere(0.075, 10, 8), gold, {
+      position: [0, bodyY + 0.29, 0.00],
+      scale: [1.00, 0.65, 1.10],
+    }, { castShadow: false }),
+    // Slim brighter nape highlight for cast bronze relief on the crown.
+    f.mesh("Eagle Nape Hi", sphere(0.05, 8, 6), goldHi, {
+      position: [0, bodyY + 0.31, -0.01],
+      scale: [1.00, 0.32, 1.00],
+    }, { castShadow: false }),
+  );
+  // ── Head atop the neck with hooked yellow bill and gold eye pips.
+  const headY = bodyY + 0.38;
+  const headZ = 0.06;
+  parts.push(
+    f.mesh("Eagle Head", sphere(0.098, 12, 10), bronze, {
+      position: [0, headY, headZ],
+      scale: [0.95, 0.95, 1.05],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim hooked yellow bill with a dark tip projecting forward.
+    f.mesh("Eagle Bill", cone(0.028, 0.09, 8), billLight, {
+      position: [0, headY - 0.020, headZ + 0.12],
+      rotation: [Math.PI / 2 + 0.30, 0, 0],
+    }, { castShadow: true }),
+    // Slim dark tip pip at the bill's hooked point.
+    f.mesh("Eagle Bill Tip", cone(0.016, 0.034, 6), billDark, {
+      position: [0, headY - 0.040, headZ + 0.17],
+      rotation: [Math.PI / 2 + 0.48, 0, 0],
+    }, { castShadow: false }),
+    // Two glinting gold eye highlights on the sides of the head.
+    f.mesh("Eagle Eye L", sphere(0.015, 8, 6), eyeGold, {
+      position: [-0.052, headY + 0.030, headZ + 0.042],
+    }, { castShadow: false }),
+    f.mesh("Eagle Eye R", sphere(0.015, 8, 6), eyeGold, {
+      position: [0.052, headY + 0.030, headZ + 0.042],
+    }, { castShadow: false }),
+    // Slim darker brow ridge above each eye for a piercing raptor look.
+    f.mesh("Eagle Brow L", box(0.026, 0.008, 0.014), bronzeShade, {
+      position: [-0.055, headY + 0.048, headZ + 0.035],
+      rotation: [0, 0, -0.15],
+    }, { castShadow: false }),
+    f.mesh("Eagle Brow R", box(0.026, 0.008, 0.014), bronzeShade, {
+      position: [0.055, headY + 0.048, headZ + 0.035],
+      rotation: [0, 0, 0.15],
+    }, { castShadow: false }),
+  );
+  // ── Slim tapered fanned tail plume flicked out at the rear.
+  parts.push(
+    f.mesh("Eagle Tail", cone(0.11, 0.30, 6), bronze, {
+      position: [0, bodyY - 0.08, -0.26],
+      rotation: [-0.55, 0, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter fan highlight along the tail crown for plume relief.
+    f.mesh("Eagle Tail Hi", box(0.032, 0.010, 0.24), featherHi, {
+      position: [0, bodyY - 0.02, -0.24],
+      rotation: [-0.55, 0, 0],
+    }, { castShadow: false }),
+    // Slim darker shaded fan sliver along the tail underside for shadow.
+    f.mesh("Eagle Tail Shade", box(0.09, 0.006, 0.22), bronzeShade, {
+      position: [0, bodyY - 0.14, -0.30],
+      rotation: [-0.55, 0, 0],
+    }, { castShadow: false }),
+  );
+  // ── Slim engraved plaque tablet on the plinth's south face.
+  parts.push(
+    f.mesh("Eagle Plaque", box(0.30, 0.10, 0.018), bronzeHi, {
+      position: [0, 0.50, 0.235],
+    }, { castShadow: false }),
+    f.mesh("Eagle Plaque Bead L", sphere(0.012, 8, 6), bronzeHi, {
+      position: [-0.1, 0.50, 0.245],
+    }, { castShadow: false }),
+    f.mesh("Eagle Plaque Bead C", sphere(0.012, 8, 6), bronzeHi, {
+      position: [0, 0.50, 0.245],
+    }, { castShadow: false }),
+    f.mesh("Eagle Plaque Bead R", sphere(0.012, 8, 6), bronzeHi, {
+      position: [0.1, 0.50, 0.245],
+    }, { castShadow: false }),
+  );
+  return f.group("Eagle Statue", parts, { position: pos });
+}
+
 export function buildDollhouseDocument(): DollhouseDocument {
   const f = new NodeFactory("dh");
   const treeKeepOut: KeepOut[] = [
@@ -41195,6 +41503,8 @@ export function buildDollhouseDocument(): DollhouseDocument {
     { x: OSPREY_STATUE_POS[0], z: OSPREY_STATUE_POS[2], r: 0.9 },
     // Forty-ninth-pass keep-out — bronze peregrine falcon statue east of the osprey on the back-east outside-fence lawn.
     { x: FALCON_STATUE_POS[0], z: FALCON_STATUE_POS[2], r: 0.9 },
+    // Fiftieth-pass keep-out — bronze golden eagle statue east of the falcon on the back-east outside-fence lawn.
+    { x: EAGLE_STATUE_POS[0], z: EAGLE_STATUE_POS[2], r: 0.9 },
   ];
   const garden = f.group("Garden", [
     buildLawn(f),
@@ -41285,6 +41595,7 @@ export function buildDollhouseDocument(): DollhouseDocument {
     buildHeronStatue(f, HERON_STATUE_POS),
     buildOspreyStatue(f, OSPREY_STATUE_POS),
     buildFalconStatue(f, FALCON_STATUE_POS),
+    buildEagleStatue(f, EAGLE_STATUE_POS),
   ]);
   const meadow = buildBackMeadow(f);
   const orchard = buildSideOrchard(f);

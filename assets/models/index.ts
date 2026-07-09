@@ -1,6 +1,6 @@
 // Enhanced dollhouse model — a snapshot imported from
 // packages/editor/src/presets/, with incrementally enhanced meshes for the
-// house and its courtyard, layered over forty-eight enhancement passes.
+// house and its courtyard, layered over fifty enhancement passes.
 //   Pass 1 — courtyard: flower beds, path hedges, a slatted bench, a stone
 //   bird bath, a lamp post and a picket garden gate; house: a brick chimney,
 //   window dressing (shutters + flower boxes) and a tiled roof ridge.
@@ -1555,6 +1555,57 @@
 //   with a pitched shingle roof and a slim drying rack of hung
 //   silvered fish silhouettes strung on a jute line along the
 //   shack's west wall.
+//   Pass 49 — courtyard: a Victorian bronze peregrine falcon statue on
+//   a fluted marble pedestal, parked on the back-east outside-fence
+//   lawn east of the osprey (at x=20.0) so it extends the marching
+//   line of marble-pedestal bestiary sentinels one more step eastward
+//   along the back perimeter — the falcon stands upright on the plinth
+//   cap in an alert perched pose with a compact tapered bronze body,
+//   a rounded slate-blue head crown, dark malar mask, cream chest
+//   panel dotted with dark plume spots, a slim hooked yellow bill
+//   with a dark tip, two glinting gold eye highlights, two folded
+//   slate-grey wings swept back against the flanks, four short bronze
+//   legs anchoring the pose to the plinth cap with a slim brown
+//   leather jesses band around one leg (a falconry reference) and a
+//   slim tapered barred tail plume flicked back at the rear (the
+//   bronze body, wings, legs and tail reuse the existing
+//   `copper-patina` colour + bump pair for verdigris relief, the
+//   slate head crown, dark malar mask, cream breast panel and yellow
+//   bill read as soft enamel inlay, and the plinth reuses the
+//   existing `marble` colour + bump pair for veined stone relief).
+//   House: a polished brass Victorian umbrella stand parked on the
+//   porch apron just west of the doormat as a mirror companion to
+//   the boot scraper — a slim cylindrical brass body on a square
+//   brass base plate with four corner rivets, a slim brighter rim
+//   ring along its crown, a slim darker seam curling around its
+//   base, two rolled umbrella heads poking out the top (one a rich
+//   burgundy, one a soft teal) each on a slim dark walnut haft, and
+//   a slim walking cane leaning inside beside them (companion to the
+//   boot scraper, doorbell, kickplate, name plate, bell pull,
+//   knocker, letter slot, number plate, peephole, pull handle,
+//   escutcheon, knob, hinges, threshold sill, carriage lanterns,
+//   address plaque and pine-needle wreath).
+//   Pass 50 — courtyard: a Victorian bronze golden eagle statue on a
+//   fluted marble pedestal, parked on the back-east outside-fence
+//   lawn east of the peregrine falcon (at x=21.5) so it extends the
+//   marching line of marble-pedestal bestiary sentinels one more step
+//   eastward along the back perimeter — the eagle stands upright on
+//   the plinth cap in a compact majestic pose with a stout dark-
+//   bronze body, a golden-nape crown reading as the iconic golden-
+//   eagle mantle (with a slim brighter head-crown highlight for cast
+//   bronze relief), a slim hooked yellow bill with a dark tip, two
+//   glinting gold eye highlights, two folded broad wings swept back
+//   against the body flanks (each with a slim paler primary-feather
+//   bar sliver near the wingtip), two stout bronze legs anchoring the
+//   pose to the plinth cap with splayed dark talons, and a slim
+//   tapered fanned tail plume flicked out at the rear (the bronze
+//   body, wings, legs and tail reuse the existing `copper-patina`
+//   colour + bump pair tinted toward warm dark bronze so the
+//   verdigris reads as crusted relief on the cast metal, the golden-
+//   nape crown, yellow bill and gold eye pips read as soft enamel
+//   inlay against the bronze, and the plinth reuses the existing
+//   `marble` colour + bump pair so the stone reads with veined
+//   relief).
 export { NodeFactory, mulberry32 } from "./builder.js";
 export {
   bakeBufferGeometry,
