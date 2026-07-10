@@ -22,23 +22,26 @@ import {
  *
  * This module is a snapshot of packages/editor/src/presets/dollhouse.ts with
  * incrementally enhanced meshes — see {@link buildDollhouseDocument}. The
- * latest enhancement (pass 50) extends the back-east outside-fence bestiary
- * line one step further east past the peregrine falcon (at x=20.0) with a
- * companion Victorian bronze golden eagle statue on a fluted marble
- * pedestal (a compact upright majestic pose with a proud dark-bronze
- * body, a golden-nape crown reading as the iconic golden-eagle mantle,
- * a slim brighter head-crown highlight for cast bronze relief, a slim
- * hooked yellow bill with a dark tip, two glinting gold eye highlights,
- * two folded broad wings swept back against the flanks with a slim
- * paler primary-feather bar sliver, two stout bronze legs anchoring the
- * pose to the plinth cap on splayed dark talons and a slim tapered
- * fanned tail plume flicked out at the rear — the bronze body, wings,
- * legs and tail reuse the existing `copper-patina` colour + bump pair
- * tinted toward warm dark bronze so the verdigris reads as crusted
- * relief on the cast metal, the golden-nape crown and yellow bill read
- * as soft enamel inlay against the bronze, and the plinth reuses the
- * existing `marble` colour + bump pair so the stone reads with veined
- * relief). Pass 49 added the Victorian bronze peregrine falcon statue
+ * latest enhancement (pass 51) extends the back-east outside-fence bestiary
+ * line one step further east past the golden eagle (at x=21.5) with a
+ * companion Victorian bronze snowy owl statue on a fluted marble pedestal
+ * (a compact upright roosting pose with a rounded pale-plumage body dotted
+ * with dark barring, a broad flat facial disc, two large glinting yellow
+ * eye pips flanking a slim hooked black bill, two folded round wings tucked
+ * against the flanks with pale primary-feather bar slivers, two stout
+ * feathered bronze legs anchoring the pose to the plinth cap on splayed
+ * dark talons, and a slim square-fanned tail plume at the rear — the
+ * bronze body, wings, legs and tail reuse the existing `copper-patina`
+ * colour + bump pair tinted toward warm bronze so the verdigris reads as
+ * crusted relief on the cast metal, the pale plumage panels, yellow eyes
+ * and dark barring specks read as soft enamel inlay against the bronze,
+ * and the plinth reuses the existing `marble` colour + bump pair so the
+ * stone reads with veined relief). Pass 50 added the Victorian bronze
+ * golden eagle statue on a fluted marble pedestal (a compact upright
+ * majestic pose with a proud dark-bronze body, a golden-nape crown, a
+ * slim hooked yellow bill, gold eye pips, two folded broad wings, two
+ * stout bronze legs on splayed talons and a slim fanned tail plume).
+ * Pass 49 added the Victorian bronze peregrine falcon statue
  * on a fluted marble pedestal (a compact tapered bronze body upright
  * in an alert perched pose, a rounded slate-blue head crown with a
  * dark malar mask, a cream chest breast panel dotted with dark plume
@@ -2563,6 +2566,27 @@ const FALCON_STATUE_POS: [number, number, number] = [20.0, 0, -5.5];
 const EAGLE_STATUE_POS: [number, number, number] = [21.5, 0, -5.5];
 
 /**
+ * Fifty-first-pass courtyard prop — a Victorian bronze snowy owl statue on
+ * a fluted marble pedestal, parked on the back-east outside-fence lawn east
+ * of the golden eagle (at x=23.0) so it extends the marching line of
+ * marble-pedestal bestiary sentinels one step further east along the back
+ * perimeter. The owl sits upright on the plinth cap in a compact roosting
+ * pose with a rounded pale-plumage body dotted with dark barring specks, a
+ * broad flat facial disc rimmed with a slim darker feather ring, two large
+ * glinting yellow eye pips flanking a slim hooked black bill, two folded
+ * round wings tucked against the body flanks (each with a slim paler
+ * primary-feather bar sliver near the wingtip), two stout feathered bronze
+ * legs anchoring the pose to the plinth cap with splayed dark talons, and a
+ * slim square-fanned tail plume flicked back at the rear (the bronze body,
+ * wings, legs and tail reuse the existing `copper-patina` colour + bump
+ * pair for verdigris relief, the pale plumage panels, dark barring specks,
+ * yellow eye pips and black bill read as soft enamel inlay against the
+ * bronze, and the plinth reuses the existing `marble` colour + bump pair
+ * for veined stone relief).
+ */
+const SNOWY_OWL_STATUE_POS: [number, number, number] = [23.0, 0, -5.5];
+
+/**
  * Forty-ninth-pass house detail — a polished brass Victorian umbrella
  * stand parked on the porch apron just west of the doormat as a mirror
  * companion to the boot scraper, so returning walkers can slot away
@@ -4504,6 +4528,25 @@ const C = {
   eagleTalonDark: "#141014",
   eaglePlinth: "#ede2d0",
   eaglePlinthShade: "#a89776",
+  // Fifty-first-pass palette — a Victorian bronze snowy owl statue on a
+  // fluted marble pedestal parked on the back-east outside-fence lawn east
+  // of the golden eagle, extending the marching line of marble-pedestal
+  // bestiary sentinels one step further east along the back perimeter.
+  owlBronze: "#3e3630",
+  owlBronzeHi: "#948578",
+  owlBronzeShade: "#181410",
+  owlPlumage: "#efe6d4",
+  owlPlumageHi: "#fff7e6",
+  owlPlumageShade: "#a89a80",
+  owlBarring: "#3a2e22",
+  owlFaceDisc: "#f8f0d8",
+  owlFaceRing: "#6a5a44",
+  owlBillDark: "#181414",
+  owlEyeYellow: "#f6d048",
+  owlEyeYellowHi: "#fdec9a",
+  owlTalonDark: "#141014",
+  owlPlinth: "#ede2d0",
+  owlPlinthShade: "#a89776",
 } as const;
 
 const std = (color: string, roughness = 0.7, extra: Partial<MaterialDef> = {}): MaterialDef => ({
@@ -40742,6 +40785,24 @@ function buildCrabShack(f: NodeFactory, pos: [number, number, number]): SceneNod
  *    and gold eye pips read as soft enamel inlay against the bronze, and
  *    the plinth reuses the existing `marble` colour + bump pair so the
  *    stone reads with veined relief).
+ *  - Fifty-first pass — courtyard: a Victorian bronze snowy owl statue on a
+ *    fluted marble pedestal, parked on the back-east outside-fence lawn east
+ *    of the golden eagle (at x=23.0) so it extends the marching line of
+ *    marble-pedestal bestiary sentinels one step further east along the back
+ *    perimeter — the owl sits upright on the plinth cap in a compact
+ *    roosting pose with a rounded pale-plumage body dotted with dark
+ *    barring specks, a broad flat facial disc rimmed with a slim darker
+ *    feather ring, two large glinting yellow eye pips flanking a slim
+ *    hooked black bill, two folded round wings tucked against the body
+ *    flanks (each with a slim paler primary-feather bar sliver), two
+ *    stout feathered bronze legs anchoring the pose to the plinth cap on
+ *    splayed dark talons, and a slim square-fanned tail plume flicked
+ *    back at the rear (the bronze body, wings, legs and tail reuse the
+ *    existing `copper-patina` colour + bump pair for verdigris relief,
+ *    the pale plumage panels, dark barring specks, yellow eye pips and
+ *    black bill read as soft enamel inlay against the bronze, and the
+ *    plinth reuses the existing `marble` colour + bump pair for veined
+ *    stone relief).
  *
  * Trees route around every courtyard prop. Deterministic: every call produces
  * the same ids and randomised positions.
@@ -41373,6 +41434,262 @@ function buildEagleStatue(f: NodeFactory, pos: [number, number, number]): SceneN
   return f.group("Eagle Statue", parts, { position: pos });
 }
 
+/* ────────────────────── pass 51 — snowy owl statue ────────────────────── */
+
+/**
+ * Fifty-first-pass courtyard bestiary statue — a Victorian bronze snowy
+ * owl on a fluted marble pedestal. Extends the marching line of bestiary
+ * sentinels along the back-east outside-fence lawn one step further east
+ * of the golden eagle (at x=23.0). Bronze body, wings, legs and tail
+ * reuse the `copper-patina` colour + bump pair for verdigris relief; the
+ * pale plumage panels, dark barring specks, yellow eye pips and hooked
+ * black bill read as soft enamel inlay against the bronze; the plinth
+ * reuses the `marble` colour + bump pair for veined stone relief.
+ */
+function buildSnowyOwlStatue(f: NodeFactory, pos: [number, number, number]): SceneNode {
+  const bronze: MaterialDef = {
+    color: C.owlBronze,
+    roughness: 0.55,
+    metalness: 0.65,
+    texture: "copper-patina",
+    textureScale: [0.8, 0.8],
+    bumpMap: "copper-patina-bump",
+    bumpScale: 0.02,
+  };
+  const bronzeHi = std(C.owlBronzeHi, 0.4, { metalness: 0.85 });
+  const bronzeShade = std(C.owlBronzeShade, 0.95, { flatShading: true });
+  const plumage = std(C.owlPlumage, 0.62, { metalness: 0.22 });
+  const plumageHi = std(C.owlPlumageHi, 0.48, { metalness: 0.35 });
+  const plumageShade = std(C.owlPlumageShade, 0.9, { flatShading: true });
+  const barring = std(C.owlBarring, 0.75, { metalness: 0.3, flatShading: true });
+  const faceDisc = std(C.owlFaceDisc, 0.5, { metalness: 0.28 });
+  const faceRing = std(C.owlFaceRing, 0.85, { metalness: 0.3, flatShading: true });
+  const billDark = std(C.owlBillDark, 0.7, { metalness: 0.3, flatShading: true });
+  const eyeYellow = std(C.owlEyeYellow, 0.32, { metalness: 0.8 });
+  const eyeYellowHi = std(C.owlEyeYellowHi, 0.28, { metalness: 0.85 });
+  const talon = std(C.owlTalonDark, 0.85, { metalness: 0.3, flatShading: true });
+  const marble: MaterialDef = {
+    color: C.owlPlinth,
+    roughness: 0.5,
+    metalness: 0.1,
+    texture: "marble",
+    textureScale: [1.5, 1.5],
+    bumpMap: "marble-bump",
+    bumpScale: 0.025,
+  };
+  const marbleShade = std(C.owlPlinthShade, 0.95, { flatShading: true });
+  const parts: SceneNode[] = [];
+  // ── Fluted marble plinth — matches the rest of the bestiary marching line.
+  parts.push(
+    f.mesh("Snowy Owl Plinth Base", box(0.72, 0.14, 0.72), marble, {
+      position: [0, 0.07, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Snowy Owl Plinth Base Shade", box(0.66, 0.04, 0.66), marbleShade, {
+      position: [0, 0.16, 0],
+    }, { receiveShadow: true }),
+    f.mesh("Snowy Owl Plinth Shaft", box(0.46, 0.56, 0.46), marble, {
+      position: [0, 0.46, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Snowy Owl Plinth Cap", box(0.56, 0.06, 0.56), marble, {
+      position: [0, 0.77, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Snowy Owl Plinth Cap Hi", box(0.52, 0.022, 0.52), bronzeHi, {
+      position: [0, 0.812, 0],
+    }, { castShadow: false }),
+  );
+  for (let i = 0; i < 4; i++) {
+    const a = (i / 4) * Math.PI * 2;
+    const fx = Math.cos(a) * 0.235;
+    const fz = Math.sin(a) * 0.235;
+    parts.push(
+      f.mesh(`Snowy Owl Flute ${i}`, box(0.04, 0.46, 0.04), marbleShade, {
+        position: [fx, 0.46, fz],
+        rotation: [0, a, 0],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Two stout feathered legs anchoring the roost pose to the plinth cap.
+  const bodyY = 1.11;
+  for (const sx of [-1, 1]) {
+    parts.push(
+      // Feathered leg (owls have plumage covering their legs).
+      f.mesh(`Snowy Owl Leg ${sx}`, cylinder(0.038, 0.042, 0.22, 8), plumage, {
+        position: [sx * 0.075, 0.94, 0.02],
+      }, { castShadow: true, receiveShadow: true }),
+      // Splayed talon foot pad at the base of each leg on the plinth cap.
+      f.mesh(`Snowy Owl Foot ${sx}`, cylinder(0.06, 0.05, 0.024, 6), bronzeShade, {
+        position: [sx * 0.075, 0.823, 0.05],
+        scale: [1.0, 1.0, 1.4],
+      }, { castShadow: false }),
+      // Three splayed talon claws poking from each foot pad.
+      f.mesh(`Snowy Owl Talon ${sx} F`, cone(0.011, 0.042, 5), talon, {
+        position: [sx * 0.075, 0.818, 0.11],
+        rotation: [Math.PI / 2 + 0.4, 0, 0],
+      }, { castShadow: false }),
+      f.mesh(`Snowy Owl Talon ${sx} L`, cone(0.010, 0.036, 5), talon, {
+        position: [sx * 0.075 + sx * 0.03, 0.818, 0.065],
+        rotation: [Math.PI / 2 + 0.35, sx * 0.4, 0],
+      }, { castShadow: false }),
+      f.mesh(`Snowy Owl Talon ${sx} B`, cone(0.010, 0.030, 5), talon, {
+        position: [sx * 0.075, 0.818, 0.008],
+        rotation: [-Math.PI / 2 - 0.35, 0, 0],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Rounded upright body — the snowy owl's compact plump trunk.
+  parts.push(
+    f.mesh("Snowy Owl Body", sphere(0.24, 14, 10), bronze, {
+      position: [0, bodyY, 0],
+      scale: [0.95, 1.20, 1.00],
+    }, { castShadow: true, receiveShadow: true }),
+    // Pale plumage panel wrapping the front of the body.
+    f.mesh("Snowy Owl Belly", sphere(0.20, 12, 8), plumage, {
+      position: [0, bodyY - 0.02, 0.09],
+      scale: [0.90, 1.10, 0.70],
+    }, { castShadow: false }),
+    // Slim brighter chest highlight along the belly crown for cast relief.
+    f.mesh("Snowy Owl Belly Hi", sphere(0.14, 10, 6), plumageHi, {
+      position: [0, bodyY + 0.06, 0.14],
+      scale: [0.70, 0.60, 0.55],
+    }, { castShadow: false }),
+    // Shaded seam curling along the belly underside for shadow relief.
+    f.mesh("Snowy Owl Belly Shade", sphere(0.13, 8, 6), plumageShade, {
+      position: [0, bodyY - 0.14, 0.11],
+      scale: [0.68, 0.30, 0.60],
+    }, { castShadow: false }),
+  );
+  // ── Two folded round wings tucked against the body flanks.
+  for (const sx of [-1, 1]) {
+    parts.push(
+      f.mesh(`Snowy Owl Wing ${sx}`, sphere(0.18, 10, 8), bronze, {
+        position: [sx * 0.14, bodyY + 0.02, -0.02],
+        scale: [0.40, 1.10, 0.95],
+        rotation: [0, sx * 0.18, sx * 0.14],
+      }, { castShadow: true, receiveShadow: true }),
+      // Slim pale plumage panel along the folded wing crown.
+      f.mesh(`Snowy Owl Wing Panel ${sx}`, sphere(0.14, 8, 6), plumage, {
+        position: [sx * 0.15, bodyY + 0.08, -0.02],
+        scale: [0.28, 0.70, 0.70],
+        rotation: [0, sx * 0.18, sx * 0.14],
+      }, { castShadow: false }),
+      // Slim brighter primary-feather bar sliver near the wingtip.
+      f.mesh(`Snowy Owl Wing Primary ${sx}`, box(0.026, 0.010, 0.22), plumageHi, {
+        position: [sx * 0.17, bodyY - 0.08, -0.08],
+        rotation: [0.15, sx * 0.18, sx * 0.14],
+      }, { castShadow: false }),
+      // Slim darker seam sliver along the folded wing underside for shadow.
+      f.mesh(`Snowy Owl Wing Shade ${sx}`, sphere(0.13, 8, 6), bronzeShade, {
+        position: [sx * 0.16, bodyY - 0.06, -0.05],
+        scale: [0.30, 0.80, 0.65],
+        rotation: [0, sx * 0.18, sx * 0.14],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Scattered dark barring specks across the pale plumage panel.
+  const specks: Array<[number, number, number]> = [
+    [0.02, 0.11, 0.19],
+    [-0.06, 0.06, 0.20],
+    [0.07, 0.02, 0.19],
+    [-0.03, -0.02, 0.20],
+    [0.05, -0.06, 0.19],
+    [-0.05, -0.10, 0.19],
+    [0.02, -0.14, 0.18],
+  ];
+  for (let i = 0; i < specks.length; i++) {
+    const s = specks[i]!;
+    parts.push(
+      f.mesh(`Snowy Owl Barring ${i}`, sphere(0.010, 6, 5), barring, {
+        position: [s[0], bodyY + s[1], s[2]],
+        scale: [1.6, 1.0, 0.2],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Head atop the body — snowy owls have a large round head flush to
+  //    the shoulders with a very short neck.
+  const headY = bodyY + 0.30;
+  const headZ = 0.05;
+  parts.push(
+    f.mesh("Snowy Owl Head", sphere(0.15, 14, 10), bronze, {
+      position: [0, headY, headZ],
+      scale: [1.05, 1.00, 1.05],
+    }, { castShadow: true, receiveShadow: true }),
+    // Broad flat facial disc — the snowy owl's iconic round face.
+    f.mesh("Snowy Owl Face Disc", sphere(0.14, 14, 10), faceDisc, {
+      position: [0, headY - 0.01, headZ + 0.07],
+      scale: [0.95, 0.92, 0.28],
+    }, { castShadow: false }),
+    // Slim darker feather ring rimming the facial disc.
+    f.mesh("Snowy Owl Face Ring", sphere(0.148, 14, 10), faceRing, {
+      position: [0, headY - 0.01, headZ + 0.05],
+      scale: [0.97, 0.95, 0.30],
+    }, { castShadow: false }),
+    // Slim hooked black bill at the centre of the facial disc.
+    f.mesh("Snowy Owl Bill", cone(0.020, 0.052, 6), billDark, {
+      position: [0, headY - 0.03, headZ + 0.15],
+      rotation: [Math.PI / 2 + 0.35, 0, 0],
+    }, { castShadow: true }),
+    // Two large glinting yellow eye pips flanking the bill.
+    f.mesh("Snowy Owl Eye L", sphere(0.028, 10, 8), eyeYellow, {
+      position: [-0.055, headY + 0.02, headZ + 0.12],
+    }, { castShadow: false }),
+    f.mesh("Snowy Owl Eye R", sphere(0.028, 10, 8), eyeYellow, {
+      position: [0.055, headY + 0.02, headZ + 0.12],
+    }, { castShadow: false }),
+    // Slim brighter highlight pip on each eye for glinting cast relief.
+    f.mesh("Snowy Owl Eye Hi L", sphere(0.012, 8, 6), eyeYellowHi, {
+      position: [-0.048, headY + 0.032, headZ + 0.138],
+    }, { castShadow: false }),
+    f.mesh("Snowy Owl Eye Hi R", sphere(0.012, 8, 6), eyeYellowHi, {
+      position: [0.062, headY + 0.032, headZ + 0.138],
+    }, { castShadow: false }),
+    // Slim dark pupil pip at the centre of each eye.
+    f.mesh("Snowy Owl Pupil L", sphere(0.008, 6, 5), billDark, {
+      position: [-0.055, headY + 0.020, headZ + 0.148],
+    }, { castShadow: false }),
+    f.mesh("Snowy Owl Pupil R", sphere(0.008, 6, 5), billDark, {
+      position: [0.055, headY + 0.020, headZ + 0.148],
+    }, { castShadow: false }),
+    // Slim brighter head crown highlight for cast bronze relief.
+    f.mesh("Snowy Owl Head Hi", sphere(0.11, 10, 6), bronzeHi, {
+      position: [0, headY + 0.10, headZ - 0.01],
+      scale: [1.00, 0.32, 1.00],
+    }, { castShadow: false }),
+  );
+  // ── Slim square-fanned tail plume flicked back at the rear.
+  parts.push(
+    f.mesh("Snowy Owl Tail", box(0.20, 0.05, 0.24), bronze, {
+      position: [0, bodyY - 0.14, -0.22],
+      rotation: [-0.45, 0, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim pale fan-crown sliver along the tail top for plume relief.
+    f.mesh("Snowy Owl Tail Panel", box(0.16, 0.010, 0.20), plumageHi, {
+      position: [0, bodyY - 0.11, -0.20],
+      rotation: [-0.45, 0, 0],
+    }, { castShadow: false }),
+    // Slim darker fan sliver along the tail underside for shadow relief.
+    f.mesh("Snowy Owl Tail Shade", box(0.15, 0.006, 0.18), bronzeShade, {
+      position: [0, bodyY - 0.18, -0.24],
+      rotation: [-0.45, 0, 0],
+    }, { castShadow: false }),
+  );
+  // ── Slim engraved plaque tablet on the plinth's south face.
+  parts.push(
+    f.mesh("Snowy Owl Plaque", box(0.30, 0.10, 0.018), bronzeHi, {
+      position: [0, 0.50, 0.235],
+    }, { castShadow: false }),
+    f.mesh("Snowy Owl Plaque Bead L", sphere(0.012, 8, 6), bronzeHi, {
+      position: [-0.1, 0.50, 0.245],
+    }, { castShadow: false }),
+    f.mesh("Snowy Owl Plaque Bead C", sphere(0.012, 8, 6), bronzeHi, {
+      position: [0, 0.50, 0.245],
+    }, { castShadow: false }),
+    f.mesh("Snowy Owl Plaque Bead R", sphere(0.012, 8, 6), bronzeHi, {
+      position: [0.1, 0.50, 0.245],
+    }, { castShadow: false }),
+  );
+  return f.group("Snowy Owl Statue", parts, { position: pos });
+}
+
 export function buildDollhouseDocument(): DollhouseDocument {
   const f = new NodeFactory("dh");
   const treeKeepOut: KeepOut[] = [
@@ -41505,6 +41822,8 @@ export function buildDollhouseDocument(): DollhouseDocument {
     { x: FALCON_STATUE_POS[0], z: FALCON_STATUE_POS[2], r: 0.9 },
     // Fiftieth-pass keep-out — bronze golden eagle statue east of the falcon on the back-east outside-fence lawn.
     { x: EAGLE_STATUE_POS[0], z: EAGLE_STATUE_POS[2], r: 0.9 },
+    // Fifty-first-pass keep-out — bronze snowy owl statue east of the eagle on the back-east outside-fence lawn.
+    { x: SNOWY_OWL_STATUE_POS[0], z: SNOWY_OWL_STATUE_POS[2], r: 0.9 },
   ];
   const garden = f.group("Garden", [
     buildLawn(f),
@@ -41596,6 +41915,7 @@ export function buildDollhouseDocument(): DollhouseDocument {
     buildOspreyStatue(f, OSPREY_STATUE_POS),
     buildFalconStatue(f, FALCON_STATUE_POS),
     buildEagleStatue(f, EAGLE_STATUE_POS),
+    buildSnowyOwlStatue(f, SNOWY_OWL_STATUE_POS),
   ]);
   const meadow = buildBackMeadow(f);
   const orchard = buildSideOrchard(f);

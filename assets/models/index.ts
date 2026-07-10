@@ -1,6 +1,6 @@
 // Enhanced dollhouse model — a snapshot imported from
 // packages/editor/src/presets/, with incrementally enhanced meshes for the
-// house and its courtyard, layered over fifty enhancement passes.
+// house and its courtyard, layered over fifty-one enhancement passes.
 //   Pass 1 — courtyard: flower beds, path hedges, a slatted bench, a stone
 //   bird bath, a lamp post and a picket garden gate; house: a brick chimney,
 //   window dressing (shutters + flower boxes) and a tiled roof ridge.
@@ -1606,6 +1606,25 @@
 //   inlay against the bronze, and the plinth reuses the existing
 //   `marble` colour + bump pair so the stone reads with veined
 //   relief).
+//   Pass 51 — courtyard: a Victorian bronze snowy owl statue on a
+//   fluted marble pedestal, parked on the back-east outside-fence
+//   lawn east of the golden eagle (at x=23.0) so it extends the
+//   marching line of marble-pedestal bestiary sentinels one more
+//   step eastward along the back perimeter — the owl sits upright
+//   on the plinth cap in a compact roosting pose with a rounded
+//   pale-plumage body dotted with dark barring specks, a broad
+//   flat facial disc rimmed with a slim darker feather ring, two
+//   large glinting yellow eye pips flanking a slim hooked black
+//   bill, two folded round wings tucked against the body flanks
+//   (each with a slim paler primary-feather bar sliver near the
+//   wingtip), two stout feathered bronze legs anchoring the pose
+//   to the plinth cap with splayed dark talons, and a slim square-
+//   fanned tail plume flicked back at the rear (the bronze body,
+//   wings, legs and tail reuse the existing `copper-patina` colour
+//   + bump pair for verdigris relief, the pale plumage panels, dark
+//   barring specks, yellow eye pips and black bill read as soft
+//   enamel inlay against the bronze, and the plinth reuses the
+//   existing `marble` colour + bump pair for veined stone relief).
 export { NodeFactory, mulberry32 } from "./builder.js";
 export {
   bakeBufferGeometry,
