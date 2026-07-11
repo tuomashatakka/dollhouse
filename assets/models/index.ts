@@ -1,6 +1,6 @@
 // Enhanced dollhouse model — a snapshot imported from
 // packages/editor/src/presets/, with incrementally enhanced meshes for the
-// house and its courtyard, layered over fifty-one enhancement passes.
+// house and its courtyard, layered over fifty-two enhancement passes.
 //   Pass 1 — courtyard: flower beds, path hedges, a slatted bench, a stone
 //   bird bath, a lamp post and a picket garden gate; house: a brick chimney,
 //   window dressing (shutters + flower boxes) and a tiled roof ridge.
@@ -1625,6 +1625,29 @@
 //   barring specks, yellow eye pips and black bill read as soft
 //   enamel inlay against the bronze, and the plinth reuses the
 //   existing `marble` colour + bump pair for veined stone relief).
+//   Pass 52 — courtyard: a Victorian bronze Eurasian magpie statue
+//   on a fluted marble pedestal, parked on the back-east outside-
+//   fence lawn east of the snowy owl (at x=24.5) so it extends the
+//   marching line of marble-pedestal bestiary sentinels one more
+//   step eastward along the back perimeter — the magpie perches
+//   upright on the plinth cap in a slim alert pose with a slender
+//   midnight-bronze body, a broad pale enamel-white belly panel
+//   wrapping the chest and flanks, a slim iridescent teal-blue
+//   plume sheen along the folded wing shoulders, a slim iridescent
+//   green-bronze sheen along the long wedge-shaped tail, a long
+//   slim head crowned by two beady polished obsidian eye pips
+//   flanking a slim tapered black bill, two folded pointed wings
+//   tucked against the flanks (each with a pale enamel primary
+//   flash near the wingtip), two stout dark bronze legs anchoring
+//   the pose to the plinth cap with splayed dark talons, and a slim
+//   polished brass trinket ring clamped in the bill as a nod to the
+//   "one for sorrow" magpie-and-shiny-trinket motif (the bronze
+//   body, head, wings, legs and tail reuse the existing `copper-
+//   patina` colour + bump pair for verdigris relief, the pale enamel
+//   belly panel, iridescent teal-blue and green-bronze sheen slivers,
+//   obsidian eye pips and brass trinket ring read as soft enamel
+//   inlay against the bronze, and the plinth reuses the existing
+//   `marble` colour + bump pair for veined stone relief).
 export { NodeFactory, mulberry32 } from "./builder.js";
 export {
   bakeBufferGeometry,

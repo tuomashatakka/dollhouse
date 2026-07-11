@@ -22,9 +22,28 @@ import {
  *
  * This module is a snapshot of packages/editor/src/presets/dollhouse.ts with
  * incrementally enhanced meshes — see {@link buildDollhouseDocument}. The
- * latest enhancement (pass 51) extends the back-east outside-fence bestiary
- * line one step further east past the golden eagle (at x=21.5) with a
- * companion Victorian bronze snowy owl statue on a fluted marble pedestal
+ * latest enhancement (pass 52) extends the back-east outside-fence bestiary
+ * line one step further east past the snowy owl (at x=23.0) with a
+ * companion Victorian bronze Eurasian magpie statue on a fluted marble
+ * pedestal (a slim upright perched pose with a slender midnight-bronze
+ * body, a broad pale enamel-white belly panel wrapping the chest and
+ * flanks, a slim iridescent teal-blue plume sheen along the folded wing
+ * shoulders, a slim iridescent green-bronze sheen along the long
+ * wedge-shaped tail, a long slim head crowned by two beady polished
+ * obsidian eye pips flanking a slim tapered black bill, two folded
+ * pointed wings tucked against the flanks with pale enamel primary
+ * flashes near the wingtips, two stout dark bronze legs anchoring the
+ * pose to the plinth cap on splayed dark talons, and a slim polished
+ * brass trinket ring clamped in the bill as a nod to the "one for
+ * sorrow" magpie-and-shiny-trinket motif — the bronze body, head,
+ * wings, legs and tail reuse the existing `copper-patina` colour + bump
+ * pair tinted toward midnight bronze so the verdigris reads as crusted
+ * relief on the cast metal, the pale enamel belly panel, iridescent
+ * teal-blue and green-bronze sheen slivers, obsidian eye pips and brass
+ * trinket ring read as soft enamel inlay against the bronze, and the
+ * plinth reuses the existing `marble` colour + bump pair so the stone
+ * reads with veined relief). Pass 51 added the Victorian bronze snowy
+ * owl statue on a fluted marble pedestal
  * (a compact upright roosting pose with a rounded pale-plumage body dotted
  * with dark barring, a broad flat facial disc, two large glinting yellow
  * eye pips flanking a slim hooked black bill, two folded round wings tucked
@@ -2587,6 +2606,32 @@ const EAGLE_STATUE_POS: [number, number, number] = [21.5, 0, -5.5];
 const SNOWY_OWL_STATUE_POS: [number, number, number] = [23.0, 0, -5.5];
 
 /**
+ * Fifty-second-pass courtyard prop — a Victorian bronze Eurasian magpie
+ * statue on a fluted marble pedestal, parked on the back-east outside-
+ * fence lawn east of the snowy owl (at x=24.5) so it extends the
+ * marching line of marble-pedestal bestiary sentinels one step further
+ * east along the back perimeter. The magpie perches upright on the
+ * plinth cap in a slim alert pose with a slender midnight-bronze body,
+ * a broad pale enamel-white belly panel wrapping the chest and flanks,
+ * a slim iridescent teal-blue plume sheen along the folded wing
+ * shoulders, a slim iridescent green-bronze sheen along the long
+ * wedge-shaped tail, a long slim head crowned by two beady polished
+ * obsidian eye pips flanking a slim tapered black bill, two folded
+ * pointed wings tucked against the flanks with pale enamel primary
+ * flashes near the wingtips, two stout dark bronze legs anchoring the
+ * pose to the plinth cap with splayed dark talons, and a slim polished
+ * brass trinket ring clamped in the bill as a nod to the "one for
+ * sorrow" magpie-and-shiny-trinket motif (the bronze body, head, wings,
+ * legs and tail reuse the existing `copper-patina` colour + bump pair
+ * for verdigris relief, the pale enamel belly panel, iridescent teal-
+ * blue and green-bronze sheen slivers, obsidian eye pips and brass
+ * trinket ring read as soft enamel inlay against the bronze, and the
+ * plinth reuses the existing `marble` colour + bump pair for veined
+ * stone relief).
+ */
+const MAGPIE_STATUE_POS: [number, number, number] = [24.5, 0, -5.5];
+
+/**
  * Forty-ninth-pass house detail — a polished brass Victorian umbrella
  * stand parked on the porch apron just west of the doormat as a mirror
  * companion to the boot scraper, so returning walkers can slot away
@@ -4547,6 +4592,28 @@ const C = {
   owlTalonDark: "#141014",
   owlPlinth: "#ede2d0",
   owlPlinthShade: "#a89776",
+  // Fifty-second-pass palette — a Victorian bronze Eurasian magpie statue
+  // on a fluted marble pedestal parked on the back-east outside-fence lawn
+  // east of the snowy owl, extending the marching line of marble-pedestal
+  // bestiary sentinels one step further east along the back perimeter.
+  magpieBronze: "#1c1618",
+  magpieBronzeHi: "#4c4048",
+  magpieBronzeShade: "#080606",
+  magpieBelly: "#f4ecdc",
+  magpieBellyHi: "#fffaee",
+  magpieBellyShade: "#a89684",
+  magpieWingSheen: "#164a58",
+  magpieWingSheenHi: "#3a8ea0",
+  magpieTailSheen: "#1c4a2a",
+  magpieTailSheenHi: "#4a9a5a",
+  magpieBillDark: "#0a0806",
+  magpieEyeObsidian: "#0a0808",
+  magpieEyeHi: "#a89a8a",
+  magpieTalonDark: "#080606",
+  magpieTrinket: "#e6c34a",
+  magpieTrinketHi: "#fde49a",
+  magpiePlinth: "#ede2d0",
+  magpiePlinthShade: "#a89776",
 } as const;
 
 const std = (color: string, roughness = 0.7, extra: Partial<MaterialDef> = {}): MaterialDef => ({
@@ -41690,6 +41757,265 @@ function buildSnowyOwlStatue(f: NodeFactory, pos: [number, number, number]): Sce
   return f.group("Snowy Owl Statue", parts, { position: pos });
 }
 
+function buildMagpieStatue(f: NodeFactory, pos: [number, number, number]): SceneNode {
+  const bronze: MaterialDef = {
+    color: C.magpieBronze,
+    roughness: 0.5,
+    metalness: 0.72,
+    texture: "copper-patina",
+    textureScale: [0.8, 0.8],
+    bumpMap: "copper-patina-bump",
+    bumpScale: 0.02,
+  };
+  const bronzeHi = std(C.magpieBronzeHi, 0.4, { metalness: 0.88 });
+  const bronzeShade = std(C.magpieBronzeShade, 0.95, { flatShading: true });
+  const belly = std(C.magpieBelly, 0.55, { metalness: 0.25 });
+  const bellyHi = std(C.magpieBellyHi, 0.42, { metalness: 0.32 });
+  const bellyShade = std(C.magpieBellyShade, 0.9, { flatShading: true });
+  const wingSheen = std(C.magpieWingSheen, 0.28, { metalness: 0.92 });
+  const wingSheenHi = std(C.magpieWingSheenHi, 0.24, { metalness: 0.95 });
+  const tailSheen = std(C.magpieTailSheen, 0.28, { metalness: 0.92 });
+  const tailSheenHi = std(C.magpieTailSheenHi, 0.24, { metalness: 0.95 });
+  const billDark = std(C.magpieBillDark, 0.55, { metalness: 0.4, flatShading: true });
+  const eyeObsidian = std(C.magpieEyeObsidian, 0.25, { metalness: 0.9 });
+  const eyeObsidianHi = std(C.magpieEyeHi, 0.28, { metalness: 0.95 });
+  const talon = std(C.magpieTalonDark, 0.85, { metalness: 0.3, flatShading: true });
+  const trinket = std(C.magpieTrinket, 0.3, { metalness: 0.92 });
+  const trinketHi = std(C.magpieTrinketHi, 0.24, { metalness: 0.95 });
+  const marble: MaterialDef = {
+    color: C.magpiePlinth,
+    roughness: 0.5,
+    metalness: 0.1,
+    texture: "marble",
+    textureScale: [1.5, 1.5],
+    bumpMap: "marble-bump",
+    bumpScale: 0.025,
+  };
+  const marbleShade = std(C.magpiePlinthShade, 0.95, { flatShading: true });
+  const parts: SceneNode[] = [];
+  // ── Fluted marble plinth — matches the rest of the bestiary marching line.
+  parts.push(
+    f.mesh("Magpie Plinth Base", box(0.72, 0.14, 0.72), marble, {
+      position: [0, 0.07, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Magpie Plinth Base Shade", box(0.66, 0.04, 0.66), marbleShade, {
+      position: [0, 0.16, 0],
+    }, { receiveShadow: true }),
+    f.mesh("Magpie Plinth Shaft", box(0.46, 0.56, 0.46), marble, {
+      position: [0, 0.46, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Magpie Plinth Cap", box(0.56, 0.06, 0.56), marble, {
+      position: [0, 0.77, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Magpie Plinth Cap Hi", box(0.52, 0.022, 0.52), bronzeHi, {
+      position: [0, 0.812, 0],
+    }, { castShadow: false }),
+  );
+  for (let i = 0; i < 4; i++) {
+    const a = (i / 4) * Math.PI * 2;
+    const fx = Math.cos(a) * 0.235;
+    const fz = Math.sin(a) * 0.235;
+    parts.push(
+      f.mesh(`Magpie Flute ${i}`, box(0.04, 0.46, 0.04), marbleShade, {
+        position: [fx, 0.46, fz],
+        rotation: [0, a, 0],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Two stout dark bronze legs anchoring the perched pose to the plinth
+  //    cap on splayed talons.
+  const bodyY = 1.02;
+  for (const sx of [-1, 1]) {
+    parts.push(
+      f.mesh(`Magpie Leg ${sx}`, cylinder(0.024, 0.028, 0.18, 8), bronzeShade, {
+        position: [sx * 0.055, 0.91, 0.02],
+      }, { castShadow: true, receiveShadow: true }),
+      // Splayed talon foot pad at the base of each leg.
+      f.mesh(`Magpie Foot ${sx}`, cylinder(0.045, 0.038, 0.018, 6), bronzeShade, {
+        position: [sx * 0.055, 0.821, 0.05],
+        scale: [1.0, 1.0, 1.3],
+      }, { castShadow: false }),
+      // Three splayed talon claws poking from each foot pad.
+      f.mesh(`Magpie Talon ${sx} F`, cone(0.009, 0.032, 5), talon, {
+        position: [sx * 0.055, 0.816, 0.10],
+        rotation: [Math.PI / 2 + 0.4, 0, 0],
+      }, { castShadow: false }),
+      f.mesh(`Magpie Talon ${sx} L`, cone(0.008, 0.028, 5), talon, {
+        position: [sx * 0.055 + sx * 0.026, 0.816, 0.06],
+        rotation: [Math.PI / 2 + 0.35, sx * 0.45, 0],
+      }, { castShadow: false }),
+      f.mesh(`Magpie Talon ${sx} B`, cone(0.008, 0.026, 5), talon, {
+        position: [sx * 0.055, 0.816, 0.005],
+        rotation: [-Math.PI / 2 - 0.35, 0, 0],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Slim upright body — the magpie's slender trunk with black back and
+  //    a broad enamel-white belly panel.
+  parts.push(
+    f.mesh("Magpie Body", sphere(0.18, 14, 10), bronze, {
+      position: [0, bodyY, 0],
+      scale: [0.80, 1.30, 0.95],
+    }, { castShadow: true, receiveShadow: true }),
+    // Broad pale enamel-white belly panel wrapping chest and flanks.
+    f.mesh("Magpie Belly", sphere(0.16, 12, 8), belly, {
+      position: [0, bodyY - 0.04, 0.06],
+      scale: [0.82, 1.20, 0.72],
+    }, { castShadow: false }),
+    // Slim brighter chest highlight along the belly crown.
+    f.mesh("Magpie Belly Hi", sphere(0.11, 10, 6), bellyHi, {
+      position: [0, bodyY + 0.04, 0.12],
+      scale: [0.60, 0.60, 0.50],
+    }, { castShadow: false }),
+    // Shaded seam curling along the belly underside for shadow.
+    f.mesh("Magpie Belly Shade", sphere(0.12, 8, 6), bellyShade, {
+      position: [0, bodyY - 0.16, 0.06],
+      scale: [0.65, 0.32, 0.55],
+    }, { castShadow: false }),
+  );
+  // ── Two folded pointed wings tucked against the body flanks with an
+  //    iridescent teal-blue sheen along the shoulder + pale primary flash.
+  for (const sx of [-1, 1]) {
+    parts.push(
+      f.mesh(`Magpie Wing ${sx}`, sphere(0.16, 10, 8), bronze, {
+        position: [sx * 0.10, bodyY + 0.03, -0.03],
+        scale: [0.34, 1.15, 0.90],
+        rotation: [0, sx * 0.20, sx * 0.12],
+      }, { castShadow: true, receiveShadow: true }),
+      // Iridescent teal-blue sheen shoulder panel.
+      f.mesh(`Magpie Wing Sheen ${sx}`, sphere(0.13, 8, 6), wingSheen, {
+        position: [sx * 0.11, bodyY + 0.08, -0.02],
+        scale: [0.28, 0.78, 0.66],
+        rotation: [0, sx * 0.20, sx * 0.12],
+      }, { castShadow: false }),
+      // Slim brighter teal sheen highlight for cast relief.
+      f.mesh(`Magpie Wing Sheen Hi ${sx}`, box(0.020, 0.008, 0.18), wingSheenHi, {
+        position: [sx * 0.12, bodyY + 0.04, -0.04],
+        rotation: [0.14, sx * 0.20, sx * 0.12],
+      }, { castShadow: false }),
+      // Pale enamel primary flash near the wingtip (iconic magpie wing bar).
+      f.mesh(`Magpie Wing Primary ${sx}`, box(0.028, 0.012, 0.16), belly, {
+        position: [sx * 0.13, bodyY - 0.14, -0.06],
+        rotation: [0.20, sx * 0.20, sx * 0.12],
+      }, { castShadow: false }),
+      // Slim brighter enamel primary flash highlight.
+      f.mesh(`Magpie Wing Primary Hi ${sx}`, box(0.020, 0.006, 0.12), bellyHi, {
+        position: [sx * 0.13, bodyY - 0.13, -0.055],
+        rotation: [0.20, sx * 0.20, sx * 0.12],
+      }, { castShadow: false }),
+      // Slim darker seam sliver along the folded wing underside for shadow.
+      f.mesh(`Magpie Wing Shade ${sx}`, sphere(0.11, 8, 6), bronzeShade, {
+        position: [sx * 0.12, bodyY - 0.06, -0.05],
+        scale: [0.28, 0.80, 0.60],
+        rotation: [0, sx * 0.20, sx * 0.12],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Long slim head atop the body — magpies have a small round head
+  //    that flows smoothly from the slim shoulders.
+  const headY = bodyY + 0.28;
+  const headZ = 0.06;
+  parts.push(
+    f.mesh("Magpie Head", sphere(0.11, 14, 10), bronze, {
+      position: [0, headY, headZ],
+      scale: [0.95, 0.95, 1.10],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim iridescent teal sheen crown along the head top.
+    f.mesh("Magpie Head Sheen", sphere(0.10, 10, 6), wingSheen, {
+      position: [0, headY + 0.045, headZ - 0.01],
+      scale: [0.80, 0.30, 1.00],
+    }, { castShadow: false }),
+    // Slim tapered black bill at the head front (upper + lower mandible).
+    f.mesh("Magpie Bill Upper", cone(0.020, 0.10, 6), billDark, {
+      position: [0, headY + 0.005, headZ + 0.14],
+      rotation: [Math.PI / 2 + 0.25, 0, 0],
+      scale: [1.0, 1.0, 0.7],
+    }, { castShadow: true }),
+    f.mesh("Magpie Bill Lower", cone(0.018, 0.09, 6), billDark, {
+      position: [0, headY - 0.015, headZ + 0.135],
+      rotation: [Math.PI / 2 + 0.30, 0, 0],
+      scale: [1.0, 1.0, 0.6],
+    }, { castShadow: true }),
+    // Two beady polished obsidian eye pips flanking the bill.
+    f.mesh("Magpie Eye L", sphere(0.017, 10, 8), eyeObsidian, {
+      position: [-0.040, headY + 0.018, headZ + 0.075],
+    }, { castShadow: false }),
+    f.mesh("Magpie Eye R", sphere(0.017, 10, 8), eyeObsidian, {
+      position: [0.040, headY + 0.018, headZ + 0.075],
+    }, { castShadow: false }),
+    // Slim glinting highlight pip on each eye for polished cast relief.
+    f.mesh("Magpie Eye Hi L", sphere(0.007, 8, 6), eyeObsidianHi, {
+      position: [-0.035, headY + 0.024, headZ + 0.088],
+    }, { castShadow: false }),
+    f.mesh("Magpie Eye Hi R", sphere(0.007, 8, 6), eyeObsidianHi, {
+      position: [0.045, headY + 0.024, headZ + 0.088],
+    }, { castShadow: false }),
+  );
+  // ── Slim polished brass trinket ring clamped in the bill — a nod to
+  //    the "one for sorrow" magpie-and-shiny-trinket motif.
+  parts.push(
+    f.mesh("Magpie Trinket Ring", cylinder(0.028, 0.028, 0.010, 12), trinket, {
+      position: [0, headY - 0.02, headZ + 0.24],
+      rotation: [Math.PI / 2, 0, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter rim highlight on the ring crown for polished cast.
+    f.mesh("Magpie Trinket Ring Hi", cylinder(0.030, 0.030, 0.004, 12), trinketHi, {
+      position: [0, headY - 0.014, headZ + 0.24],
+      rotation: [Math.PI / 2, 0, 0],
+    }, { castShadow: false }),
+    // Slim inner-rim shade sliver on the ring underside for shadow relief.
+    f.mesh("Magpie Trinket Ring Shade", cylinder(0.024, 0.024, 0.004, 10), bronzeShade, {
+      position: [0, headY - 0.028, headZ + 0.24],
+      rotation: [Math.PI / 2, 0, 0],
+    }, { castShadow: false }),
+  );
+  // ── Long wedge-shaped tail plume flicked back at the rear — magpies
+  //    have a distinctive long dagger tail with an iridescent green sheen.
+  parts.push(
+    f.mesh("Magpie Tail", box(0.10, 0.05, 0.42), bronze, {
+      position: [0, bodyY - 0.18, -0.28],
+      rotation: [-0.35, 0, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim iridescent green-bronze sheen along the tail top for plume relief.
+    f.mesh("Magpie Tail Sheen", box(0.08, 0.010, 0.38), tailSheen, {
+      position: [0, bodyY - 0.15, -0.27],
+      rotation: [-0.35, 0, 0],
+    }, { castShadow: false }),
+    // Slim brighter tail sheen highlight for cast relief.
+    f.mesh("Magpie Tail Sheen Hi", box(0.05, 0.006, 0.28), tailSheenHi, {
+      position: [0, bodyY - 0.13, -0.26],
+      rotation: [-0.35, 0, 0],
+    }, { castShadow: false }),
+    // Slim wedge tip poking out the tail's rear end.
+    f.mesh("Magpie Tail Wedge", cone(0.04, 0.10, 6), bronzeShade, {
+      position: [0, bodyY - 0.26, -0.44],
+      rotation: [-Math.PI / 2 - 0.35, 0, 0],
+      scale: [1.8, 1.0, 0.4],
+    }, { castShadow: false }),
+    // Slim darker fan sliver along the tail underside for shadow relief.
+    f.mesh("Magpie Tail Shade", box(0.07, 0.006, 0.34), bronzeShade, {
+      position: [0, bodyY - 0.22, -0.30],
+      rotation: [-0.35, 0, 0],
+    }, { castShadow: false }),
+  );
+  // ── Slim engraved plaque tablet on the plinth's south face.
+  parts.push(
+    f.mesh("Magpie Plaque", box(0.30, 0.10, 0.018), bronzeHi, {
+      position: [0, 0.50, 0.235],
+    }, { castShadow: false }),
+    f.mesh("Magpie Plaque Bead L", sphere(0.012, 8, 6), bronzeHi, {
+      position: [-0.1, 0.50, 0.245],
+    }, { castShadow: false }),
+    f.mesh("Magpie Plaque Bead C", sphere(0.012, 8, 6), bronzeHi, {
+      position: [0, 0.50, 0.245],
+    }, { castShadow: false }),
+    f.mesh("Magpie Plaque Bead R", sphere(0.012, 8, 6), bronzeHi, {
+      position: [0.1, 0.50, 0.245],
+    }, { castShadow: false }),
+  );
+  return f.group("Magpie Statue", parts, { position: pos });
+}
+
 export function buildDollhouseDocument(): DollhouseDocument {
   const f = new NodeFactory("dh");
   const treeKeepOut: KeepOut[] = [
@@ -41824,6 +42150,7 @@ export function buildDollhouseDocument(): DollhouseDocument {
     { x: EAGLE_STATUE_POS[0], z: EAGLE_STATUE_POS[2], r: 0.9 },
     // Fifty-first-pass keep-out — bronze snowy owl statue east of the eagle on the back-east outside-fence lawn.
     { x: SNOWY_OWL_STATUE_POS[0], z: SNOWY_OWL_STATUE_POS[2], r: 0.9 },
+    { x: MAGPIE_STATUE_POS[0], z: MAGPIE_STATUE_POS[2], r: 0.9 },
   ];
   const garden = f.group("Garden", [
     buildLawn(f),
@@ -41916,6 +42243,7 @@ export function buildDollhouseDocument(): DollhouseDocument {
     buildFalconStatue(f, FALCON_STATUE_POS),
     buildEagleStatue(f, EAGLE_STATUE_POS),
     buildSnowyOwlStatue(f, SNOWY_OWL_STATUE_POS),
+    buildMagpieStatue(f, MAGPIE_STATUE_POS),
   ]);
   const meadow = buildBackMeadow(f);
   const orchard = buildSideOrchard(f);
