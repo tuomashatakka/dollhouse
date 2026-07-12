@@ -1,6 +1,6 @@
 // Enhanced dollhouse model — a snapshot imported from
 // packages/editor/src/presets/, with incrementally enhanced meshes for the
-// house and its courtyard, layered over fifty-two enhancement passes.
+// house and its courtyard, layered over fifty-three enhancement passes.
 //   Pass 1 — courtyard: flower beds, path hedges, a slatted bench, a stone
 //   bird bath, a lamp post and a picket garden gate; house: a brick chimney,
 //   window dressing (shutters + flower boxes) and a tiled roof ridge.
@@ -1648,6 +1648,38 @@
 //   obsidian eye pips and brass trinket ring read as soft enamel
 //   inlay against the bronze, and the plinth reuses the existing
 //   `marble` colour + bump pair for veined stone relief).
+//   Pass 53 — courtyard: a Victorian bronze common rook statue on a
+//   fluted marble pedestal, parked on the back-east outside-fence lawn
+//   east of the magpie (at x=26.0) so it extends the marching line of
+//   marble-pedestal bestiary sentinels one more step eastward along the
+//   back perimeter — the rook perches upright on the plinth cap in a
+//   stout alert pose with a heavy midnight-bronze body, a distinctive
+//   pale bare-face mask wrapping the forehead and chin (the rook's
+//   iconic feature that distinguishes it from crows and ravens), a
+//   shaggy iridescent throat-hackle collar of tapered plume slivers
+//   radiating from the neck, a broad rounded head crown, two folded
+//   broad wings tucked against the flanks each with an iridescent
+//   purple-black plume sheen along the shoulder and a slim primary-
+//   feather bar sliver near the wingtip, a long slim tapered black
+//   dagger bill (thinner than a raven's), two piercing polished
+//   obsidian eye pips with glinting highlights flanking the bill, two
+//   stout dark bronze legs with shaggy feather "trousers" around the
+//   thighs (a signature rook silhouette) anchoring the pose to the
+//   plinth cap on splayed dark talons, a long wedge-shaped tail plume
+//   flicked back at the rear with an iridescent green-bronze sheen
+//   along the crown, a slim polished obsidian chess-rook (castle-
+//   tower) piece clenched in the bill as a nod to the shared "rook"
+//   name-and-castle motif from chess, and a slim polished brass
+//   skeleton key (with a round bow, a slim shank and a bit tooth) laid
+//   at the talons as a companion trinket (the bronze body, head,
+//   wings, legs and tail reuse the existing `copper-patina` colour +
+//   bump pair for verdigris relief, the pale bare-face mask,
+//   iridescent purple-black wing sheen slivers, iridescent green-
+//   bronze tail sheen, shaggy throat-hackle and thigh plumes, obsidian
+//   eye pips, obsidian chess rook piece and polished brass skeleton
+//   key read as soft enamel inlay against the bronze, and the plinth
+//   reuses the existing `marble` colour + bump pair for veined stone
+//   relief).
 export { NodeFactory, mulberry32 } from "./builder.js";
 export {
   bakeBufferGeometry,
