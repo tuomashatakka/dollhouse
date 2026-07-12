@@ -22,28 +22,45 @@ import {
  *
  * This module is a snapshot of packages/editor/src/presets/dollhouse.ts with
  * incrementally enhanced meshes — see {@link buildDollhouseDocument}. The
- * latest enhancement (pass 52) extends the back-east outside-fence bestiary
- * line one step further east past the snowy owl (at x=23.0) with a
- * companion Victorian bronze Eurasian magpie statue on a fluted marble
- * pedestal (a slim upright perched pose with a slender midnight-bronze
- * body, a broad pale enamel-white belly panel wrapping the chest and
- * flanks, a slim iridescent teal-blue plume sheen along the folded wing
- * shoulders, a slim iridescent green-bronze sheen along the long
- * wedge-shaped tail, a long slim head crowned by two beady polished
- * obsidian eye pips flanking a slim tapered black bill, two folded
- * pointed wings tucked against the flanks with pale enamel primary
- * flashes near the wingtips, two stout dark bronze legs anchoring the
- * pose to the plinth cap on splayed dark talons, and a slim polished
- * brass trinket ring clamped in the bill as a nod to the "one for
- * sorrow" magpie-and-shiny-trinket motif — the bronze body, head,
- * wings, legs and tail reuse the existing `copper-patina` colour + bump
- * pair tinted toward midnight bronze so the verdigris reads as crusted
- * relief on the cast metal, the pale enamel belly panel, iridescent
- * teal-blue and green-bronze sheen slivers, obsidian eye pips and brass
- * trinket ring read as soft enamel inlay against the bronze, and the
- * plinth reuses the existing `marble` colour + bump pair so the stone
- * reads with veined relief). Pass 51 added the Victorian bronze snowy
- * owl statue on a fluted marble pedestal
+ * latest enhancement (pass 53) extends the back-east outside-fence bestiary
+ * line one step further east past the magpie (at x=24.5) with a companion
+ * Victorian bronze common rook statue on a fluted marble pedestal (a
+ * stout upright perched pose with a heavy midnight-bronze body, a
+ * distinctive pale bare-face mask wrapping the forehead and chin (the
+ * rook's iconic feature that distinguishes it from crows and ravens), a
+ * shaggy iridescent throat-hackle collar of tapered plume slivers
+ * radiating from the neck, a broad rounded head crown, two folded
+ * broad wings tucked against the flanks each with an iridescent
+ * purple-black plume sheen along the shoulder and a slim primary-
+ * feather bar sliver near the wingtip, a long slim tapered black
+ * dagger bill, two piercing polished obsidian eye pips with glinting
+ * highlights flanking the bill, two stout dark bronze legs with shaggy
+ * feather "trousers" around the thighs (a signature rook silhouette)
+ * anchoring the pose to the plinth cap on splayed dark talons, a long
+ * wedge-shaped tail plume flicked back at the rear with an iridescent
+ * green-bronze sheen along the crown, a slim polished obsidian chess
+ * rook (castle-tower) piece clenched in the bill as a nod to the
+ * "rook" name-share with chess, and a slim polished brass skeleton
+ * key laid at the talons as a companion trinket — the bronze body,
+ * head, wings, legs and tail reuse the existing `copper-patina` colour
+ * + bump pair tinted toward midnight bronze so the verdigris reads as
+ * crusted relief on the cast metal, the pale bare-face mask,
+ * iridescent purple-black wing sheen slivers, iridescent green-bronze
+ * tail sheen, shaggy throat-hackle and thigh plumes, obsidian eye
+ * pips, obsidian chess rook piece and polished brass skeleton key
+ * read as soft enamel inlay against the bronze, and the plinth reuses
+ * the existing `marble` colour + bump pair so the stone reads with
+ * veined relief). Pass 52 added the Victorian bronze Eurasian magpie
+ * statue on a fluted
+ * marble pedestal (a slim upright perched pose with a slender
+ * midnight-bronze body, a broad pale enamel-white belly panel wrapping
+ * the chest and flanks, a slim iridescent teal-blue plume sheen along
+ * the folded wing shoulders, a slim iridescent green-bronze sheen
+ * along the long wedge-shaped tail, obsidian eye pips flanking a slim
+ * tapered black bill and a slim polished brass trinket ring clamped
+ * in the bill as a nod to the "one for sorrow" magpie-and-shiny-
+ * trinket motif). Pass 51 added the Victorian bronze snowy owl statue
+ * on a fluted marble pedestal
  * (a compact upright roosting pose with a rounded pale-plumage body dotted
  * with dark barring, a broad flat facial disc, two large glinting yellow
  * eye pips flanking a slim hooked black bill, two folded round wings tucked
@@ -2632,6 +2649,40 @@ const SNOWY_OWL_STATUE_POS: [number, number, number] = [23.0, 0, -5.5];
 const MAGPIE_STATUE_POS: [number, number, number] = [24.5, 0, -5.5];
 
 /**
+ * Fifty-third-pass courtyard prop — a Victorian bronze common rook
+ * statue on a fluted marble pedestal, parked on the back-east outside-
+ * fence lawn east of the magpie (at x=26.0) so it extends the marching
+ * line of marble-pedestal bestiary sentinels one step further east
+ * along the back perimeter. The rook perches upright on the plinth cap
+ * in a stout alert pose with a heavy midnight-bronze body, a distinctive
+ * pale bare-face mask wrapping the forehead and chin (the rook's iconic
+ * feature that distinguishes it from crows and ravens), a shaggy
+ * iridescent throat-hackle collar of tapered plume slivers radiating
+ * from the neck, a broad rounded head crown, two folded broad wings
+ * tucked against the flanks each with an iridescent purple-black plume
+ * sheen along the shoulder and a slim primary-feather bar sliver near
+ * the wingtip, a long slim tapered black dagger bill (thinner than a
+ * raven's), two piercing polished obsidian eye pips with glinting
+ * highlights flanking the bill, two stout dark bronze legs with shaggy
+ * feather "trousers" around the thighs (a signature rook silhouette)
+ * anchoring the pose to the plinth cap on splayed dark talons, a long
+ * wedge-shaped tail plume flicked back at the rear with an iridescent
+ * green-bronze sheen along the crown, a slim polished obsidian chess
+ * rook (castle-tower) piece clenched in the bill as a nod to the
+ * "rook" name-share with chess and Victorian parlour-game tradition,
+ * and a slim polished brass skeleton key laid at the talons as a
+ * companion trinket (the bronze body, head, wings, legs and tail reuse
+ * the existing `copper-patina` colour + bump pair for verdigris relief,
+ * the pale bare-face mask, iridescent purple-black wing sheen slivers,
+ * iridescent green-bronze tail sheen, shaggy throat-hackle and thigh
+ * plumes, obsidian eye pips, obsidian chess rook piece and polished
+ * brass skeleton key read as soft enamel inlay against the bronze, and
+ * the plinth reuses the existing `marble` colour + bump pair for
+ * veined stone relief).
+ */
+const ROOK_STATUE_POS: [number, number, number] = [26.0, 0, -5.5];
+
+/**
  * Forty-ninth-pass house detail — a polished brass Victorian umbrella
  * stand parked on the porch apron just west of the doormat as a mirror
  * companion to the boot scraper, so returning walkers can slot away
@@ -4614,6 +4665,40 @@ const C = {
   magpieTrinketHi: "#fde49a",
   magpiePlinth: "#ede2d0",
   magpiePlinthShade: "#a89776",
+  // Fifty-third-pass palette — a Victorian bronze common rook statue on
+  // a fluted marble pedestal parked on the back-east outside-fence lawn
+  // east of the magpie, extending the marching line of marble-pedestal
+  // bestiary sentinels one step further east along the back perimeter.
+  // The rook's body reuses the copper-patina bronze palette tinted toward
+  // deep midnight bronze, with a distinctive pale bare-face mask, shaggy
+  // throat-hackle collar and thigh "trousers", iridescent purple-black
+  // wing sheens, an iridescent green-bronze tail sheen, piercing obsidian
+  // eyes, a long slim black dagger bill, an obsidian chess-rook piece
+  // clenched in the bill as a nod to the shared "rook" name and a slim
+  // polished brass skeleton key at the talons as a companion trinket.
+  rookBronze: "#141018",
+  rookBronzeHi: "#3c344c",
+  rookBronzeShade: "#060406",
+  rookFaceMask: "#e6d8c4",
+  rookFaceMaskHi: "#f6ecdc",
+  rookFaceMaskShade: "#9a8674",
+  rookWingSheen: "#241a3a",
+  rookWingSheenHi: "#6a4c9a",
+  rookTailSheen: "#183a24",
+  rookTailSheenHi: "#3a7a4c",
+  rookHackle: "#1a1424",
+  rookHackleHi: "#4a3a68",
+  rookBillDark: "#0a0806",
+  rookBillHi: "#3a2e2a",
+  rookEyeObsidian: "#080608",
+  rookEyeHi: "#c8b8d8",
+  rookTalonDark: "#080606",
+  rookChessPiece: "#0a080a",
+  rookChessPieceHi: "#8a7a94",
+  rookKey: "#d8a640",
+  rookKeyHi: "#f4d078",
+  rookPlinth: "#ede2d0",
+  rookPlinthShade: "#a89776",
 } as const;
 
 const std = (color: string, roughness = 0.7, extra: Partial<MaterialDef> = {}): MaterialDef => ({
@@ -42016,6 +42101,396 @@ function buildMagpieStatue(f: NodeFactory, pos: [number, number, number]): Scene
   return f.group("Magpie Statue", parts, { position: pos });
 }
 
+function buildRookStatue(f: NodeFactory, pos: [number, number, number]): SceneNode {
+  const bronze: MaterialDef = {
+    color: C.rookBronze,
+    roughness: 0.5,
+    metalness: 0.75,
+    texture: "copper-patina",
+    textureScale: [0.85, 0.85],
+    bumpMap: "copper-patina-bump",
+    bumpScale: 0.022,
+  };
+  const bronzeHi = std(C.rookBronzeHi, 0.4, { metalness: 0.9 });
+  const bronzeShade = std(C.rookBronzeShade, 0.95, { flatShading: true });
+  const wingSheen = std(C.rookWingSheen, 0.28, { metalness: 0.94 });
+  const wingSheenHi = std(C.rookWingSheenHi, 0.24, { metalness: 0.96 });
+  const tailSheen = std(C.rookTailSheen, 0.28, { metalness: 0.94 });
+  const tailSheenHi = std(C.rookTailSheenHi, 0.24, { metalness: 0.96 });
+  const hackle = std(C.rookHackle, 0.55, { metalness: 0.7, flatShading: true });
+  const hackleHi = std(C.rookHackleHi, 0.35, { metalness: 0.92 });
+  const billDark = std(C.rookBillDark, 0.55, { metalness: 0.42, flatShading: true });
+  const billHi = std(C.rookBillHi, 0.4, { metalness: 0.6 });
+  const eyeObsidian = std(C.rookEyeObsidian, 0.22, { metalness: 0.94 });
+  const eyeObsidianHi = std(C.rookEyeHi, 0.24, { metalness: 0.96 });
+  const talon = std(C.rookTalonDark, 0.85, { metalness: 0.3, flatShading: true });
+  const chess = std(C.rookChessPiece, 0.22, { metalness: 0.94 });
+  const chessHi = std(C.rookChessPieceHi, 0.24, { metalness: 0.96 });
+  const faceMask = std(C.rookFaceMask, 0.55, { metalness: 0.15 });
+  const faceMaskHi = std(C.rookFaceMaskHi, 0.42, { metalness: 0.22 });
+  const faceMaskShade = std(C.rookFaceMaskShade, 0.9, { flatShading: true });
+  const key = std(C.rookKey, 0.28, { metalness: 0.94 });
+  const keyHi = std(C.rookKeyHi, 0.22, { metalness: 0.96 });
+  const marble: MaterialDef = {
+    color: C.rookPlinth,
+    roughness: 0.5,
+    metalness: 0.1,
+    texture: "marble",
+    textureScale: [1.5, 1.5],
+    bumpMap: "marble-bump",
+    bumpScale: 0.025,
+  };
+  const marbleShade = std(C.rookPlinthShade, 0.95, { flatShading: true });
+  const parts: SceneNode[] = [];
+  // ── Fluted marble plinth — matches the rest of the bestiary marching line.
+  parts.push(
+    f.mesh("Rook Plinth Base", box(0.72, 0.14, 0.72), marble, {
+      position: [0, 0.07, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Rook Plinth Base Shade", box(0.66, 0.04, 0.66), marbleShade, {
+      position: [0, 0.16, 0],
+    }, { receiveShadow: true }),
+    f.mesh("Rook Plinth Shaft", box(0.46, 0.56, 0.46), marble, {
+      position: [0, 0.46, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Rook Plinth Cap", box(0.56, 0.06, 0.56), marble, {
+      position: [0, 0.77, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Rook Plinth Cap Hi", box(0.52, 0.022, 0.52), bronzeHi, {
+      position: [0, 0.812, 0],
+    }, { castShadow: false }),
+  );
+  for (let i = 0; i < 4; i++) {
+    const a = (i / 4) * Math.PI * 2;
+    const fx = Math.cos(a) * 0.235;
+    const fz = Math.sin(a) * 0.235;
+    parts.push(
+      f.mesh(`Rook Flute ${i}`, box(0.04, 0.46, 0.04), marbleShade, {
+        position: [fx, 0.46, fz],
+        rotation: [0, a, 0],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Two stout dark bronze legs anchoring the perched pose to the plinth
+  //    cap on splayed talons — rooks have heavy powerful feet.
+  const bodyY = 1.10;
+  for (const sx of [-1, 1]) {
+    parts.push(
+      f.mesh(`Rook Leg ${sx}`, cylinder(0.030, 0.034, 0.20, 8), bronzeShade, {
+        position: [sx * 0.065, 0.92, 0.02],
+      }, { castShadow: true, receiveShadow: true }),
+      // Splayed talon foot pad at the base of each leg.
+      f.mesh(`Rook Foot ${sx}`, cylinder(0.052, 0.044, 0.020, 6), bronzeShade, {
+        position: [sx * 0.065, 0.821, 0.05],
+        scale: [1.0, 1.0, 1.35],
+      }, { castShadow: false }),
+      // Four splayed talon claws poking from each foot pad — front two,
+      // one side, one rear-hallux for the rook's grasp.
+      f.mesh(`Rook Talon ${sx} F`, cone(0.011, 0.038, 5), talon, {
+        position: [sx * 0.065, 0.816, 0.11],
+        rotation: [Math.PI / 2 + 0.4, 0, 0],
+      }, { castShadow: false }),
+      f.mesh(`Rook Talon ${sx} FL`, cone(0.010, 0.034, 5), talon, {
+        position: [sx * 0.065 + sx * 0.028, 0.816, 0.08],
+        rotation: [Math.PI / 2 + 0.36, sx * 0.4, 0],
+      }, { castShadow: false }),
+      f.mesh(`Rook Talon ${sx} L`, cone(0.009, 0.030, 5), talon, {
+        position: [sx * 0.065 + sx * 0.030, 0.816, 0.04],
+        rotation: [Math.PI / 2 + 0.32, sx * 0.55, 0],
+      }, { castShadow: false }),
+      f.mesh(`Rook Talon ${sx} B`, cone(0.009, 0.030, 5), talon, {
+        position: [sx * 0.065, 0.816, -0.005],
+        rotation: [-Math.PI / 2 - 0.35, 0, 0],
+      }, { castShadow: false }),
+      // Shaggy feather "trousers" wrapping the thigh — a signature rook
+      //    silhouette (its plumage droops down over the upper leg).
+      f.mesh(`Rook Trouser ${sx}`, sphere(0.09, 10, 8), hackle, {
+        position: [sx * 0.065, 0.98, 0.02],
+        scale: [0.75, 0.95, 0.85],
+      }, { castShadow: true }),
+      // Slim iridescent trouser highlight for cast relief.
+      f.mesh(`Rook Trouser Hi ${sx}`, sphere(0.05, 8, 6), hackleHi, {
+        position: [sx * 0.065, 1.010, 0.045],
+        scale: [0.55, 0.55, 0.60],
+      }, { castShadow: false }),
+      // Slim darker trouser fringe seam for shadow relief.
+      f.mesh(`Rook Trouser Shade ${sx}`, sphere(0.06, 8, 6), bronzeShade, {
+        position: [sx * 0.065, 0.918, 0.010],
+        scale: [0.70, 0.32, 0.72],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Slim polished brass skeleton key laid at the talons as a companion
+  //    trinket — a shank, a round bow at one end and a bit tooth at the other.
+  parts.push(
+    // Round bow (ring end).
+    f.mesh("Rook Key Bow", cylinder(0.036, 0.036, 0.010, 12), key, {
+      position: [0.14, 0.828, 0.02],
+      rotation: [Math.PI / 2, 0, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Rook Key Bow Hi", cylinder(0.038, 0.038, 0.004, 12), keyHi, {
+      position: [0.14, 0.834, 0.02],
+      rotation: [Math.PI / 2, 0, 0],
+    }, { castShadow: false }),
+    // Slim inner ring shade for the bow eye.
+    f.mesh("Rook Key Bow Eye", cylinder(0.018, 0.018, 0.012, 10), bronzeShade, {
+      position: [0.14, 0.827, 0.02],
+      rotation: [Math.PI / 2, 0, 0],
+    }, { castShadow: false }),
+    // Shank running out toward the bit.
+    f.mesh("Rook Key Shank", box(0.13, 0.012, 0.014), key, {
+      position: [0.22, 0.828, 0.02],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Rook Key Shank Hi", box(0.13, 0.005, 0.008), keyHi, {
+      position: [0.22, 0.833, 0.02],
+    }, { castShadow: false }),
+    // Slim bit tooth at the far end of the shank.
+    f.mesh("Rook Key Bit", box(0.028, 0.028, 0.014), key, {
+      position: [0.29, 0.822, 0.02],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Rook Key Bit Notch", box(0.010, 0.014, 0.016), bronzeShade, {
+      position: [0.297, 0.815, 0.02],
+    }, { castShadow: false }),
+  );
+  // ── Stout upright body — the rook's heavy trunk with iridescent purple-
+  //    black plumage across the back.
+  parts.push(
+    f.mesh("Rook Body", sphere(0.22, 14, 10), bronze, {
+      position: [0, bodyY, 0],
+      scale: [0.88, 1.28, 1.02],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter chest highlight along the crown for cast relief.
+    f.mesh("Rook Body Hi", sphere(0.14, 10, 6), bronzeHi, {
+      position: [0, bodyY + 0.06, 0.10],
+      scale: [0.65, 0.55, 0.55],
+    }, { castShadow: false }),
+    // Slim darker seam sliver along the belly underside for shadow.
+    f.mesh("Rook Body Shade", sphere(0.14, 8, 6), bronzeShade, {
+      position: [0, bodyY - 0.18, 0.04],
+      scale: [0.72, 0.35, 0.62],
+    }, { castShadow: false }),
+  );
+  // ── Shaggy iridescent throat-hackle collar — the rook's iconic ruff of
+  //    tapered plume slivers radiating outward from the neck base.
+  const collarY = bodyY + 0.18;
+  const collarZ = 0.10;
+  for (let i = 0; i < 9; i++) {
+    const a = (i / 8 - 0.5) * Math.PI * 0.85;
+    const px = Math.sin(a) * 0.14;
+    const pz = Math.cos(a) * 0.14;
+    const rot = a;
+    parts.push(
+      f.mesh(`Rook Hackle ${i}`, cone(0.018, 0.11, 5), hackle, {
+        position: [px, collarY + 0.02, collarZ + pz - 0.06],
+        rotation: [Math.PI / 2 + 0.35, rot, 0],
+        scale: [1.0, 1.0, 0.7],
+      }, { castShadow: true }),
+      // Slim brighter iridescent highlight along the plume tip.
+      f.mesh(`Rook Hackle Hi ${i}`, cone(0.010, 0.06, 4), hackleHi, {
+        position: [px * 1.05, collarY + 0.045, collarZ + pz * 1.05 - 0.05],
+        rotation: [Math.PI / 2 + 0.35, rot, 0],
+        scale: [1.0, 1.0, 0.5],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Two folded broad wings tucked against the body flanks with an
+  //    iridescent purple-black plume sheen along the shoulder + primary flash.
+  for (const sx of [-1, 1]) {
+    parts.push(
+      f.mesh(`Rook Wing ${sx}`, sphere(0.20, 10, 8), bronze, {
+        position: [sx * 0.14, bodyY + 0.02, -0.03],
+        scale: [0.36, 1.20, 0.98],
+        rotation: [0, sx * 0.22, sx * 0.14],
+      }, { castShadow: true, receiveShadow: true }),
+      // Iridescent purple-black sheen shoulder panel.
+      f.mesh(`Rook Wing Sheen ${sx}`, sphere(0.17, 8, 6), wingSheen, {
+        position: [sx * 0.15, bodyY + 0.08, -0.02],
+        scale: [0.30, 0.85, 0.72],
+        rotation: [0, sx * 0.22, sx * 0.14],
+      }, { castShadow: false }),
+      // Slim brighter purple sheen highlight for cast relief.
+      f.mesh(`Rook Wing Sheen Hi ${sx}`, box(0.020, 0.008, 0.20), wingSheenHi, {
+        position: [sx * 0.16, bodyY + 0.05, -0.04],
+        rotation: [0.14, sx * 0.22, sx * 0.14],
+      }, { castShadow: false }),
+      // Slim primary-feather bar sliver near the wingtip.
+      f.mesh(`Rook Wing Primary ${sx}`, box(0.028, 0.010, 0.16), bronzeHi, {
+        position: [sx * 0.17, bodyY - 0.20, -0.06],
+        rotation: [0.22, sx * 0.22, sx * 0.14],
+      }, { castShadow: false }),
+      // Slim darker seam sliver along the folded wing underside for shadow.
+      f.mesh(`Rook Wing Shade ${sx}`, sphere(0.13, 8, 6), bronzeShade, {
+        position: [sx * 0.16, bodyY - 0.08, -0.05],
+        scale: [0.30, 0.90, 0.62],
+        rotation: [0, sx * 0.22, sx * 0.14],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Broad rounded head atop the body — rooks have a heavier head than
+  //    magpies with a pronounced flat forehead.
+  const headY = bodyY + 0.34;
+  const headZ = 0.10;
+  parts.push(
+    f.mesh("Rook Head", sphere(0.14, 14, 10), bronze, {
+      position: [0, headY, headZ],
+      scale: [0.98, 0.92, 1.08],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim iridescent purple sheen crown along the head top.
+    f.mesh("Rook Head Sheen", sphere(0.12, 10, 6), wingSheen, {
+      position: [0, headY + 0.055, headZ - 0.01],
+      scale: [0.85, 0.32, 1.00],
+    }, { castShadow: false }),
+    // Slim brighter head-crown highlight for polished cast relief.
+    f.mesh("Rook Head Hi", sphere(0.09, 8, 6), bronzeHi, {
+      position: [0, headY + 0.07, headZ - 0.02],
+      scale: [0.60, 0.24, 0.55],
+    }, { castShadow: false }),
+    // ── Pale bare-face mask wrapping forehead and chin — the rook's
+    //    iconic feature distinguishing it from crows and ravens.
+    f.mesh("Rook Face Mask", sphere(0.13, 12, 8), faceMask, {
+      position: [0, headY + 0.005, headZ + 0.08],
+      scale: [0.70, 0.72, 0.60],
+    }, { castShadow: false }),
+    // Slim brighter face-mask highlight for sun-catch relief.
+    f.mesh("Rook Face Mask Hi", sphere(0.10, 8, 6), faceMaskHi, {
+      position: [0, headY + 0.020, headZ + 0.12],
+      scale: [0.55, 0.42, 0.42],
+    }, { castShadow: false }),
+    // Slim darker seam sliver along the face-mask underside for relief shadow.
+    f.mesh("Rook Face Mask Shade", sphere(0.08, 8, 6), faceMaskShade, {
+      position: [0, headY - 0.026, headZ + 0.10],
+      scale: [0.60, 0.32, 0.45],
+    }, { castShadow: false }),
+    // Heavy tapered black dagger bill at the head front (upper mandible).
+    f.mesh("Rook Bill Upper", cone(0.032, 0.15, 6), billDark, {
+      position: [0, headY + 0.010, headZ + 0.18],
+      rotation: [Math.PI / 2 + 0.22, 0, 0],
+      scale: [1.0, 1.0, 0.75],
+    }, { castShadow: true }),
+    // Lower mandible.
+    f.mesh("Rook Bill Lower", cone(0.028, 0.13, 6), billDark, {
+      position: [0, headY - 0.022, headZ + 0.17],
+      rotation: [Math.PI / 2 + 0.30, 0, 0],
+      scale: [1.0, 1.0, 0.65],
+    }, { castShadow: true }),
+    // Slim brighter bill ridge highlight for polished cast relief.
+    f.mesh("Rook Bill Ridge Hi", box(0.010, 0.005, 0.11), billHi, {
+      position: [0, headY + 0.036, headZ + 0.16],
+      rotation: [-0.18, 0, 0],
+    }, { castShadow: false }),
+    // Raised nostril bristle at the bill base — a signature rook detail.
+    f.mesh("Rook Nostril Bristle L", box(0.010, 0.008, 0.032), hackle, {
+      position: [-0.020, headY + 0.020, headZ + 0.10],
+      rotation: [0.35, 0, 0],
+    }, { castShadow: false }),
+    f.mesh("Rook Nostril Bristle R", box(0.010, 0.008, 0.032), hackle, {
+      position: [0.020, headY + 0.020, headZ + 0.10],
+      rotation: [0.35, 0, 0],
+    }, { castShadow: false }),
+    // Two piercing polished obsidian eye pips flanking the bill.
+    f.mesh("Rook Eye L", sphere(0.019, 10, 8), eyeObsidian, {
+      position: [-0.048, headY + 0.028, headZ + 0.078],
+    }, { castShadow: false }),
+    f.mesh("Rook Eye R", sphere(0.019, 10, 8), eyeObsidian, {
+      position: [0.048, headY + 0.028, headZ + 0.078],
+    }, { castShadow: false }),
+    // Slim glinting highlight pip on each eye for polished obsidian relief.
+    f.mesh("Rook Eye Hi L", sphere(0.008, 8, 6), eyeObsidianHi, {
+      position: [-0.042, headY + 0.036, headZ + 0.092],
+    }, { castShadow: false }),
+    f.mesh("Rook Eye Hi R", sphere(0.008, 8, 6), eyeObsidianHi, {
+      position: [0.054, headY + 0.036, headZ + 0.092],
+    }, { castShadow: false }),
+  );
+  // ── Slim polished obsidian chess-rook piece clenched in the bill — a
+  //    nod to the shared "rook" name-and-castle motif from chess.
+  parts.push(
+    // Base drum of the chess rook.
+    f.mesh("Rook Chess Base", cylinder(0.024, 0.028, 0.014, 8), chess, {
+      position: [0, headY - 0.028, headZ + 0.29],
+      rotation: [Math.PI / 2, 0, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter base rim highlight for polished obsidian relief.
+    f.mesh("Rook Chess Base Hi", cylinder(0.026, 0.026, 0.005, 8), chessHi, {
+      position: [0, headY - 0.020, headZ + 0.29],
+      rotation: [Math.PI / 2, 0, 0],
+    }, { castShadow: false }),
+    // Tapered shaft of the castle-tower body.
+    f.mesh("Rook Chess Shaft", cylinder(0.020, 0.024, 0.030, 8), chess, {
+      position: [0, headY - 0.038, headZ + 0.29],
+      rotation: [Math.PI / 2, 0, 0],
+    }, { castShadow: true }),
+    // Crenellated crown at the top of the castle tower.
+    f.mesh("Rook Chess Crown", cylinder(0.028, 0.028, 0.010, 8), chess, {
+      position: [0, headY - 0.056, headZ + 0.29],
+      rotation: [Math.PI / 2, 0, 0],
+    }, { castShadow: true }),
+    // Four battlement crenels around the crown for the castle silhouette.
+    f.mesh("Rook Chess Crenel N", box(0.010, 0.012, 0.010), chess, {
+      position: [0, headY - 0.056, headZ + 0.312],
+    }, { castShadow: false }),
+    f.mesh("Rook Chess Crenel S", box(0.010, 0.012, 0.010), chess, {
+      position: [0, headY - 0.056, headZ + 0.268],
+    }, { castShadow: false }),
+    f.mesh("Rook Chess Crenel E", box(0.010, 0.012, 0.010), chess, {
+      position: [0.022, headY - 0.056, headZ + 0.290],
+    }, { castShadow: false }),
+    f.mesh("Rook Chess Crenel W", box(0.010, 0.012, 0.010), chess, {
+      position: [-0.022, headY - 0.056, headZ + 0.290],
+    }, { castShadow: false }),
+    // Slim brighter crown highlight for polished obsidian relief.
+    f.mesh("Rook Chess Crown Hi", cylinder(0.030, 0.030, 0.004, 8), chessHi, {
+      position: [0, headY - 0.048, headZ + 0.29],
+      rotation: [Math.PI / 2, 0, 0],
+    }, { castShadow: false }),
+  );
+  // ── Long wedge-shaped tail plume flicked back at the rear — a rook
+  //    signature (distinguishes from crows' fan tail).
+  parts.push(
+    f.mesh("Rook Tail", box(0.12, 0.055, 0.44), bronze, {
+      position: [0, bodyY - 0.20, -0.32],
+      rotation: [-0.30, 0, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim iridescent green-bronze sheen along the tail top for plume relief.
+    f.mesh("Rook Tail Sheen", box(0.10, 0.010, 0.40), tailSheen, {
+      position: [0, bodyY - 0.17, -0.31],
+      rotation: [-0.30, 0, 0],
+    }, { castShadow: false }),
+    // Slim brighter tail sheen highlight for cast relief.
+    f.mesh("Rook Tail Sheen Hi", box(0.06, 0.006, 0.30), tailSheenHi, {
+      position: [0, bodyY - 0.15, -0.30],
+      rotation: [-0.30, 0, 0],
+    }, { castShadow: false }),
+    // Slim wedge tip poking out the tail's rear end.
+    f.mesh("Rook Tail Wedge", cone(0.05, 0.12, 6), bronzeShade, {
+      position: [0, bodyY - 0.28, -0.50],
+      rotation: [-Math.PI / 2 - 0.30, 0, 0],
+      scale: [1.9, 1.0, 0.5],
+    }, { castShadow: false }),
+    // Slim darker fan sliver along the tail underside for shadow relief.
+    f.mesh("Rook Tail Shade", box(0.08, 0.006, 0.36), bronzeShade, {
+      position: [0, bodyY - 0.23, -0.34],
+      rotation: [-0.30, 0, 0],
+    }, { castShadow: false }),
+  );
+  // ── Slim engraved plaque tablet on the plinth's south face.
+  parts.push(
+    f.mesh("Rook Plaque", box(0.30, 0.10, 0.018), bronzeHi, {
+      position: [0, 0.50, 0.235],
+    }, { castShadow: false }),
+    f.mesh("Rook Plaque Bead L", sphere(0.012, 8, 6), bronzeHi, {
+      position: [-0.1, 0.50, 0.245],
+    }, { castShadow: false }),
+    f.mesh("Rook Plaque Bead C", sphere(0.012, 8, 6), bronzeHi, {
+      position: [0, 0.50, 0.245],
+    }, { castShadow: false }),
+    f.mesh("Rook Plaque Bead R", sphere(0.012, 8, 6), bronzeHi, {
+      position: [0.1, 0.50, 0.245],
+    }, { castShadow: false }),
+  );
+  return f.group("Rook Statue", parts, { position: pos });
+}
+
 export function buildDollhouseDocument(): DollhouseDocument {
   const f = new NodeFactory("dh");
   const treeKeepOut: KeepOut[] = [
@@ -42151,6 +42626,8 @@ export function buildDollhouseDocument(): DollhouseDocument {
     // Fifty-first-pass keep-out — bronze snowy owl statue east of the eagle on the back-east outside-fence lawn.
     { x: SNOWY_OWL_STATUE_POS[0], z: SNOWY_OWL_STATUE_POS[2], r: 0.9 },
     { x: MAGPIE_STATUE_POS[0], z: MAGPIE_STATUE_POS[2], r: 0.9 },
+    // Fifty-third-pass keep-out — bronze common rook statue east of the magpie on the back-east outside-fence lawn.
+    { x: ROOK_STATUE_POS[0], z: ROOK_STATUE_POS[2], r: 0.9 },
   ];
   const garden = f.group("Garden", [
     buildLawn(f),
@@ -42244,6 +42721,7 @@ export function buildDollhouseDocument(): DollhouseDocument {
     buildEagleStatue(f, EAGLE_STATUE_POS),
     buildSnowyOwlStatue(f, SNOWY_OWL_STATUE_POS),
     buildMagpieStatue(f, MAGPIE_STATUE_POS),
+    buildRookStatue(f, ROOK_STATUE_POS),
   ]);
   const meadow = buildBackMeadow(f);
   const orchard = buildSideOrchard(f);
