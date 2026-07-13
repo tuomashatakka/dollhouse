@@ -22,8 +22,28 @@ import {
  *
  * This module is a snapshot of packages/editor/src/presets/dollhouse.ts with
  * incrementally enhanced meshes — see {@link buildDollhouseDocument}. The
- * latest enhancement (pass 53) extends the back-east outside-fence bestiary
- * line one step further east past the magpie (at x=24.5) with a companion
+ * latest enhancement (pass 54) extends the back-east outside-fence bestiary
+ * line one step further east past the rook (at x=26.0) with a companion
+ * Victorian bronze European robin statue on a fluted marble pedestal (a
+ * small perky upright pose at x=27.5 with a rounded warm-bronze body, a
+ * distinctive bright orange-red enamel breast bib wrapping the throat and
+ * chest, a slim pale enamel belly panel underneath, a broad rounded head
+ * crown, a slim tapered black bill, two glinting obsidian eye pips flanked
+ * by pale eye-ring highlights, two folded compact wings tucked against
+ * the flanks with a slim primary-feather bar sliver near each wingtip, two
+ * short bronze legs anchoring the pose to the plinth cap on splayed talons,
+ * a slim square-fanned tail cocked upward at the rear in the iconic robin
+ * silhouette, a slim enamel-white lower belly bar, a slim brass gardening
+ * spade leaning against the plinth's south face as a companion trinket
+ * (nodding to the robin's affinity for freshly turned garden soil) and a
+ * slim polished brass earthworm curled at the talons as a captured prize
+ * — the bronze body, head, wings, legs and tail reuse the existing
+ * `copper-patina` colour + bump pair tinted toward warm bronze so the
+ * verdigris reads as crusted relief on the cast metal, the bright orange-
+ * red breast bib, pale belly panel, black bill, obsidian eye pips, pale
+ * eye rings, brass spade and brass earthworm read as soft enamel inlay
+ * against the bronze, and the plinth reuses the existing `marble` colour
+ * + bump pair so the stone reads with veined relief). Pass 53 added the
  * Victorian bronze common rook statue on a fluted marble pedestal (a
  * stout upright perched pose with a heavy midnight-bronze body, a
  * distinctive pale bare-face mask wrapping the forehead and chin (the
@@ -2683,6 +2703,35 @@ const MAGPIE_STATUE_POS: [number, number, number] = [24.5, 0, -5.5];
 const ROOK_STATUE_POS: [number, number, number] = [26.0, 0, -5.5];
 
 /**
+ * Fifty-fourth-pass courtyard prop — a Victorian bronze European robin
+ * statue on a fluted marble pedestal, parked on the back-east outside-
+ * fence lawn east of the rook (at x=27.5) so it extends the marching
+ * line of marble-pedestal bestiary sentinels one step further east
+ * along the back perimeter. The robin sits upright on the plinth cap
+ * in a perky compact pose with a rounded warm-bronze body, a distinctive
+ * bright orange-red enamel breast bib wrapping the throat and chest
+ * (the iconic robin field mark), a slim pale enamel belly panel below
+ * the bib, a broad rounded head crown, a slim tapered black bill, two
+ * glinting polished obsidian eye pips flanked by slim pale enamel eye
+ * rings, two folded compact wings tucked against the body flanks each
+ * with a slim primary-feather bar sliver near the wingtip, two short
+ * bronze legs anchoring the pose to the plinth cap on splayed dark
+ * talons, a slim square-fanned tail cocked upward at the rear in the
+ * iconic robin silhouette, a slim polished brass gardening spade leaning
+ * against the plinth's south face as a companion trinket (a nod to the
+ * robin's affinity for freshly turned garden soil where earthworms
+ * surface) and a slim polished brass earthworm curled at the talons as
+ * a captured prize (the bronze body, wings, legs and tail reuse the
+ * existing `copper-patina` colour + bump pair tinted toward warm bronze
+ * for verdigris relief, the bright orange-red breast bib, pale belly
+ * panel, black bill, obsidian eye pips, pale eye rings, brass gardening
+ * spade and brass earthworm read as soft enamel inlay against the
+ * bronze, and the plinth reuses the existing `marble` colour + bump
+ * pair for veined stone relief).
+ */
+const ROBIN_STATUE_POS: [number, number, number] = [27.5, 0, -5.5];
+
+/**
  * Forty-ninth-pass house detail — a polished brass Victorian umbrella
  * stand parked on the porch apron just west of the doormat as a mirror
  * companion to the boot scraper, so returning walkers can slot away
@@ -4699,6 +4748,38 @@ const C = {
   rookKeyHi: "#f4d078",
   rookPlinth: "#ede2d0",
   rookPlinthShade: "#a89776",
+  // Fifty-fourth-pass palette — a Victorian bronze European robin statue on
+  // a fluted marble pedestal at the back-east outside-fence lawn (x=27.5)
+  // east of the rook, extending the marching line of marble-pedestal
+  // bestiary sentinels one step further east along the back perimeter.
+  // The robin's body reuses the copper-patina bronze palette tinted toward
+  // a warm cast bronze, with a distinctive bright orange-red enamel breast
+  // bib, a pale enamel belly panel, a slim black bill, glinting obsidian
+  // eye pips flanked by pale enamel eye rings, a slim brass gardening
+  // spade companion trinket leaning against the plinth's south face and a
+  // slim brass earthworm curled at the talons as a captured prize.
+  robinBronze: "#3a281a",
+  robinBronzeHi: "#7a5e42",
+  robinBronzeShade: "#1a0e08",
+  robinBreast: "#d84824",
+  robinBreastHi: "#ff7c4a",
+  robinBreastShade: "#7a2410",
+  robinBelly: "#f4ecdc",
+  robinBellyHi: "#fffaee",
+  robinBellyShade: "#a89684",
+  robinBillDark: "#0a0806",
+  robinBillHi: "#3a2e26",
+  robinEyeObsidian: "#080608",
+  robinEyeHi: "#c8b8a8",
+  robinEyeRing: "#d8caae",
+  robinTalonDark: "#080606",
+  robinSpade: "#d8a640",
+  robinSpadeHi: "#f4d078",
+  robinSpadeHaft: "#3a281a",
+  robinWorm: "#c88458",
+  robinWormHi: "#f4b884",
+  robinPlinth: "#ede2d0",
+  robinPlinthShade: "#a89776",
 } as const;
 
 const std = (color: string, roughness = 0.7, extra: Partial<MaterialDef> = {}): MaterialDef => ({
@@ -42491,6 +42572,342 @@ function buildRookStatue(f: NodeFactory, pos: [number, number, number]): SceneNo
   return f.group("Rook Statue", parts, { position: pos });
 }
 
+/**
+ * Fifty-fourth-pass courtyard prop — a Victorian bronze European robin
+ * statue on a fluted marble pedestal, one step east of the rook along the
+ * back-east outside-fence bestiary marching line at x=27.5. Small perky
+ * upright pose with a warm-bronze body, iconic bright orange-red enamel
+ * breast bib, pale enamel belly panel, slim black bill, glinting obsidian
+ * eyes with pale eye rings, a cocked square-fanned tail, a brass gardening
+ * spade leaning against the plinth's south face and a brass earthworm
+ * curled at the talons.
+ */
+function buildRobinStatue(f: NodeFactory, pos: [number, number, number]): SceneNode {
+  const bronze: MaterialDef = {
+    color: C.robinBronze,
+    roughness: 0.55,
+    metalness: 0.72,
+    texture: "copper-patina",
+    textureScale: [0.85, 0.85],
+    bumpMap: "copper-patina-bump",
+    bumpScale: 0.020,
+  };
+  const bronzeHi = std(C.robinBronzeHi, 0.4, { metalness: 0.9 });
+  const bronzeShade = std(C.robinBronzeShade, 0.95, { flatShading: true });
+  const breast = std(C.robinBreast, 0.5, { metalness: 0.25 });
+  const breastHi = std(C.robinBreastHi, 0.4, { metalness: 0.32 });
+  const breastShade = std(C.robinBreastShade, 0.9, { flatShading: true });
+  const belly = std(C.robinBelly, 0.55, { metalness: 0.22 });
+  const bellyHi = std(C.robinBellyHi, 0.42, { metalness: 0.28 });
+  const bellyShade = std(C.robinBellyShade, 0.9, { flatShading: true });
+  const billDark = std(C.robinBillDark, 0.55, { metalness: 0.4, flatShading: true });
+  const billHi = std(C.robinBillHi, 0.4, { metalness: 0.55 });
+  const eyeObsidian = std(C.robinEyeObsidian, 0.22, { metalness: 0.94 });
+  const eyeObsidianHi = std(C.robinEyeHi, 0.24, { metalness: 0.96 });
+  const eyeRing = std(C.robinEyeRing, 0.55, { metalness: 0.28 });
+  const talon = std(C.robinTalonDark, 0.85, { metalness: 0.3, flatShading: true });
+  const spade = std(C.robinSpade, 0.3, { metalness: 0.92 });
+  const spadeHi = std(C.robinSpadeHi, 0.22, { metalness: 0.96 });
+  const spadeHaft = std(C.robinSpadeHaft, 0.9, { metalness: 0.15, flatShading: true });
+  const worm = std(C.robinWorm, 0.55, { metalness: 0.35 });
+  const wormHi = std(C.robinWormHi, 0.4, { metalness: 0.55 });
+  const marble: MaterialDef = {
+    color: C.robinPlinth,
+    roughness: 0.5,
+    metalness: 0.1,
+    texture: "marble",
+    textureScale: [1.5, 1.5],
+    bumpMap: "marble-bump",
+    bumpScale: 0.025,
+  };
+  const marbleShade = std(C.robinPlinthShade, 0.95, { flatShading: true });
+  const parts: SceneNode[] = [];
+  // ── Fluted marble plinth — matches the rest of the bestiary marching line.
+  parts.push(
+    f.mesh("Robin Plinth Base", box(0.72, 0.14, 0.72), marble, {
+      position: [0, 0.07, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Robin Plinth Base Shade", box(0.66, 0.04, 0.66), marbleShade, {
+      position: [0, 0.16, 0],
+    }, { receiveShadow: true }),
+    f.mesh("Robin Plinth Shaft", box(0.46, 0.56, 0.46), marble, {
+      position: [0, 0.46, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Robin Plinth Cap", box(0.56, 0.06, 0.56), marble, {
+      position: [0, 0.77, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Robin Plinth Cap Hi", box(0.52, 0.022, 0.52), bronzeHi, {
+      position: [0, 0.812, 0],
+    }, { castShadow: false }),
+  );
+  for (let i = 0; i < 4; i++) {
+    const a = (i / 4) * Math.PI * 2;
+    const fx = Math.cos(a) * 0.235;
+    const fz = Math.sin(a) * 0.235;
+    parts.push(
+      f.mesh(`Robin Flute ${i}`, box(0.04, 0.46, 0.04), marbleShade, {
+        position: [fx, 0.46, fz],
+        rotation: [0, a, 0],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Two short bronze legs anchoring the perky pose to the plinth cap —
+  //    robins have small delicate feet compared to the rook.
+  const bodyY = 1.02;
+  for (const sx of [-1, 1]) {
+    parts.push(
+      f.mesh(`Robin Leg ${sx}`, cylinder(0.012, 0.014, 0.14, 8), bronzeShade, {
+        position: [sx * 0.045, 0.89, 0.02],
+      }, { castShadow: true, receiveShadow: true }),
+      // Small splayed talon foot pad.
+      f.mesh(`Robin Foot ${sx}`, cylinder(0.024, 0.022, 0.014, 6), bronzeShade, {
+        position: [sx * 0.045, 0.826, 0.04],
+        scale: [1.0, 1.0, 1.35],
+      }, { castShadow: false }),
+      // Three splayed talon claws (front two, one rear-hallux).
+      f.mesh(`Robin Talon ${sx} F`, cone(0.006, 0.020, 5), talon, {
+        position: [sx * 0.045, 0.822, 0.08],
+        rotation: [Math.PI / 2 + 0.4, 0, 0],
+      }, { castShadow: false }),
+      f.mesh(`Robin Talon ${sx} FL`, cone(0.005, 0.018, 5), talon, {
+        position: [sx * 0.045 + sx * 0.016, 0.822, 0.06],
+        rotation: [Math.PI / 2 + 0.36, sx * 0.5, 0],
+      }, { castShadow: false }),
+      f.mesh(`Robin Talon ${sx} B`, cone(0.005, 0.016, 5), talon, {
+        position: [sx * 0.045, 0.822, 0.008],
+        rotation: [-Math.PI / 2 - 0.35, 0, 0],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Slim polished brass earthworm curled at the talons — a captured
+  //    prize nodding to the robin's love of freshly turned soil.
+  parts.push(
+    f.mesh("Robin Worm A", cylinder(0.014, 0.014, 0.06, 8), worm, {
+      position: [0.12, 0.826, 0.06],
+      rotation: [Math.PI / 2, 0.6, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Robin Worm B", cylinder(0.013, 0.014, 0.05, 8), worm, {
+      position: [0.16, 0.826, 0.10],
+      rotation: [Math.PI / 2, -0.4, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Robin Worm C", cylinder(0.012, 0.013, 0.04, 8), worm, {
+      position: [0.20, 0.826, 0.06],
+      rotation: [Math.PI / 2, 0.5, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter highlight ribbon along the worm's crown.
+    f.mesh("Robin Worm Hi A", box(0.006, 0.004, 0.05), wormHi, {
+      position: [0.12, 0.832, 0.06],
+      rotation: [0, 0.6, 0],
+    }, { castShadow: false }),
+    f.mesh("Robin Worm Hi B", box(0.005, 0.004, 0.04), wormHi, {
+      position: [0.16, 0.832, 0.10],
+      rotation: [0, -0.4, 0],
+    }, { castShadow: false }),
+    // Tapered worm tip.
+    f.mesh("Robin Worm Tip", cone(0.010, 0.028, 6), worm, {
+      position: [0.24, 0.826, 0.06],
+      rotation: [Math.PI / 2, 0.5, 0],
+    }, { castShadow: false }),
+  );
+  // ── Slim brass gardening spade leaning against the plinth's south face —
+  //    a companion trinket nodding to the robin's affinity for garden soil.
+  parts.push(
+    // Spade blade — a slim tapered rectangle.
+    f.mesh("Robin Spade Blade", box(0.088, 0.14, 0.010), spade, {
+      position: [-0.14, 0.20, 0.29],
+      rotation: [-0.25, -0.35, -0.15],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter spade-blade highlight for polished cast relief.
+    f.mesh("Robin Spade Blade Hi", box(0.070, 0.11, 0.004), spadeHi, {
+      position: [-0.14, 0.21, 0.294],
+      rotation: [-0.25, -0.35, -0.15],
+    }, { castShadow: false }),
+    // Slim tapered spade tip at the blade's foot.
+    f.mesh("Robin Spade Tip", cone(0.044, 0.05, 4), spade, {
+      position: [-0.152, 0.132, 0.286],
+      rotation: [Math.PI + 0.25, -0.35, -0.15],
+      scale: [1.0, 1.0, 0.28],
+    }, { castShadow: false }),
+    // Walnut spade haft rising up the plinth face.
+    f.mesh("Robin Spade Haft", cylinder(0.010, 0.012, 0.42, 8), spadeHaft, {
+      position: [-0.10, 0.42, 0.26],
+      rotation: [-0.25, -0.35, -0.15],
+    }, { castShadow: true, receiveShadow: true }),
+    // Brass D-grip at the haft crown.
+    f.mesh("Robin Spade Grip", cylinder(0.024, 0.024, 0.010, 10), spade, {
+      position: [-0.075, 0.60, 0.242],
+      rotation: [Math.PI / 2 - 0.35, -0.35, 0],
+    }, { castShadow: false }),
+    f.mesh("Robin Spade Grip Hi", cylinder(0.026, 0.026, 0.004, 10), spadeHi, {
+      position: [-0.075, 0.606, 0.242],
+      rotation: [Math.PI / 2 - 0.35, -0.35, 0],
+    }, { castShadow: false }),
+  );
+  // ── Rounded upright body — the robin's compact plump trunk.
+  parts.push(
+    f.mesh("Robin Body", sphere(0.16, 14, 10), bronze, {
+      position: [0, bodyY, 0.02],
+      scale: [0.98, 1.05, 1.05],
+    }, { castShadow: true, receiveShadow: true }),
+    // Bright orange-red enamel breast bib wrapping the throat and chest —
+    //    the iconic robin field mark.
+    f.mesh("Robin Breast", sphere(0.13, 12, 10), breast, {
+      position: [0, bodyY + 0.02, 0.09],
+      scale: [0.85, 0.90, 0.65],
+    }, { castShadow: false }),
+    // Slim brighter breast highlight for sun-catch relief.
+    f.mesh("Robin Breast Hi", sphere(0.09, 10, 8), breastHi, {
+      position: [0, bodyY + 0.05, 0.14],
+      scale: [0.65, 0.55, 0.42],
+    }, { castShadow: false }),
+    // Slim darker breast seam sliver for shadow relief along its underside.
+    f.mesh("Robin Breast Shade", sphere(0.08, 8, 6), breastShade, {
+      position: [0, bodyY - 0.06, 0.11],
+      scale: [0.72, 0.30, 0.42],
+    }, { castShadow: false }),
+    // Slim pale enamel belly panel below the breast bib.
+    f.mesh("Robin Belly", sphere(0.11, 10, 8), belly, {
+      position: [0, bodyY - 0.11, 0.06],
+      scale: [0.78, 0.55, 0.55],
+    }, { castShadow: false }),
+    // Slim brighter belly highlight for polished enamel relief.
+    f.mesh("Robin Belly Hi", box(0.06, 0.010, 0.10), bellyHi, {
+      position: [0, bodyY - 0.09, 0.14],
+    }, { castShadow: false }),
+    // Slim darker belly seam sliver for shadow relief.
+    f.mesh("Robin Belly Shade", sphere(0.08, 8, 6), bellyShade, {
+      position: [0, bodyY - 0.14, 0.02],
+      scale: [0.62, 0.28, 0.52],
+    }, { castShadow: false }),
+  );
+  // ── Two folded compact wings tucked against the body flanks.
+  for (const sx of [-1, 1]) {
+    parts.push(
+      f.mesh(`Robin Wing ${sx}`, sphere(0.13, 10, 8), bronze, {
+        position: [sx * 0.11, bodyY + 0.00, 0.00],
+        scale: [0.34, 0.98, 0.85],
+        rotation: [0, sx * 0.18, sx * 0.10],
+      }, { castShadow: true, receiveShadow: true }),
+      // Slim primary-feather bar sliver near the wingtip.
+      f.mesh(`Robin Wing Primary ${sx}`, box(0.022, 0.008, 0.10), bronzeHi, {
+        position: [sx * 0.12, bodyY - 0.10, -0.04],
+        rotation: [0.22, sx * 0.18, sx * 0.10],
+      }, { castShadow: false }),
+      // Slim darker seam sliver along the folded wing underside.
+      f.mesh(`Robin Wing Shade ${sx}`, sphere(0.09, 8, 6), bronzeShade, {
+        position: [sx * 0.115, bodyY - 0.05, -0.02],
+        scale: [0.28, 0.68, 0.50],
+        rotation: [0, sx * 0.18, sx * 0.10],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Broad rounded head atop the body — robins have a large round head
+  //    for their body size.
+  const headY = bodyY + 0.22;
+  const headZ = 0.08;
+  parts.push(
+    f.mesh("Robin Head", sphere(0.12, 14, 10), bronze, {
+      position: [0, headY, headZ],
+      scale: [0.98, 0.94, 1.04],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter head-crown highlight for polished cast relief.
+    f.mesh("Robin Head Hi", sphere(0.08, 8, 6), bronzeHi, {
+      position: [0, headY + 0.055, headZ - 0.01],
+      scale: [0.62, 0.28, 0.55],
+    }, { castShadow: false }),
+    // Face bib extension — orange-red breast wraps up onto the face around
+    //    the bill and eyes, another robin field mark.
+    f.mesh("Robin Face Bib", sphere(0.10, 10, 8), breast, {
+      position: [0, headY - 0.010, headZ + 0.055],
+      scale: [0.85, 0.75, 0.60],
+    }, { castShadow: false }),
+    // Slim brighter face-bib highlight for sun-catch relief.
+    f.mesh("Robin Face Bib Hi", sphere(0.07, 8, 6), breastHi, {
+      position: [0, headY + 0.008, headZ + 0.09],
+      scale: [0.55, 0.42, 0.42],
+    }, { castShadow: false }),
+    // Slim tapered black bill at the head front (upper mandible).
+    f.mesh("Robin Bill Upper", cone(0.020, 0.075, 6), billDark, {
+      position: [0, headY + 0.005, headZ + 0.15],
+      rotation: [Math.PI / 2 + 0.24, 0, 0],
+      scale: [1.0, 1.0, 0.65],
+    }, { castShadow: true }),
+    // Lower mandible.
+    f.mesh("Robin Bill Lower", cone(0.017, 0.065, 6), billDark, {
+      position: [0, headY - 0.016, headZ + 0.145],
+      rotation: [Math.PI / 2 + 0.32, 0, 0],
+      scale: [1.0, 1.0, 0.55],
+    }, { castShadow: true }),
+    // Slim brighter bill ridge highlight for polished cast relief.
+    f.mesh("Robin Bill Ridge Hi", box(0.006, 0.004, 0.062), billHi, {
+      position: [0, headY + 0.022, headZ + 0.135],
+      rotation: [-0.20, 0, 0],
+    }, { castShadow: false }),
+    // Two glinting polished obsidian eye pips flanking the bill.
+    f.mesh("Robin Eye L", sphere(0.017, 10, 8), eyeObsidian, {
+      position: [-0.045, headY + 0.022, headZ + 0.062],
+    }, { castShadow: false }),
+    f.mesh("Robin Eye R", sphere(0.017, 10, 8), eyeObsidian, {
+      position: [0.045, headY + 0.022, headZ + 0.062],
+    }, { castShadow: false }),
+    // Slim pale enamel eye-ring highlights around each eye.
+    f.mesh("Robin Eye Ring L", sphere(0.023, 10, 8), eyeRing, {
+      position: [-0.045, headY + 0.022, headZ + 0.058],
+      scale: [1.0, 1.0, 0.35],
+    }, { castShadow: false }),
+    f.mesh("Robin Eye Ring R", sphere(0.023, 10, 8), eyeRing, {
+      position: [0.045, headY + 0.022, headZ + 0.058],
+      scale: [1.0, 1.0, 0.35],
+    }, { castShadow: false }),
+    // Small glinting highlight on each eye for polished obsidian relief.
+    f.mesh("Robin Eye Hi L", sphere(0.007, 8, 6), eyeObsidianHi, {
+      position: [-0.040, headY + 0.030, headZ + 0.076],
+    }, { castShadow: false }),
+    f.mesh("Robin Eye Hi R", sphere(0.007, 8, 6), eyeObsidianHi, {
+      position: [0.050, headY + 0.030, headZ + 0.076],
+    }, { castShadow: false }),
+  );
+  // ── Slim square-fanned tail cocked upward at the rear — the iconic
+  //    perky robin silhouette (tail tilts up rather than straight back).
+  parts.push(
+    f.mesh("Robin Tail", box(0.10, 0.20, 0.05), bronze, {
+      position: [0, bodyY - 0.02, -0.18],
+      rotation: [0.45, 0, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter tail-crown highlight for polished cast relief.
+    f.mesh("Robin Tail Hi", box(0.06, 0.16, 0.008), bronzeHi, {
+      position: [0, bodyY + 0.00, -0.16],
+      rotation: [0.45, 0, 0],
+    }, { castShadow: false }),
+    // Slim darker fan sliver along the tail underside for shadow relief.
+    f.mesh("Robin Tail Shade", box(0.08, 0.16, 0.006), bronzeShade, {
+      position: [0, bodyY - 0.04, -0.20],
+      rotation: [0.45, 0, 0],
+    }, { castShadow: false }),
+    // Slim square-fanned tail tip flick at the rear.
+    f.mesh("Robin Tail Tip", box(0.10, 0.020, 0.04), bronzeShade, {
+      position: [0, bodyY + 0.06, -0.24],
+      rotation: [0.45, 0, 0],
+    }, { castShadow: false }),
+  );
+  // ── Slim engraved plaque tablet on the plinth's north face.
+  parts.push(
+    f.mesh("Robin Plaque", box(0.30, 0.10, 0.018), bronzeHi, {
+      position: [0, 0.50, -0.235],
+    }, { castShadow: false }),
+    f.mesh("Robin Plaque Bead L", sphere(0.012, 8, 6), bronzeHi, {
+      position: [-0.1, 0.50, -0.245],
+    }, { castShadow: false }),
+    f.mesh("Robin Plaque Bead C", sphere(0.012, 8, 6), bronzeHi, {
+      position: [0, 0.50, -0.245],
+    }, { castShadow: false }),
+    f.mesh("Robin Plaque Bead R", sphere(0.012, 8, 6), bronzeHi, {
+      position: [0.1, 0.50, -0.245],
+    }, { castShadow: false }),
+  );
+  return f.group("Robin Statue", parts, { position: pos });
+}
+
 export function buildDollhouseDocument(): DollhouseDocument {
   const f = new NodeFactory("dh");
   const treeKeepOut: KeepOut[] = [
@@ -42628,6 +43045,8 @@ export function buildDollhouseDocument(): DollhouseDocument {
     { x: MAGPIE_STATUE_POS[0], z: MAGPIE_STATUE_POS[2], r: 0.9 },
     // Fifty-third-pass keep-out — bronze common rook statue east of the magpie on the back-east outside-fence lawn.
     { x: ROOK_STATUE_POS[0], z: ROOK_STATUE_POS[2], r: 0.9 },
+    // Fifty-fourth-pass keep-out — bronze European robin statue east of the rook on the back-east outside-fence lawn.
+    { x: ROBIN_STATUE_POS[0], z: ROBIN_STATUE_POS[2], r: 0.9 },
   ];
   const garden = f.group("Garden", [
     buildLawn(f),
@@ -42722,6 +43141,7 @@ export function buildDollhouseDocument(): DollhouseDocument {
     buildSnowyOwlStatue(f, SNOWY_OWL_STATUE_POS),
     buildMagpieStatue(f, MAGPIE_STATUE_POS),
     buildRookStatue(f, ROOK_STATUE_POS),
+    buildRobinStatue(f, ROBIN_STATUE_POS),
   ]);
   const meadow = buildBackMeadow(f);
   const orchard = buildSideOrchard(f);

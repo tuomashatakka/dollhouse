@@ -1,6 +1,6 @@
 // Enhanced dollhouse model — a snapshot imported from
 // packages/editor/src/presets/, with incrementally enhanced meshes for the
-// house and its courtyard, layered over fifty-three enhancement passes.
+// house and its courtyard, layered over fifty-four enhancement passes.
 //   Pass 1 — courtyard: flower beds, path hedges, a slatted bench, a stone
 //   bird bath, a lamp post and a picket garden gate; house: a brick chimney,
 //   window dressing (shutters + flower boxes) and a tiled roof ridge.
@@ -1680,6 +1680,31 @@
 //   key read as soft enamel inlay against the bronze, and the plinth
 //   reuses the existing `marble` colour + bump pair for veined stone
 //   relief).
+//   Pass 54 — courtyard: a Victorian bronze European robin statue on a
+//   fluted marble pedestal, parked on the back-east outside-fence lawn east
+//   of the rook (at x=27.5) so it extends the marching line of marble-
+//   pedestal bestiary sentinels one more step eastward along the back
+//   perimeter — the robin sits upright on the plinth cap in a perky
+//   compact pose with a rounded warm-bronze body, a distinctive bright
+//   orange-red enamel breast bib wrapping the throat and chest (the iconic
+//   robin field mark), a slim pale enamel belly panel below the bib, a
+//   broad rounded head crown with the orange-red bib wrapping up onto the
+//   face around the bill and eyes, a slim tapered black bill, two glinting
+//   polished obsidian eye pips flanked by slim pale enamel eye rings, two
+//   folded compact wings tucked against the body flanks (each with a slim
+//   primary-feather bar sliver near the wingtip), two short bronze legs
+//   anchoring the pose to the plinth cap on splayed dark talons, a slim
+//   square-fanned tail cocked upward at the rear in the iconic robin
+//   silhouette, a slim polished brass gardening spade leaning against the
+//   plinth's south face as a companion trinket (a nod to the robin's
+//   affinity for freshly turned garden soil where earthworms surface) and
+//   a slim polished brass earthworm curled at the talons as a captured
+//   prize (the bronze body, wings, legs and tail reuse the existing
+//   `copper-patina` colour + bump pair for verdigris relief, the bright
+//   orange-red breast bib, pale belly panel, black bill, obsidian eye
+//   pips, pale enamel eye rings, brass gardening spade and brass earthworm
+//   read as soft enamel inlay against the bronze, and the plinth reuses
+//   the existing `marble` colour + bump pair for veined stone relief).
 export { NodeFactory, mulberry32 } from "./builder.js";
 export {
   bakeBufferGeometry,
