@@ -22,10 +22,30 @@ import {
  *
  * This module is a snapshot of packages/editor/src/presets/dollhouse.ts with
  * incrementally enhanced meshes — see {@link buildDollhouseDocument}. The
- * latest enhancement (pass 54) extends the back-east outside-fence bestiary
- * line one step further east past the rook (at x=26.0) with a companion
- * Victorian bronze European robin statue on a fluted marble pedestal (a
- * small perky upright pose at x=27.5 with a rounded warm-bronze body, a
+ * latest enhancement (pass 55) extends the back-east outside-fence bestiary
+ * line one step further east past the robin (at x=27.5) with a companion
+ * Victorian bronze Eurasian blackbird statue on a fluted marble pedestal
+ * (a slim upright alert side-cocked pose at x=29.0 with a glossy midnight-
+ * bronze body, a bright orange-yellow enamel dagger bill (the iconic male-
+ * blackbird field mark), matching bright yellow enamel eye rings around
+ * glinting polished obsidian eye pips, a broad rounded head crown, two
+ * folded compact wings tucked against the flanks with a slim primary-
+ * feather bar sliver near each wingtip, two slim dark bronze legs anchoring
+ * the pose to the plinth cap on splayed talons, a long square-fanned tail
+ * flicked back at the rear in the iconic blackbird silhouette, a slim
+ * polished brass fallen autumn leaf laid at the talons as a companion
+ * trinket (nodding to the blackbird's iconic garden habit of scratching in
+ * leaf litter for grubs) and a slim polished brass earthworm dangling from
+ * the bill as a captured prize — the bronze body, head, wings, legs and
+ * tail reuse the existing `copper-patina` colour + bump pair tinted toward
+ * glossy midnight bronze so the verdigris reads as crusted relief on the
+ * cast metal, the bright orange-yellow bill, bright yellow eye rings,
+ * obsidian eye pips, brass autumn leaf and brass earthworm read as soft
+ * enamel inlay against the bronze, and the plinth reuses the existing
+ * `marble` colour + bump pair so the stone reads with veined relief).
+ * Pass 54 added the Victorian bronze European robin statue on a fluted
+ * marble pedestal (a small perky upright pose at x=27.5 with a rounded
+ * warm-bronze body, a
  * distinctive bright orange-red enamel breast bib wrapping the throat and
  * chest, a slim pale enamel belly panel underneath, a broad rounded head
  * crown, a slim tapered black bill, two glinting obsidian eye pips flanked
@@ -2732,6 +2752,36 @@ const ROOK_STATUE_POS: [number, number, number] = [26.0, 0, -5.5];
 const ROBIN_STATUE_POS: [number, number, number] = [27.5, 0, -5.5];
 
 /**
+ * Fifty-fifth-pass courtyard prop — a Victorian bronze Eurasian blackbird
+ * statue on a fluted marble pedestal, parked on the back-east outside-
+ * fence lawn east of the robin (at x=29.0) so it extends the marching
+ * line of marble-pedestal bestiary sentinels one step further east
+ * along the back perimeter. The blackbird stands upright on the plinth
+ * cap in an alert side-cocked pose (the classic garden-lawn scratching
+ * silhouette) with a glossy midnight-bronze body, a bright orange-yellow
+ * enamel dagger bill (the iconic male-blackbird field mark), a matching
+ * bright yellow enamel eye ring around a glinting polished obsidian eye
+ * pip on each side of the head, a broad rounded head crown with a slim
+ * brighter crown-sheen highlight for polished cast relief, two folded
+ * compact wings tucked against the body flanks each with a slim primary-
+ * feather bar sliver near the wingtip and a slim darker seam along the
+ * underside, two slim dark bronze legs anchoring the pose to the plinth
+ * cap on splayed dark talons, a long square-fanned tail flicked back at
+ * the rear (the iconic blackbird silhouette), a slim polished brass
+ * fallen autumn leaf laid at the talons as a companion trinket (a nod
+ * to the blackbird's iconic garden habit of scratching in leaf litter
+ * for grubs) and a slim polished brass earthworm dangling from the bill
+ * as a captured prize (the bronze body, head, wings, legs and tail reuse
+ * the existing `copper-patina` colour + bump pair tinted toward glossy
+ * midnight bronze so the verdigris reads as crusted relief on the cast
+ * metal, the bright orange-yellow bill, bright yellow eye rings, obsidian
+ * eye pips, brass autumn leaf and brass earthworm read as soft enamel
+ * inlay against the bronze, and the plinth reuses the existing `marble`
+ * colour + bump pair so the stone reads with veined relief).
+ */
+const BLACKBIRD_STATUE_POS: [number, number, number] = [29.0, 0, -5.5];
+
+/**
  * Forty-ninth-pass house detail — a polished brass Victorian umbrella
  * stand parked on the porch apron just west of the doormat as a mirror
  * companion to the boot scraper, so returning walkers can slot away
@@ -4780,6 +4830,34 @@ const C = {
   robinWormHi: "#f4b884",
   robinPlinth: "#ede2d0",
   robinPlinthShade: "#a89776",
+  // Fifty-fifth-pass palette — a Victorian bronze Eurasian blackbird statue on
+  // a fluted marble pedestal at the back-east outside-fence lawn (x=29.0)
+  // east of the robin, extending the marching line of marble-pedestal
+  // bestiary sentinels one step further east along the back perimeter.
+  // The blackbird's body reuses the copper-patina bronze palette tinted
+  // toward a glossy midnight cast bronze, with a bright orange-yellow enamel
+  // bill, matching bright yellow enamel eye rings, glinting polished obsidian
+  // eye pips, a slim polished brass fallen autumn leaf trinket at the
+  // talons and a slim brass earthworm dangling from the bill as a captured
+  // prize.
+  blackbirdBronze: "#151217",
+  blackbirdBronzeHi: "#3e3446",
+  blackbirdBronzeShade: "#06050a",
+  blackbirdBillYellow: "#f4b820",
+  blackbirdBillYellowHi: "#ffe066",
+  blackbirdBillShade: "#a07414",
+  blackbirdEyeRing: "#f4c418",
+  blackbirdEyeRingHi: "#ffe884",
+  blackbirdEyeObsidian: "#0a0808",
+  blackbirdEyeHi: "#b8a8d0",
+  blackbirdTalonDark: "#080606",
+  blackbirdLeaf: "#c88248",
+  blackbirdLeafHi: "#f4b478",
+  blackbirdLeafShade: "#7a4820",
+  blackbirdWorm: "#c88458",
+  blackbirdWormHi: "#f4b884",
+  blackbirdPlinth: "#ede2d0",
+  blackbirdPlinthShade: "#a89776",
 } as const;
 
 const std = (color: string, roughness = 0.7, extra: Partial<MaterialDef> = {}): MaterialDef => ({
@@ -42908,6 +42986,325 @@ function buildRobinStatue(f: NodeFactory, pos: [number, number, number]): SceneN
   return f.group("Robin Statue", parts, { position: pos });
 }
 
+/**
+ * Fifty-fifth-pass — a Victorian bronze Eurasian blackbird statue on a
+ * fluted marble pedestal, parked at the back-east outside-fence bestiary
+ * marching line at x=29.0. An alert side-cocked pose with a glossy
+ * midnight-bronze body, a bright orange-yellow enamel dagger bill, matching
+ * bright yellow enamel eye rings around glinting obsidian eye pips, two
+ * folded compact wings, a long square-fanned tail, a slim polished brass
+ * fallen autumn-leaf trinket at the talons and a slim polished brass
+ * earthworm dangling from the bill as a captured prize.
+ */
+function buildBlackbirdStatue(f: NodeFactory, pos: [number, number, number]): SceneNode {
+  const bronze: MaterialDef = {
+    color: C.blackbirdBronze,
+    roughness: 0.5,
+    metalness: 0.78,
+    texture: "copper-patina",
+    textureScale: [0.85, 0.85],
+    bumpMap: "copper-patina-bump",
+    bumpScale: 0.020,
+  };
+  const bronzeHi = std(C.blackbirdBronzeHi, 0.36, { metalness: 0.92 });
+  const bronzeShade = std(C.blackbirdBronzeShade, 0.96, { flatShading: true });
+  const billYellow = std(C.blackbirdBillYellow, 0.4, { metalness: 0.45 });
+  const billYellowHi = std(C.blackbirdBillYellowHi, 0.28, { metalness: 0.62 });
+  const billShade = std(C.blackbirdBillShade, 0.85, { flatShading: true });
+  const eyeRing = std(C.blackbirdEyeRing, 0.32, { metalness: 0.5 });
+  const eyeRingHi = std(C.blackbirdEyeRingHi, 0.22, { metalness: 0.62 });
+  const eyeObsidian = std(C.blackbirdEyeObsidian, 0.22, { metalness: 0.94 });
+  const eyeObsidianHi = std(C.blackbirdEyeHi, 0.24, { metalness: 0.96 });
+  const talon = std(C.blackbirdTalonDark, 0.85, { metalness: 0.3, flatShading: true });
+  const leaf = std(C.blackbirdLeaf, 0.35, { metalness: 0.88 });
+  const leafHi = std(C.blackbirdLeafHi, 0.24, { metalness: 0.94 });
+  const leafShade = std(C.blackbirdLeafShade, 0.85, { flatShading: true });
+  const worm = std(C.blackbirdWorm, 0.55, { metalness: 0.35 });
+  const wormHi = std(C.blackbirdWormHi, 0.4, { metalness: 0.55 });
+  const marble: MaterialDef = {
+    color: C.blackbirdPlinth,
+    roughness: 0.5,
+    metalness: 0.1,
+    texture: "marble",
+    textureScale: [1.5, 1.5],
+    bumpMap: "marble-bump",
+    bumpScale: 0.025,
+  };
+  const marbleShade = std(C.blackbirdPlinthShade, 0.95, { flatShading: true });
+  const parts: SceneNode[] = [];
+  // ── Fluted marble plinth — matches the rest of the bestiary marching line.
+  parts.push(
+    f.mesh("Blackbird Plinth Base", box(0.72, 0.14, 0.72), marble, {
+      position: [0, 0.07, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Blackbird Plinth Base Shade", box(0.66, 0.04, 0.66), marbleShade, {
+      position: [0, 0.16, 0],
+    }, { receiveShadow: true }),
+    f.mesh("Blackbird Plinth Shaft", box(0.46, 0.56, 0.46), marble, {
+      position: [0, 0.46, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Blackbird Plinth Cap", box(0.56, 0.06, 0.56), marble, {
+      position: [0, 0.77, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Blackbird Plinth Cap Hi", box(0.52, 0.022, 0.52), bronzeHi, {
+      position: [0, 0.812, 0],
+    }, { castShadow: false }),
+  );
+  for (let i = 0; i < 4; i++) {
+    const a = (i / 4) * Math.PI * 2;
+    const fx = Math.cos(a) * 0.235;
+    const fz = Math.sin(a) * 0.235;
+    parts.push(
+      f.mesh(`Blackbird Flute ${i}`, box(0.04, 0.46, 0.04), marbleShade, {
+        position: [fx, 0.46, fz],
+        rotation: [0, a, 0],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Two slim dark bronze legs anchoring the alert pose to the plinth cap.
+  const bodyY = 1.05;
+  for (const sx of [-1, 1]) {
+    parts.push(
+      f.mesh(`Blackbird Leg ${sx}`, cylinder(0.014, 0.016, 0.18, 8), bronzeShade, {
+        position: [sx * 0.05, 0.905, 0.02],
+      }, { castShadow: true, receiveShadow: true }),
+      // Small splayed talon foot pad.
+      f.mesh(`Blackbird Foot ${sx}`, cylinder(0.026, 0.024, 0.014, 6), bronzeShade, {
+        position: [sx * 0.05, 0.822, 0.04],
+        scale: [1.0, 1.0, 1.4],
+      }, { castShadow: false }),
+      // Three splayed talon claws (front two, one rear-hallux).
+      f.mesh(`Blackbird Talon ${sx} F`, cone(0.006, 0.022, 5), talon, {
+        position: [sx * 0.05, 0.818, 0.086],
+        rotation: [Math.PI / 2 + 0.4, 0, 0],
+      }, { castShadow: false }),
+      f.mesh(`Blackbird Talon ${sx} FL`, cone(0.005, 0.020, 5), talon, {
+        position: [sx * 0.05 + sx * 0.018, 0.818, 0.062],
+        rotation: [Math.PI / 2 + 0.36, sx * 0.5, 0],
+      }, { castShadow: false }),
+      f.mesh(`Blackbird Talon ${sx} B`, cone(0.005, 0.018, 5), talon, {
+        position: [sx * 0.05, 0.818, 0.006],
+        rotation: [-Math.PI / 2 - 0.35, 0, 0],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Slim polished brass fallen autumn leaf laid at the talons — a companion
+  //    trinket nodding to the blackbird's habit of scratching in leaf litter.
+  parts.push(
+    // Slim leaf blade — a flattened oval sitting flat on the plinth cap.
+    f.mesh("Blackbird Leaf", sphere(0.09, 12, 8), leaf, {
+      position: [-0.14, 0.82, 0.11],
+      scale: [1.15, 0.15, 0.75],
+      rotation: [0, -0.4, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter leaf-crown highlight for polished cast relief.
+    f.mesh("Blackbird Leaf Hi", box(0.10, 0.006, 0.06), leafHi, {
+      position: [-0.14, 0.828, 0.11],
+      rotation: [0, -0.4, 0],
+    }, { castShadow: false }),
+    // Slim darker leaf seam sliver along the underside for shadow relief.
+    f.mesh("Blackbird Leaf Shade", sphere(0.07, 10, 6), leafShade, {
+      position: [-0.14, 0.816, 0.11],
+      scale: [1.10, 0.08, 0.68],
+      rotation: [0, -0.4, 0],
+    }, { castShadow: false }),
+    // Slim brass leaf stem curling out of the blade root.
+    f.mesh("Blackbird Leaf Stem", cylinder(0.005, 0.005, 0.08, 6), leaf, {
+      position: [-0.20, 0.822, 0.08],
+      rotation: [0, -0.4, Math.PI / 2],
+    }, { castShadow: false }),
+    // Slim central vein raised along the blade crown.
+    f.mesh("Blackbird Leaf Vein", box(0.14, 0.006, 0.006), leafHi, {
+      position: [-0.14, 0.832, 0.11],
+      rotation: [0, -0.4, 0],
+    }, { castShadow: false }),
+  );
+  // ── Rounded upright body — the blackbird's slim compact trunk with a
+  //    slight side-cocked lean (the classic garden-scratching silhouette).
+  parts.push(
+    f.mesh("Blackbird Body", sphere(0.17, 14, 10), bronze, {
+      position: [0, bodyY, 0.02],
+      scale: [0.95, 1.10, 1.10],
+      rotation: [0, 0, 0.05],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter body highlight for polished cast relief.
+    f.mesh("Blackbird Body Hi", sphere(0.12, 10, 8), bronzeHi, {
+      position: [0.02, bodyY + 0.06, 0.06],
+      scale: [0.42, 0.48, 0.32],
+      rotation: [0, 0, 0.05],
+    }, { castShadow: false }),
+    // Slim darker body seam along the underside for shadow relief.
+    f.mesh("Blackbird Body Shade", sphere(0.11, 10, 8), bronzeShade, {
+      position: [0, bodyY - 0.10, 0.02],
+      scale: [0.78, 0.42, 0.55],
+    }, { castShadow: false }),
+  );
+  // ── Two folded compact wings tucked against the body flanks — a slim
+  //    primary-feather bar sliver near each wingtip and a darker underside
+  //    seam for folded-wing relief.
+  for (const sx of [-1, 1]) {
+    parts.push(
+      f.mesh(`Blackbird Wing ${sx}`, sphere(0.14, 10, 8), bronze, {
+        position: [sx * 0.115, bodyY + 0.00, 0.00],
+        scale: [0.32, 1.00, 0.90],
+        rotation: [0, sx * 0.18, sx * 0.10 + 0.05],
+      }, { castShadow: true, receiveShadow: true }),
+      // Slim primary-feather bar sliver near the wingtip.
+      f.mesh(`Blackbird Wing Primary ${sx}`, box(0.024, 0.008, 0.12), bronzeHi, {
+        position: [sx * 0.125, bodyY - 0.10, -0.04],
+        rotation: [0.24, sx * 0.18, sx * 0.10],
+      }, { castShadow: false }),
+      // Slim darker seam sliver along the folded wing underside.
+      f.mesh(`Blackbird Wing Shade ${sx}`, sphere(0.10, 8, 6), bronzeShade, {
+        position: [sx * 0.12, bodyY - 0.05, -0.02],
+        scale: [0.26, 0.70, 0.52],
+        rotation: [0, sx * 0.18, sx * 0.10],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Broad rounded head atop the body — cocked slightly to one side in
+  //    the classic alert scratching pose.
+  const headY = bodyY + 0.24;
+  const headZ = 0.09;
+  parts.push(
+    f.mesh("Blackbird Head", sphere(0.12, 14, 10), bronze, {
+      position: [0.015, headY, headZ],
+      scale: [0.98, 0.96, 1.02],
+      rotation: [0, 0.08, 0.08],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter head-crown highlight for polished cast relief.
+    f.mesh("Blackbird Head Hi", sphere(0.09, 10, 8), bronzeHi, {
+      position: [0.015, headY + 0.055, headZ - 0.01],
+      scale: [0.62, 0.30, 0.55],
+      rotation: [0, 0.08, 0.08],
+    }, { castShadow: false }),
+    // Slim darker chin seam sliver for shadow relief.
+    f.mesh("Blackbird Chin Shade", sphere(0.08, 8, 6), bronzeShade, {
+      position: [0.015, headY - 0.048, headZ + 0.04],
+      scale: [0.62, 0.32, 0.40],
+    }, { castShadow: false }),
+    // Slim tapered bright orange-yellow dagger bill (upper mandible) — the
+    // iconic male-blackbird field mark.
+    f.mesh("Blackbird Bill Upper", cone(0.022, 0.10, 6), billYellow, {
+      position: [0.015, headY + 0.005, headZ + 0.18],
+      rotation: [Math.PI / 2 + 0.22, 0, 0],
+      scale: [1.0, 1.0, 0.7],
+    }, { castShadow: true }),
+    // Lower mandible.
+    f.mesh("Blackbird Bill Lower", cone(0.019, 0.088, 6), billYellow, {
+      position: [0.015, headY - 0.018, headZ + 0.172],
+      rotation: [Math.PI / 2 + 0.30, 0, 0],
+      scale: [1.0, 1.0, 0.6],
+    }, { castShadow: true }),
+    // Slim brighter bill ridge highlight for polished enamel relief.
+    f.mesh("Blackbird Bill Ridge Hi", box(0.008, 0.005, 0.076), billYellowHi, {
+      position: [0.015, headY + 0.024, headZ + 0.16],
+      rotation: [-0.20, 0, 0],
+    }, { castShadow: false }),
+    // Slim darker seam along the bill tip for shadow relief.
+    f.mesh("Blackbird Bill Shade", cone(0.014, 0.028, 5), billShade, {
+      position: [0.015, headY - 0.006, headZ + 0.226],
+      rotation: [Math.PI / 2 + 0.28, 0, 0],
+    }, { castShadow: false }),
+    // Two glinting polished obsidian eye pips flanking the bill.
+    f.mesh("Blackbird Eye L", sphere(0.018, 10, 8), eyeObsidian, {
+      position: [-0.038, headY + 0.020, headZ + 0.070],
+    }, { castShadow: false }),
+    f.mesh("Blackbird Eye R", sphere(0.018, 10, 8), eyeObsidian, {
+      position: [0.062, headY + 0.020, headZ + 0.070],
+    }, { castShadow: false }),
+    // Bright yellow enamel eye rings around each eye — the second-iconic
+    // male-blackbird field mark.
+    f.mesh("Blackbird Eye Ring L", sphere(0.026, 10, 8), eyeRing, {
+      position: [-0.038, headY + 0.020, headZ + 0.066],
+      scale: [1.0, 1.0, 0.32],
+    }, { castShadow: false }),
+    f.mesh("Blackbird Eye Ring R", sphere(0.026, 10, 8), eyeRing, {
+      position: [0.062, headY + 0.020, headZ + 0.066],
+      scale: [1.0, 1.0, 0.32],
+    }, { castShadow: false }),
+    // Slim brighter eye-ring highlight for polished enamel relief.
+    f.mesh("Blackbird Eye Ring Hi L", box(0.026, 0.005, 0.006), eyeRingHi, {
+      position: [-0.038, headY + 0.036, headZ + 0.076],
+    }, { castShadow: false }),
+    f.mesh("Blackbird Eye Ring Hi R", box(0.026, 0.005, 0.006), eyeRingHi, {
+      position: [0.062, headY + 0.036, headZ + 0.076],
+    }, { castShadow: false }),
+    // Small glinting highlight on each eye for polished obsidian relief.
+    f.mesh("Blackbird Eye Hi L", sphere(0.007, 8, 6), eyeObsidianHi, {
+      position: [-0.033, headY + 0.028, headZ + 0.082],
+    }, { castShadow: false }),
+    f.mesh("Blackbird Eye Hi R", sphere(0.007, 8, 6), eyeObsidianHi, {
+      position: [0.068, headY + 0.028, headZ + 0.082],
+    }, { castShadow: false }),
+  );
+  // ── Slim polished brass earthworm dangling from the bill as a
+  //    captured prize — the blackbird's iconic garden hunting prize.
+  parts.push(
+    f.mesh("Blackbird Bill Worm A", cylinder(0.010, 0.010, 0.05, 8), worm, {
+      position: [0.015, headY - 0.030, headZ + 0.235],
+      rotation: [0.2, 0, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Blackbird Bill Worm B", cylinder(0.009, 0.010, 0.045, 8), worm, {
+      position: [0.02, headY - 0.070, headZ + 0.245],
+      rotation: [0.5, 0.2, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Blackbird Bill Worm C", cylinder(0.008, 0.009, 0.038, 8), worm, {
+      position: [0.01, headY - 0.108, headZ + 0.232],
+      rotation: [0.7, -0.2, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter highlight ribbon along the worm's crown.
+    f.mesh("Blackbird Bill Worm Hi", box(0.005, 0.004, 0.05), wormHi, {
+      position: [0.015, headY - 0.028, headZ + 0.238],
+      rotation: [0.2, 0, 0],
+    }, { castShadow: false }),
+    // Tapered worm tip.
+    f.mesh("Blackbird Bill Worm Tip", cone(0.008, 0.026, 6), worm, {
+      position: [0.005, headY - 0.140, headZ + 0.222],
+      rotation: [-0.7, -0.2, 0],
+    }, { castShadow: false }),
+  );
+  // ── Long square-fanned tail flicked back at the rear — the iconic
+  //    blackbird silhouette (longer and squarer than the robin's).
+  parts.push(
+    f.mesh("Blackbird Tail", box(0.11, 0.26, 0.05), bronze, {
+      position: [0, bodyY - 0.06, -0.20],
+      rotation: [0.24, 0, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter tail-crown highlight for polished cast relief.
+    f.mesh("Blackbird Tail Hi", box(0.06, 0.22, 0.008), bronzeHi, {
+      position: [0, bodyY - 0.03, -0.18],
+      rotation: [0.24, 0, 0],
+    }, { castShadow: false }),
+    // Slim darker fan sliver along the tail underside for shadow relief.
+    f.mesh("Blackbird Tail Shade", box(0.09, 0.22, 0.006), bronzeShade, {
+      position: [0, bodyY - 0.08, -0.22],
+      rotation: [0.24, 0, 0],
+    }, { castShadow: false }),
+    // Slim square-fanned tail tip flick at the rear.
+    f.mesh("Blackbird Tail Tip", box(0.11, 0.028, 0.05), bronzeShade, {
+      position: [0, bodyY + 0.02, -0.30],
+      rotation: [0.24, 0, 0],
+    }, { castShadow: false }),
+  );
+  // ── Slim engraved plaque tablet on the plinth's north face.
+  parts.push(
+    f.mesh("Blackbird Plaque", box(0.30, 0.10, 0.018), bronzeHi, {
+      position: [0, 0.50, -0.235],
+    }, { castShadow: false }),
+    f.mesh("Blackbird Plaque Bead L", sphere(0.012, 8, 6), bronzeHi, {
+      position: [-0.1, 0.50, -0.245],
+    }, { castShadow: false }),
+    f.mesh("Blackbird Plaque Bead C", sphere(0.012, 8, 6), bronzeHi, {
+      position: [0, 0.50, -0.245],
+    }, { castShadow: false }),
+    f.mesh("Blackbird Plaque Bead R", sphere(0.012, 8, 6), bronzeHi, {
+      position: [0.1, 0.50, -0.245],
+    }, { castShadow: false }),
+  );
+  return f.group("Blackbird Statue", parts, { position: pos });
+}
+
 export function buildDollhouseDocument(): DollhouseDocument {
   const f = new NodeFactory("dh");
   const treeKeepOut: KeepOut[] = [
@@ -43047,6 +43444,8 @@ export function buildDollhouseDocument(): DollhouseDocument {
     { x: ROOK_STATUE_POS[0], z: ROOK_STATUE_POS[2], r: 0.9 },
     // Fifty-fourth-pass keep-out — bronze European robin statue east of the rook on the back-east outside-fence lawn.
     { x: ROBIN_STATUE_POS[0], z: ROBIN_STATUE_POS[2], r: 0.9 },
+    // Fifty-fifth-pass keep-out — bronze Eurasian blackbird statue east of the robin on the back-east outside-fence lawn.
+    { x: BLACKBIRD_STATUE_POS[0], z: BLACKBIRD_STATUE_POS[2], r: 0.9 },
   ];
   const garden = f.group("Garden", [
     buildLawn(f),
@@ -43142,6 +43541,7 @@ export function buildDollhouseDocument(): DollhouseDocument {
     buildMagpieStatue(f, MAGPIE_STATUE_POS),
     buildRookStatue(f, ROOK_STATUE_POS),
     buildRobinStatue(f, ROBIN_STATUE_POS),
+    buildBlackbirdStatue(f, BLACKBIRD_STATUE_POS),
   ]);
   const meadow = buildBackMeadow(f);
   const orchard = buildSideOrchard(f);

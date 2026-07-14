@@ -1,6 +1,6 @@
 // Enhanced dollhouse model — a snapshot imported from
 // packages/editor/src/presets/, with incrementally enhanced meshes for the
-// house and its courtyard, layered over fifty-four enhancement passes.
+// house and its courtyard, layered over fifty-five enhancement passes.
 //   Pass 1 — courtyard: flower beds, path hedges, a slatted bench, a stone
 //   bird bath, a lamp post and a picket garden gate; house: a brick chimney,
 //   window dressing (shutters + flower boxes) and a tiled roof ridge.
@@ -1705,6 +1705,31 @@
 //   pips, pale enamel eye rings, brass gardening spade and brass earthworm
 //   read as soft enamel inlay against the bronze, and the plinth reuses
 //   the existing `marble` colour + bump pair for veined stone relief).
+//   Pass 55 — courtyard: a Victorian bronze Eurasian blackbird statue on a
+//   fluted marble pedestal, parked on the back-east outside-fence lawn east
+//   of the robin (at x=29.0) so it extends the marching line of marble-
+//   pedestal bestiary sentinels one more step eastward along the back
+//   perimeter — the blackbird stands upright on the plinth cap in an alert
+//   side-cocked pose (the classic garden-lawn scratching silhouette) with a
+//   glossy midnight-bronze body, a bright orange-yellow enamel dagger bill
+//   (the iconic male-blackbird field mark), matching bright yellow enamel
+//   eye rings around glinting polished obsidian eye pips on each side of
+//   the head, a broad rounded head crown, two folded compact wings tucked
+//   against the body flanks (each with a slim primary-feather bar sliver
+//   near the wingtip and a darker underside seam sliver for folded-wing
+//   relief), two slim dark bronze legs anchoring the pose to the plinth
+//   cap on splayed dark talons, a long square-fanned tail flicked back at
+//   the rear (the iconic blackbird silhouette), a slim polished brass
+//   fallen autumn leaf laid at the talons as a companion trinket (a nod
+//   to the blackbird's iconic garden habit of scratching in leaf litter
+//   for grubs and earthworms) and a slim polished brass earthworm
+//   dangling from the bill as a captured prize (the bronze body, head,
+//   wings, legs and tail reuse the existing `copper-patina` colour + bump
+//   pair tinted toward glossy midnight bronze for verdigris relief, the
+//   bright orange-yellow bill, bright yellow eye rings, obsidian eye
+//   pips, brass fallen autumn leaf and brass earthworm read as soft
+//   enamel inlay against the bronze, and the plinth reuses the existing
+//   `marble` colour + bump pair for veined stone relief).
 export { NodeFactory, mulberry32 } from "./builder.js";
 export {
   bakeBufferGeometry,
