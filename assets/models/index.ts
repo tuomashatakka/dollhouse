@@ -1730,6 +1730,43 @@
 //   pips, brass fallen autumn leaf and brass earthworm read as soft
 //   enamel inlay against the bronze, and the plinth reuses the existing
 //   `marble` colour + bump pair for veined stone relief).
+//   Pass 56 — courtyard: a Victorian bronze Eurasian jay statue on a
+//   fluted marble pedestal, parked on the back-east outside-fence lawn
+//   east of the blackbird (at x=30.5) so it extends the marching line
+//   of marble-pedestal bestiary sentinels one more step further east
+//   along the back perimeter — the jay perches upright on the plinth
+//   cap in an alert side-cocked pose with a warm pinkish-cinnamon body,
+//   two folded compact wings tucked against the body flanks each
+//   carrying the jay's iconic electric-blue barred wing panel (three
+//   cobalt-blue enamel bars alternating with dark bronze bars — the
+//   jay's most distinctive field mark) and a slim primary-feather bar
+//   sliver near each wingtip, a broad rounded head crown with pale-
+//   and-dark streaked crest feathers atop the head (the jay's
+//   signature streaked crown markings), a bold black moustache stripe
+//   running down from each bill corner along the throat sides (the
+//   iconic jay malar mark), a bright ivory throat panel between the
+//   moustache stripes, an ivory-bronze slightly hooked dagger bill
+//   with a small hook detail at the tip (the jay's distinctive corvid
+//   bill), two glinting polished obsidian eye pips ringed by pale
+//   enamel eye rings, a small bright white rump-patch sliver at the
+//   tail base (visible in flight as the jay flies away), a long dark
+//   black-bronze tail flicked back at the rear (contrasting with the
+//   blue wing panels), two slim dark bronze legs anchoring the pose
+//   to the plinth cap on splayed dark talons, and a slim polished
+//   brass acorn trinket (with a warm nutmeg-brown nut body, a darker
+//   cross-hatched cap crowning the nut and a small stem twig curling
+//   out of the cap base) cached at the talons as a companion trinket
+//   (a nod to the Eurasian jay's iconic garden habit of caching acorns
+//   for winter — a single jay caches thousands of acorns each autumn,
+//   quietly planting the next generation of oak trees in the process).
+//   The bronze body, head, wings, legs and tail reuse the existing
+//   `copper-patina` colour + bump pair tinted toward warm pinkish-
+//   cinnamon for verdigris relief, the electric-blue barred wing
+//   panels, ivory throat, black moustache stripes, streaked crown
+//   feathers, obsidian eye pips, pale eye rings, ivory bill and
+//   polished brass acorn read as soft enamel inlay against the
+//   bronze, and the plinth reuses the existing `marble` colour +
+//   bump pair for veined stone relief.
 export { NodeFactory, mulberry32 } from "./builder.js";
 export {
   bakeBufferGeometry,
