@@ -22,27 +22,43 @@ import {
  *
  * This module is a snapshot of packages/editor/src/presets/dollhouse.ts with
  * incrementally enhanced meshes — see {@link buildDollhouseDocument}. The
- * latest enhancement (pass 55) extends the back-east outside-fence bestiary
- * line one step further east past the robin (at x=27.5) with a companion
- * Victorian bronze Eurasian blackbird statue on a fluted marble pedestal
- * (a slim upright alert side-cocked pose at x=29.0 with a glossy midnight-
- * bronze body, a bright orange-yellow enamel dagger bill (the iconic male-
- * blackbird field mark), matching bright yellow enamel eye rings around
- * glinting polished obsidian eye pips, a broad rounded head crown, two
- * folded compact wings tucked against the flanks with a slim primary-
- * feather bar sliver near each wingtip, two slim dark bronze legs anchoring
- * the pose to the plinth cap on splayed talons, a long square-fanned tail
- * flicked back at the rear in the iconic blackbird silhouette, a slim
- * polished brass fallen autumn leaf laid at the talons as a companion
- * trinket (nodding to the blackbird's iconic garden habit of scratching in
- * leaf litter for grubs) and a slim polished brass earthworm dangling from
- * the bill as a captured prize — the bronze body, head, wings, legs and
- * tail reuse the existing `copper-patina` colour + bump pair tinted toward
- * glossy midnight bronze so the verdigris reads as crusted relief on the
- * cast metal, the bright orange-yellow bill, bright yellow eye rings,
- * obsidian eye pips, brass autumn leaf and brass earthworm read as soft
- * enamel inlay against the bronze, and the plinth reuses the existing
- * `marble` colour + bump pair so the stone reads with veined relief).
+ * latest enhancement (pass 56) extends the back-east outside-fence bestiary
+ * line one more step further east past the blackbird (at x=29.0) with a
+ * companion Victorian bronze Eurasian jay statue on a fluted marble
+ * pedestal (an alert side-cocked upright pose at x=30.5 with a warm
+ * pinkish-cinnamon body, two folded compact wings each carrying the
+ * jay's iconic electric-blue barred wing panel (three cobalt-blue enamel
+ * bars alternating with dark bronze bars — the jay's most distinctive
+ * field mark) and a slim primary-feather bar sliver near each wingtip, a
+ * broad rounded head crown with pale-and-dark streaked crest feathers, a
+ * bold black moustache stripe running down from each bill corner framing
+ * an ivory throat panel, an ivory-bronze slightly hooked dagger bill with
+ * a small hook detail at the tip, two glinting polished obsidian eye pips
+ * ringed by pale enamel eye rings, a small white rump-patch sliver at the
+ * tail base (visible in flight), a long dark black-bronze tail flicked
+ * back at the rear, two slim dark bronze legs anchoring the pose to the
+ * plinth cap on splayed dark talons, and a slim polished brass acorn
+ * trinket (with a warm nutmeg-brown nut body and a darker cross-hatched
+ * cap crowned by a small stem twig) cached at the talons as a companion
+ * trinket (a nod to the Eurasian jay's iconic garden habit of caching
+ * acorns for winter — a single jay caches thousands of acorns each
+ * autumn, quietly planting the next generation of oak trees in the
+ * process). The bronze body, head, wings, legs and tail reuse the
+ * existing `copper-patina` colour + bump pair tinted toward warm
+ * pinkish-cinnamon so the verdigris reads as crusted relief on the cast
+ * metal, the electric-blue barred wing panels, ivory throat, black
+ * moustache stripes, streaked crown feathers, obsidian eye pips, pale
+ * eye rings, ivory bill and polished brass acorn read as soft enamel
+ * inlay against the bronze, and the plinth reuses the existing `marble`
+ * colour + bump pair so the stone reads with veined relief.
+ * Pass 55 added the Victorian bronze Eurasian blackbird statue on a
+ * fluted marble pedestal (a slim upright alert side-cocked pose at
+ * x=29.0 with a glossy midnight-bronze body, a bright orange-yellow
+ * enamel dagger bill, matching bright yellow enamel eye rings around
+ * glinting polished obsidian eye pips, folded compact wings, a long
+ * square-fanned tail, a slim brass fallen autumn-leaf trinket at the
+ * talons and a slim brass earthworm dangling from the bill as a
+ * captured prize).
  * Pass 54 added the Victorian bronze European robin statue on a fluted
  * marble pedestal (a small perky upright pose at x=27.5 with a rounded
  * warm-bronze body, a
@@ -2782,6 +2798,43 @@ const ROBIN_STATUE_POS: [number, number, number] = [27.5, 0, -5.5];
 const BLACKBIRD_STATUE_POS: [number, number, number] = [29.0, 0, -5.5];
 
 /**
+ * Fifty-sixth-pass courtyard prop — a Victorian bronze Eurasian jay
+ * statue on a fluted marble pedestal, parked on the back-east outside-
+ * fence lawn east of the blackbird (at x=30.5) so it extends the marching
+ * line of marble-pedestal bestiary sentinels one more step further east
+ * along the back perimeter. The jay perches upright on the plinth cap
+ * in an alert side-cocked pose with a warm pinkish-cinnamon body, a
+ * broad rounded head crown with pale-and-dark streaked crown feathers
+ * (the jay's signature crest markings), a bold black moustache stripe
+ * running from the bill corner down along the throat sides (the iconic
+ * jay field mark), a bright ivory throat panel between the moustache
+ * stripes, an ivory-bronze slightly hooked dagger bill, two glinting
+ * polished obsidian eye pips ringed by pale enamel eye rings, two
+ * folded compact wings tucked against the body flanks each carrying
+ * the jay's iconic electric-blue barred wing panel (three cobalt-blue
+ * enamel bars alternating with dark bronze bars — the jay's most
+ * distinctive field mark) and a slim primary-feather bar sliver near
+ * each wingtip, a small white rump-patch sliver at the tail base
+ * (visible in flight), a long dark black-bronze tail flicked back at
+ * the rear, two slim dark bronze legs anchoring the pose to the plinth
+ * cap on splayed dark talons, and a slim polished brass acorn trinket
+ * (with a warm nutmeg-brown nut body and a darker cross-hatched cap)
+ * cached at the talons as a companion trinket (a nod to the Eurasian
+ * jay's iconic garden habit of caching acorns for winter — a single
+ * jay caches thousands of acorns each autumn, planting the next
+ * generation of oak trees in the process). The bronze body, head,
+ * wings, legs and tail reuse the existing `copper-patina` colour +
+ * bump pair tinted toward warm pinkish-cinnamon so the verdigris
+ * reads as crusted relief on the cast metal, the electric-blue barred
+ * wing panels, ivory throat, black moustache stripes, streaked crown
+ * feathers, obsidian eye pips, pale eye rings, ivory bill and polished
+ * brass acorn read as soft enamel inlay against the bronze, and the
+ * plinth reuses the existing `marble` colour + bump pair so the stone
+ * reads with veined relief.
+ */
+const JAY_STATUE_POS: [number, number, number] = [30.5, 0, -5.5];
+
+/**
  * Forty-ninth-pass house detail — a polished brass Victorian umbrella
  * stand parked on the porch apron just west of the doormat as a mirror
  * companion to the boot scraper, so returning walkers can slot away
@@ -4858,6 +4911,51 @@ const C = {
   blackbirdWormHi: "#f4b884",
   blackbirdPlinth: "#ede2d0",
   blackbirdPlinthShade: "#a89776",
+  // Fifty-sixth-pass palette — a Victorian bronze Eurasian jay statue on
+  // a fluted marble pedestal at the back-east outside-fence lawn (x=30.5)
+  // east of the blackbird, extending the marching line of marble-pedestal
+  // bestiary sentinels one more step east along the back perimeter.
+  // The jay's body reuses the copper-patina bronze palette tinted toward
+  // a warm pinkish-cinnamon cast, with two electric-blue enamel wing
+  // panels (the jay's most iconic field mark) barred with dark bronze
+  // primary feathers, a pale streaked crown, a bold black moustache
+  // stripe, an ivory throat panel, an ivory-bronze slightly hooked
+  // dagger bill, glinting polished obsidian eye pips ringed by pale
+  // enamel eye rings, a slim white rump-patch sliver at the tail base,
+  // a long dark black-bronze tail plume, and a slim polished brass
+  // acorn (with a nutmeg-brown nut body and a darker cross-hatched cap)
+  // cached at the talons as a companion trinket (a nod to the Eurasian
+  // jay's iconic habit of caching acorns for winter and quietly planting
+  // the next generation of oak trees).
+  jayBronze: "#c88264",
+  jayBronzeHi: "#f4b48c",
+  jayBronzeShade: "#7a4830",
+  jayWingBlue: "#2870d8",
+  jayWingBlueHi: "#68a8ff",
+  jayWingBlueDark: "#0a3080",
+  jayWingBar: "#0a0808",
+  jayBillIvory: "#d8c090",
+  jayBillIvoryHi: "#f4e0b0",
+  jayBillShade: "#785a34",
+  jayEyeObsidian: "#0a0808",
+  jayEyeHi: "#b8a8d0",
+  jayEyeRing: "#d0d4b8",
+  jayEyeRingHi: "#f4f0d8",
+  jayTalonDark: "#080606",
+  jayMoustacheBlack: "#0a0808",
+  jayCrownStreak: "#f0e8d4",
+  jayCrownDark: "#3a2820",
+  jayThroatWhite: "#f4ecd8",
+  jayRumpWhite: "#f4ecd8",
+  jayTailBlack: "#181214",
+  jayTailBlackHi: "#403038",
+  jayAcorn: "#a86834",
+  jayAcornHi: "#d89860",
+  jayAcornShade: "#5c3820",
+  jayAcornCap: "#4c3018",
+  jayAcornCapHi: "#7a5030",
+  jayPlinth: "#ede2d0",
+  jayPlinthShade: "#a89776",
 } as const;
 
 const std = (color: string, roughness = 0.7, extra: Partial<MaterialDef> = {}): MaterialDef => ({
@@ -43305,6 +43403,405 @@ function buildBlackbirdStatue(f: NodeFactory, pos: [number, number, number]): Sc
   return f.group("Blackbird Statue", parts, { position: pos });
 }
 
+/**
+ * Fifty-sixth-pass — a Victorian bronze Eurasian jay statue on a fluted
+ * marble pedestal, parked at the back-east outside-fence bestiary
+ * marching line at x=30.5. An alert side-cocked upright pose with a
+ * warm pinkish-cinnamon body, two electric-blue enamel wing panels
+ * (the jay's most iconic field mark) barred with dark bronze primary
+ * feathers, a streaked crown with pale-and-dark feather markings, a
+ * bold black moustache stripe framing an ivory throat panel, an
+ * ivory-bronze slightly hooked dagger bill, glinting polished obsidian
+ * eye pips ringed by pale enamel eye rings, a white rump-patch sliver
+ * at the tail base, a long dark black-bronze tail plume, and a slim
+ * polished brass acorn trinket cached at the talons as a nod to the
+ * jay's iconic winter-caching habit.
+ */
+function buildJayStatue(f: NodeFactory, pos: [number, number, number]): SceneNode {
+  const bronze: MaterialDef = {
+    color: C.jayBronze,
+    roughness: 0.5,
+    metalness: 0.72,
+    texture: "copper-patina",
+    textureScale: [0.85, 0.85],
+    bumpMap: "copper-patina-bump",
+    bumpScale: 0.020,
+  };
+  const bronzeHi = std(C.jayBronzeHi, 0.36, { metalness: 0.85 });
+  const bronzeShade = std(C.jayBronzeShade, 0.94, { flatShading: true });
+  const wingBlue = std(C.jayWingBlue, 0.34, { metalness: 0.62 });
+  const wingBlueHi = std(C.jayWingBlueHi, 0.24, { metalness: 0.78 });
+  const wingBlueDark = std(C.jayWingBlueDark, 0.5, { metalness: 0.55 });
+  const wingBar = std(C.jayWingBar, 0.9, { metalness: 0.3, flatShading: true });
+  const billIvory = std(C.jayBillIvory, 0.55, { metalness: 0.25 });
+  const billIvoryHi = std(C.jayBillIvoryHi, 0.4, { metalness: 0.4 });
+  const billShade = std(C.jayBillShade, 0.9, { flatShading: true });
+  const eyeObsidian = std(C.jayEyeObsidian, 0.22, { metalness: 0.94 });
+  const eyeObsidianHi = std(C.jayEyeHi, 0.24, { metalness: 0.96 });
+  const eyeRing = std(C.jayEyeRing, 0.55, { metalness: 0.28 });
+  const eyeRingHi = std(C.jayEyeRingHi, 0.4, { metalness: 0.42 });
+  const talon = std(C.jayTalonDark, 0.85, { metalness: 0.3, flatShading: true });
+  const moustache = std(C.jayMoustacheBlack, 0.9, { metalness: 0.35, flatShading: true });
+  const crownStreak = std(C.jayCrownStreak, 0.55, { metalness: 0.28 });
+  const crownDark = std(C.jayCrownDark, 0.88, { metalness: 0.35, flatShading: true });
+  const throatWhite = std(C.jayThroatWhite, 0.55, { metalness: 0.24 });
+  const rumpWhite = std(C.jayRumpWhite, 0.55, { metalness: 0.24 });
+  const tailBlack = std(C.jayTailBlack, 0.6, { metalness: 0.5, flatShading: true });
+  const tailBlackHi = std(C.jayTailBlackHi, 0.4, { metalness: 0.62 });
+  const acorn = std(C.jayAcorn, 0.45, { metalness: 0.82 });
+  const acornHi = std(C.jayAcornHi, 0.32, { metalness: 0.92 });
+  const acornShade = std(C.jayAcornShade, 0.88, { flatShading: true });
+  const acornCap = std(C.jayAcornCap, 0.6, { metalness: 0.72 });
+  const acornCapHi = std(C.jayAcornCapHi, 0.4, { metalness: 0.86 });
+  const marble: MaterialDef = {
+    color: C.jayPlinth,
+    roughness: 0.5,
+    metalness: 0.1,
+    texture: "marble",
+    textureScale: [1.5, 1.5],
+    bumpMap: "marble-bump",
+    bumpScale: 0.025,
+  };
+  const marbleShade = std(C.jayPlinthShade, 0.95, { flatShading: true });
+  const parts: SceneNode[] = [];
+  // ── Fluted marble plinth — matches the rest of the bestiary marching line.
+  parts.push(
+    f.mesh("Jay Plinth Base", box(0.72, 0.14, 0.72), marble, {
+      position: [0, 0.07, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Jay Plinth Base Shade", box(0.66, 0.04, 0.66), marbleShade, {
+      position: [0, 0.16, 0],
+    }, { receiveShadow: true }),
+    f.mesh("Jay Plinth Shaft", box(0.46, 0.56, 0.46), marble, {
+      position: [0, 0.46, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Jay Plinth Cap", box(0.56, 0.06, 0.56), marble, {
+      position: [0, 0.77, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Jay Plinth Cap Hi", box(0.52, 0.022, 0.52), bronzeHi, {
+      position: [0, 0.812, 0],
+    }, { castShadow: false }),
+  );
+  for (let i = 0; i < 4; i++) {
+    const a = (i / 4) * Math.PI * 2;
+    const fx = Math.cos(a) * 0.235;
+    const fz = Math.sin(a) * 0.235;
+    parts.push(
+      f.mesh(`Jay Flute ${i}`, box(0.04, 0.46, 0.04), marbleShade, {
+        position: [fx, 0.46, fz],
+        rotation: [0, a, 0],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Two slim dark bronze legs anchoring the alert pose to the plinth cap.
+  const bodyY = 1.05;
+  for (const sx of [-1, 1]) {
+    parts.push(
+      f.mesh(`Jay Leg ${sx}`, cylinder(0.014, 0.016, 0.18, 8), bronzeShade, {
+        position: [sx * 0.05, 0.905, 0.02],
+      }, { castShadow: true, receiveShadow: true }),
+      // Small splayed talon foot pad.
+      f.mesh(`Jay Foot ${sx}`, cylinder(0.026, 0.024, 0.014, 6), bronzeShade, {
+        position: [sx * 0.05, 0.822, 0.04],
+        scale: [1.0, 1.0, 1.4],
+      }, { castShadow: false }),
+      // Three splayed talon claws (front two, one rear-hallux).
+      f.mesh(`Jay Talon ${sx} F`, cone(0.006, 0.022, 5), talon, {
+        position: [sx * 0.05, 0.818, 0.086],
+        rotation: [Math.PI / 2 + 0.4, 0, 0],
+      }, { castShadow: false }),
+      f.mesh(`Jay Talon ${sx} FL`, cone(0.005, 0.020, 5), talon, {
+        position: [sx * 0.05 + sx * 0.018, 0.818, 0.062],
+        rotation: [Math.PI / 2 + 0.36, sx * 0.5, 0],
+      }, { castShadow: false }),
+      f.mesh(`Jay Talon ${sx} B`, cone(0.005, 0.018, 5), talon, {
+        position: [sx * 0.05, 0.818, 0.006],
+        rotation: [-Math.PI / 2 - 0.35, 0, 0],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Slim polished brass acorn cached at the talons — a companion trinket
+  //    nodding to the jay's iconic garden habit of caching acorns for winter.
+  parts.push(
+    // Rounded nutmeg-brown acorn nut body.
+    f.mesh("Jay Acorn Body", sphere(0.06, 12, 10), acorn, {
+      position: [-0.15, 0.855, 0.12],
+      scale: [1.0, 1.2, 1.0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter acorn highlight for polished cast relief.
+    f.mesh("Jay Acorn Hi", sphere(0.04, 10, 8), acornHi, {
+      position: [-0.14, 0.885, 0.13],
+      scale: [0.55, 0.55, 0.42],
+    }, { castShadow: false }),
+    // Slim darker acorn seam for shadow relief.
+    f.mesh("Jay Acorn Shade", sphere(0.04, 10, 8), acornShade, {
+      position: [-0.155, 0.825, 0.115],
+      scale: [0.72, 0.42, 0.62],
+    }, { castShadow: false }),
+    // Dark cross-hatched acorn cap (cupule) crowning the nut.
+    f.mesh("Jay Acorn Cap", sphere(0.062, 12, 8), acornCap, {
+      position: [-0.15, 0.910, 0.12],
+      scale: [1.0, 0.55, 1.0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Small crown bead atop the cap.
+    f.mesh("Jay Acorn Cap Nub", cone(0.010, 0.020, 6), acornCapHi, {
+      position: [-0.15, 0.945, 0.12],
+    }, { castShadow: false }),
+    // Slim brighter cap-crown highlight for polished cast relief.
+    f.mesh("Jay Acorn Cap Hi", box(0.04, 0.005, 0.036), acornCapHi, {
+      position: [-0.14, 0.928, 0.13],
+    }, { castShadow: false }),
+    // Tiny stem twig curling out of the base of the acorn cap.
+    f.mesh("Jay Acorn Stem", cylinder(0.004, 0.004, 0.028, 6), acornCap, {
+      position: [-0.155, 0.948, 0.10],
+      rotation: [0.4, 0, 0.3],
+    }, { castShadow: false }),
+  );
+  // ── Rounded upright body — the jay's slim compact trunk with a slight
+  //    side-cocked lean (the classic alert perched silhouette).
+  parts.push(
+    f.mesh("Jay Body", sphere(0.18, 14, 10), bronze, {
+      position: [0, bodyY, 0.02],
+      scale: [0.98, 1.10, 1.10],
+      rotation: [0, 0, 0.04],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter body highlight for polished cast relief.
+    f.mesh("Jay Body Hi", sphere(0.13, 10, 8), bronzeHi, {
+      position: [0.02, bodyY + 0.06, 0.06],
+      scale: [0.44, 0.50, 0.34],
+      rotation: [0, 0, 0.04],
+    }, { castShadow: false }),
+    // Slim darker body seam along the underside for shadow relief.
+    f.mesh("Jay Body Shade", sphere(0.12, 10, 8), bronzeShade, {
+      position: [0, bodyY - 0.10, 0.02],
+      scale: [0.80, 0.42, 0.55],
+    }, { castShadow: false }),
+    // Bright white rump-patch sliver at the tail base — a jay field mark
+    // visible in flight (banded between the folded wings and the tail).
+    f.mesh("Jay Rump Patch", sphere(0.10, 10, 8), rumpWhite, {
+      position: [0, bodyY - 0.06, -0.12],
+      scale: [0.68, 0.34, 0.42],
+    }, { castShadow: false }),
+    // Slim brighter rump-patch highlight for polished enamel relief.
+    f.mesh("Jay Rump Patch Hi", box(0.10, 0.006, 0.05), eyeRingHi, {
+      position: [0, bodyY - 0.03, -0.12],
+    }, { castShadow: false }),
+  );
+  // ── Two folded compact wings tucked against the body flanks — each
+  //    carrying the iconic electric-blue barred wing panel (three cobalt
+  //    bars alternating with dark bronze bars) as the jay's signature
+  //    field mark, and a slim primary-feather bar sliver near the wingtip.
+  for (const sx of [-1, 1]) {
+    parts.push(
+      f.mesh(`Jay Wing ${sx}`, sphere(0.15, 10, 8), bronze, {
+        position: [sx * 0.12, bodyY + 0.00, 0.00],
+        scale: [0.32, 1.05, 0.92],
+        rotation: [0, sx * 0.18, sx * 0.10 + 0.05],
+      }, { castShadow: true, receiveShadow: true }),
+      // Cobalt-blue enamel wing panel — the jay's iconic field mark.
+      f.mesh(`Jay Wing Blue ${sx}`, box(0.030, 0.10, 0.08), wingBlue, {
+        position: [sx * 0.135, bodyY + 0.02, 0.02],
+        rotation: [0, sx * 0.18, sx * 0.10 + 0.05],
+      }, { castShadow: false }),
+      // Three cobalt-blue enamel bars barred with dark bronze — the jay's
+      // most distinctive wing marking.
+      f.mesh(`Jay Wing Bar A ${sx}`, box(0.028, 0.010, 0.084), wingBar, {
+        position: [sx * 0.137, bodyY + 0.045, 0.02],
+        rotation: [0, sx * 0.18, sx * 0.10 + 0.05],
+      }, { castShadow: false }),
+      f.mesh(`Jay Wing Bar B ${sx}`, box(0.028, 0.010, 0.084), wingBar, {
+        position: [sx * 0.137, bodyY + 0.020, 0.02],
+        rotation: [0, sx * 0.18, sx * 0.10 + 0.05],
+      }, { castShadow: false }),
+      f.mesh(`Jay Wing Bar C ${sx}`, box(0.028, 0.010, 0.084), wingBar, {
+        position: [sx * 0.137, bodyY - 0.005, 0.02],
+        rotation: [0, sx * 0.18, sx * 0.10 + 0.05],
+      }, { castShadow: false }),
+      // Slim brighter blue-panel highlight for polished enamel relief.
+      f.mesh(`Jay Wing Blue Hi ${sx}`, box(0.020, 0.010, 0.072), wingBlueHi, {
+        position: [sx * 0.140, bodyY + 0.055, 0.02],
+        rotation: [0, sx * 0.18, sx * 0.10 + 0.05],
+      }, { castShadow: false }),
+      // Slim darker blue-panel seam sliver for shadow relief.
+      f.mesh(`Jay Wing Blue Shade ${sx}`, box(0.020, 0.006, 0.070), wingBlueDark, {
+        position: [sx * 0.135, bodyY - 0.028, 0.02],
+        rotation: [0, sx * 0.18, sx * 0.10 + 0.05],
+      }, { castShadow: false }),
+      // Slim primary-feather bar sliver near the wingtip (dark bronze).
+      f.mesh(`Jay Wing Primary ${sx}`, box(0.024, 0.008, 0.12), bronzeShade, {
+        position: [sx * 0.125, bodyY - 0.11, -0.05],
+        rotation: [0.24, sx * 0.18, sx * 0.10],
+      }, { castShadow: false }),
+      // Slim darker seam sliver along the folded wing underside for relief.
+      f.mesh(`Jay Wing Shade ${sx}`, sphere(0.10, 8, 6), bronzeShade, {
+        position: [sx * 0.13, bodyY - 0.05, -0.02],
+        scale: [0.26, 0.72, 0.54],
+        rotation: [0, sx * 0.18, sx * 0.10],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Broad rounded head atop the body — cocked slightly to one side in
+  //    the classic alert perched pose, crowned by pale-and-dark streaked
+  //    crest feathers (the jay's signature streaked crown markings).
+  const headY = bodyY + 0.24;
+  const headZ = 0.09;
+  parts.push(
+    f.mesh("Jay Head", sphere(0.125, 14, 10), bronze, {
+      position: [0.015, headY, headZ],
+      scale: [0.98, 0.96, 1.02],
+      rotation: [0, 0.08, 0.08],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter head-crown highlight for polished cast relief.
+    f.mesh("Jay Head Hi", sphere(0.09, 10, 8), bronzeHi, {
+      position: [0.015, headY + 0.055, headZ - 0.01],
+      scale: [0.64, 0.32, 0.56],
+      rotation: [0, 0.08, 0.08],
+    }, { castShadow: false }),
+    // Bright ivory throat panel between the moustache stripes — a jay
+    // field mark below the bill.
+    f.mesh("Jay Throat", sphere(0.10, 10, 8), throatWhite, {
+      position: [0.015, headY - 0.070, headZ + 0.075],
+      scale: [0.68, 0.44, 0.52],
+    }, { castShadow: false }),
+    // Slim brighter throat-crown highlight for polished enamel relief.
+    f.mesh("Jay Throat Hi", box(0.06, 0.005, 0.05), eyeRingHi, {
+      position: [0.015, headY - 0.058, headZ + 0.108],
+    }, { castShadow: false }),
+    // Slim darker chin seam sliver for shadow relief.
+    f.mesh("Jay Chin Shade", sphere(0.08, 8, 6), bronzeShade, {
+      position: [0.015, headY - 0.056, headZ + 0.04],
+      scale: [0.60, 0.30, 0.40],
+    }, { castShadow: false }),
+  );
+  // ── Streaked crown feathers — three pale-and-dark streak slivers atop
+  //    the head crown reading as the jay's signature crown markings.
+  for (const [fx, fz, tint] of [
+    [-0.030, 0.020, "pale"],
+    [0.010, 0.045, "dark"],
+    [0.050, 0.020, "pale"],
+    [-0.005, 0.015, "dark"],
+    [0.035, -0.010, "pale"],
+  ] as const) {
+    parts.push(
+      f.mesh(`Jay Crown Streak ${fx}`, box(0.010, 0.005, 0.030),
+        tint === "pale" ? crownStreak : crownDark, {
+          position: [0.015 + fx, headY + 0.108, headZ + fz],
+          rotation: [0, 0.08, 0.08],
+        }, { castShadow: false }),
+    );
+  }
+  // ── Bold black moustache stripes framing the ivory throat — the jay's
+  //    iconic malar (moustache) markings running down from the bill corner.
+  for (const sx of [-1, 1]) {
+    parts.push(
+      f.mesh(`Jay Moustache ${sx}`, box(0.014, 0.052, 0.030), moustache, {
+        position: [sx * 0.048, headY - 0.038, headZ + 0.12],
+        rotation: [0, 0.08, sx * 0.15],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Slim tapered ivory-bronze slightly hooked dagger bill (upper +
+  //    lower mandibles), with an ivory bill highlight for polished enamel
+  //    relief and a darker tip for shadow relief.
+  parts.push(
+    f.mesh("Jay Bill Upper", cone(0.022, 0.11, 6), billIvory, {
+      position: [0.015, headY + 0.005, headZ + 0.185],
+      rotation: [Math.PI / 2 + 0.24, 0, 0],
+      scale: [1.0, 1.0, 0.68],
+    }, { castShadow: true }),
+    // Lower mandible.
+    f.mesh("Jay Bill Lower", cone(0.019, 0.095, 6), billIvory, {
+      position: [0.015, headY - 0.022, headZ + 0.176],
+      rotation: [Math.PI / 2 + 0.32, 0, 0],
+      scale: [1.0, 1.0, 0.60],
+    }, { castShadow: true }),
+    // Slim brighter bill ridge highlight for polished enamel relief.
+    f.mesh("Jay Bill Ridge Hi", box(0.008, 0.005, 0.08), billIvoryHi, {
+      position: [0.015, headY + 0.026, headZ + 0.166],
+      rotation: [-0.22, 0, 0],
+    }, { castShadow: false }),
+    // Slim darker seam along the bill tip for shadow relief and a small
+    // hook detail at the tip (the jay's slightly hooked corvid bill).
+    f.mesh("Jay Bill Shade", cone(0.014, 0.032, 5), billShade, {
+      position: [0.015, headY - 0.006, headZ + 0.238],
+      rotation: [Math.PI / 2 + 0.34, 0, 0],
+    }, { castShadow: false }),
+    f.mesh("Jay Bill Hook", cone(0.008, 0.014, 5), billShade, {
+      position: [0.015, headY - 0.024, headZ + 0.246],
+      rotation: [Math.PI / 2 + 0.65, 0, 0],
+    }, { castShadow: false }),
+    // Two glinting polished obsidian eye pips flanking the bill.
+    f.mesh("Jay Eye L", sphere(0.019, 10, 8), eyeObsidian, {
+      position: [-0.040, headY + 0.020, headZ + 0.072],
+    }, { castShadow: false }),
+    f.mesh("Jay Eye R", sphere(0.019, 10, 8), eyeObsidian, {
+      position: [0.064, headY + 0.020, headZ + 0.072],
+    }, { castShadow: false }),
+    // Pale enamel eye rings around each eye for polished cast relief.
+    f.mesh("Jay Eye Ring L", sphere(0.026, 10, 8), eyeRing, {
+      position: [-0.040, headY + 0.020, headZ + 0.068],
+      scale: [1.0, 1.0, 0.32],
+    }, { castShadow: false }),
+    f.mesh("Jay Eye Ring R", sphere(0.026, 10, 8), eyeRing, {
+      position: [0.064, headY + 0.020, headZ + 0.068],
+      scale: [1.0, 1.0, 0.32],
+    }, { castShadow: false }),
+    // Slim brighter eye-ring highlight for polished enamel relief.
+    f.mesh("Jay Eye Ring Hi L", box(0.026, 0.005, 0.006), eyeRingHi, {
+      position: [-0.040, headY + 0.036, headZ + 0.078],
+    }, { castShadow: false }),
+    f.mesh("Jay Eye Ring Hi R", box(0.026, 0.005, 0.006), eyeRingHi, {
+      position: [0.064, headY + 0.036, headZ + 0.078],
+    }, { castShadow: false }),
+    // Small glinting highlight on each eye for polished obsidian relief.
+    f.mesh("Jay Eye Hi L", sphere(0.007, 8, 6), eyeObsidianHi, {
+      position: [-0.035, headY + 0.028, headZ + 0.084],
+    }, { castShadow: false }),
+    f.mesh("Jay Eye Hi R", sphere(0.007, 8, 6), eyeObsidianHi, {
+      position: [0.070, headY + 0.028, headZ + 0.084],
+    }, { castShadow: false }),
+  );
+  // ── Long dark black-bronze tail plume flicked back at the rear — the
+  //    jay's iconic contrasting dark tail behind the blue wing panels.
+  parts.push(
+    f.mesh("Jay Tail", box(0.10, 0.28, 0.045), tailBlack, {
+      position: [0, bodyY - 0.07, -0.22],
+      rotation: [0.24, 0, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter tail-crown highlight for polished cast relief.
+    f.mesh("Jay Tail Hi", box(0.06, 0.22, 0.008), tailBlackHi, {
+      position: [0, bodyY - 0.03, -0.20],
+      rotation: [0.24, 0, 0],
+    }, { castShadow: false }),
+    // Slim darker fan sliver along the tail underside for shadow relief.
+    f.mesh("Jay Tail Shade", box(0.09, 0.24, 0.006), bronzeShade, {
+      position: [0, bodyY - 0.09, -0.24],
+      rotation: [0.24, 0, 0],
+    }, { castShadow: false }),
+    // Slim square-fanned tail tip flick at the rear.
+    f.mesh("Jay Tail Tip", box(0.10, 0.028, 0.045), tailBlack, {
+      position: [0, bodyY + 0.02, -0.32],
+      rotation: [0.24, 0, 0],
+    }, { castShadow: false }),
+  );
+  // ── Slim engraved plaque tablet on the plinth's north face.
+  parts.push(
+    f.mesh("Jay Plaque", box(0.30, 0.10, 0.018), bronzeHi, {
+      position: [0, 0.50, -0.235],
+    }, { castShadow: false }),
+    f.mesh("Jay Plaque Bead L", sphere(0.012, 8, 6), bronzeHi, {
+      position: [-0.1, 0.50, -0.245],
+    }, { castShadow: false }),
+    f.mesh("Jay Plaque Bead C", sphere(0.012, 8, 6), bronzeHi, {
+      position: [0, 0.50, -0.245],
+    }, { castShadow: false }),
+    f.mesh("Jay Plaque Bead R", sphere(0.012, 8, 6), bronzeHi, {
+      position: [0.1, 0.50, -0.245],
+    }, { castShadow: false }),
+  );
+  return f.group("Jay Statue", parts, { position: pos });
+}
+
 export function buildDollhouseDocument(): DollhouseDocument {
   const f = new NodeFactory("dh");
   const treeKeepOut: KeepOut[] = [
@@ -43446,6 +43943,8 @@ export function buildDollhouseDocument(): DollhouseDocument {
     { x: ROBIN_STATUE_POS[0], z: ROBIN_STATUE_POS[2], r: 0.9 },
     // Fifty-fifth-pass keep-out — bronze Eurasian blackbird statue east of the robin on the back-east outside-fence lawn.
     { x: BLACKBIRD_STATUE_POS[0], z: BLACKBIRD_STATUE_POS[2], r: 0.9 },
+    // Fifty-sixth-pass keep-out — bronze Eurasian jay statue east of the blackbird on the back-east outside-fence lawn.
+    { x: JAY_STATUE_POS[0], z: JAY_STATUE_POS[2], r: 0.9 },
   ];
   const garden = f.group("Garden", [
     buildLawn(f),
@@ -43542,6 +44041,7 @@ export function buildDollhouseDocument(): DollhouseDocument {
     buildRookStatue(f, ROOK_STATUE_POS),
     buildRobinStatue(f, ROBIN_STATUE_POS),
     buildBlackbirdStatue(f, BLACKBIRD_STATUE_POS),
+    buildJayStatue(f, JAY_STATUE_POS),
   ]);
   const meadow = buildBackMeadow(f);
   const orchard = buildSideOrchard(f);
