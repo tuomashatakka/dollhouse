@@ -4,8 +4,6 @@
 > (claude-code, gemini-cli, opencode, Ollama, apfel) navigate a 3D pink
 > Victorian dollhouse as they tackle subtasks routed by a central Delegator.
 
-![Architecture overview](./assets/dollhouse.webp)
-
 DollhouseDev wraps terminal-based AI coding CLIs and HTTP-streaming local
 LLMs behind a real-time 3D React Three Fiber scene. A central Delegator
 breaks down user tasks, spawns worker agents as child processes / HTTP
