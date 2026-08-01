@@ -1,6 +1,6 @@
 // Enhanced dollhouse model — a snapshot imported from
 // packages/editor/src/presets/, with incrementally enhanced meshes for the
-// house and its courtyard, layered over fifty-five enhancement passes.
+// house and its courtyard, layered over fifty-seven enhancement passes.
 //   Pass 1 — courtyard: flower beds, path hedges, a slatted bench, a stone
 //   bird bath, a lamp post and a picket garden gate; house: a brick chimney,
 //   window dressing (shutters + flower boxes) and a tiled roof ridge.
@@ -1767,6 +1767,47 @@
 //   polished brass acorn read as soft enamel inlay against the
 //   bronze, and the plinth reuses the existing `marble` colour +
 //   bump pair for veined stone relief.
+//   Pass 57 — courtyard: a Victorian bronze European goldfinch statue
+//   on a fluted marble pedestal, parked on the back-east outside-fence
+//   lawn east of the jay (at x=32.0) so it extends the marching line
+//   of marble-pedestal bestiary sentinels one more step further east
+//   along the back perimeter — the goldfinch perches upright on the
+//   plinth cap in a small perky pose with a warm tawny-buff body, the
+//   goldfinch's iconic crimson-red face mask wrapping the forehead
+//   and throat (its most distinctive field mark alongside the golden
+//   wing bar), a bold black cap crowning the head behind the red
+//   mask with two slim black cheek-strap slivers curling down
+//   alongside the cheeks (the goldfinch's black nape-strap linking
+//   the cap to the throat), bright ivory-white cheek panels either
+//   side of the red mask, a slim ivory tapered dagger bill (perfectly
+//   evolved for extracting seeds from thistle heads), two glinting
+//   polished obsidian eye pips flanking the bill ringed by pale
+//   enamel eye rings, two folded compact wings tucked against the
+//   body flanks each carrying the goldfinch's signature bright
+//   golden-yellow wing bar between two dark bronze primary-feather
+//   panels (its second iconic field mark — unmistakable in flight
+//   and on the perch) and a slim primary-feather tip sliver near
+//   each wingtip, a small forked black-bronze tail flicked back at
+//   the rear (the goldfinch's distinctive short forked-tail
+//   silhouette), two slim dark bronze legs anchoring the pose to the
+//   plinth cap on splayed dark talons, and a slim polished brass
+//   thistle seed-head trinket (with a spiny purple-thistle bract
+//   seed body crowned by a wispy silver seed pappus, three silver
+//   pappus-wisp slivers radiating from the crown and a small stem
+//   twig dangling from the base) cached at the talons as a companion
+//   trinket (a nod to the goldfinch's iconic dietary staple —
+//   goldfinches specialise in extracting seeds from thistle heads
+//   with their long tapered bills, and the Latin name Carduelis
+//   carduelis literally means "thistle-thistle"). The bronze body,
+//   head, legs and primary-feather panels reuse the existing
+//   `copper-patina` colour + bump pair tinted toward warm tawny-buff
+//   for verdigris relief, the bright golden-yellow wing bars,
+//   crimson-red face mask, ivory-white cheeks, black cap and
+//   nape-strap, ivory bill, obsidian eye pips, pale eye rings,
+//   purple thistle bract, silver seed pappus and dark forked tail
+//   read as soft enamel inlay against the bronze, and the plinth
+//   reuses the existing `marble` colour + bump pair for veined
+//   stone relief.
 export { NodeFactory, mulberry32 } from "./builder.js";
 export {
   bakeBufferGeometry,
