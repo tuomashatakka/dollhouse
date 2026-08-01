@@ -22,35 +22,51 @@ import {
  *
  * This module is a snapshot of packages/editor/src/presets/dollhouse.ts with
  * incrementally enhanced meshes — see {@link buildDollhouseDocument}. The
- * latest enhancement (pass 56) extends the back-east outside-fence bestiary
- * line one more step further east past the blackbird (at x=29.0) with a
- * companion Victorian bronze Eurasian jay statue on a fluted marble
- * pedestal (an alert side-cocked upright pose at x=30.5 with a warm
- * pinkish-cinnamon body, two folded compact wings each carrying the
- * jay's iconic electric-blue barred wing panel (three cobalt-blue enamel
- * bars alternating with dark bronze bars — the jay's most distinctive
- * field mark) and a slim primary-feather bar sliver near each wingtip, a
- * broad rounded head crown with pale-and-dark streaked crest feathers, a
- * bold black moustache stripe running down from each bill corner framing
- * an ivory throat panel, an ivory-bronze slightly hooked dagger bill with
- * a small hook detail at the tip, two glinting polished obsidian eye pips
- * ringed by pale enamel eye rings, a small white rump-patch sliver at the
- * tail base (visible in flight), a long dark black-bronze tail flicked
- * back at the rear, two slim dark bronze legs anchoring the pose to the
- * plinth cap on splayed dark talons, and a slim polished brass acorn
- * trinket (with a warm nutmeg-brown nut body and a darker cross-hatched
- * cap crowned by a small stem twig) cached at the talons as a companion
- * trinket (a nod to the Eurasian jay's iconic garden habit of caching
- * acorns for winter — a single jay caches thousands of acorns each
- * autumn, quietly planting the next generation of oak trees in the
- * process). The bronze body, head, wings, legs and tail reuse the
- * existing `copper-patina` colour + bump pair tinted toward warm
- * pinkish-cinnamon so the verdigris reads as crusted relief on the cast
- * metal, the electric-blue barred wing panels, ivory throat, black
- * moustache stripes, streaked crown feathers, obsidian eye pips, pale
- * eye rings, ivory bill and polished brass acorn read as soft enamel
- * inlay against the bronze, and the plinth reuses the existing `marble`
- * colour + bump pair so the stone reads with veined relief.
+ * latest enhancement (pass 57) extends the back-east outside-fence bestiary
+ * line one more step further east past the jay (at x=30.5) with a
+ * companion Victorian bronze European goldfinch statue on a fluted marble
+ * pedestal (a small perky upright pose at x=32.0 with a warm tawny-buff
+ * body, the goldfinch's iconic crimson-red face mask wrapping the
+ * forehead and throat, a bold black cap crowning the head behind the red
+ * mask (with two slim black cheek-strap slivers curling down alongside
+ * the cheeks — the goldfinch's black nape-strap linking the cap to the
+ * throat), bright ivory-white cheek panels either side of the mask, an
+ * ivory tapered dagger bill flanked by two glinting polished obsidian
+ * eye pips ringed by pale enamel eye rings, two folded compact wings
+ * tucked against the flanks each carrying the goldfinch's signature
+ * bright golden-yellow wing bar (its most distinctive field mark,
+ * unmistakable in flight and on the perch) between two dark bronze
+ * primary-feather panels with a slim primary-feather tip sliver near
+ * each wingtip, a small forked black-bronze tail flicked back at the
+ * rear in the goldfinch's iconic short forked-tail silhouette, two
+ * slim dark bronze legs anchoring the pose to the plinth cap on
+ * splayed dark talons, and a slim polished brass thistle seed-head
+ * trinket (a spiny purple-thistle bract crowned by a wispy silver seed
+ * pappus with three silver pappus-wisp slivers radiating from the
+ * crown and a small stem twig dangling from the base) cached at the
+ * talons as a companion trinket (a nod to the goldfinch's iconic
+ * dietary staple — goldfinches specialise in extracting seeds from
+ * thistle heads with their long tapered bills, and the Latin name
+ * Carduelis carduelis literally means "thistle-thistle"). The bronze
+ * body, head, legs and primary panels reuse the existing
+ * `copper-patina` colour + bump pair tinted toward warm tawny-buff
+ * so the verdigris reads as crusted relief on the cast metal, the
+ * bright golden-yellow wing bars, crimson-red face mask, ivory-white
+ * cheeks, black cap and nape-strap, ivory bill, obsidian eye pips,
+ * pale eye rings, purple thistle bract, silver seed pappus and dark
+ * forked tail read as soft enamel inlay against the bronze, and the
+ * plinth reuses the existing `marble` colour + bump pair so the
+ * stone reads with veined relief.
+ * Pass 56 added the Victorian bronze Eurasian jay statue on a fluted
+ * marble pedestal (an alert side-cocked upright pose at x=30.5 with a
+ * warm pinkish-cinnamon body, two folded compact wings each carrying
+ * the jay's iconic electric-blue barred wing panel, a broad rounded
+ * head crown with pale-and-dark streaked crest feathers, a bold black
+ * moustache stripe framing a bright ivory throat panel, an ivory-bronze
+ * slightly hooked dagger bill, glinting obsidian eye pips ringed by
+ * pale enamel eye rings, a small white rump-patch sliver at the tail
+ * base, a long dark black-bronze tail flicked back at the rear and a
+ * slim brass acorn trinket cached at the talons).
  * Pass 55 added the Victorian bronze Eurasian blackbird statue on a
  * fluted marble pedestal (a slim upright alert side-cocked pose at
  * x=29.0 with a glossy midnight-bronze body, a bright orange-yellow
@@ -2835,6 +2851,51 @@ const BLACKBIRD_STATUE_POS: [number, number, number] = [29.0, 0, -5.5];
 const JAY_STATUE_POS: [number, number, number] = [30.5, 0, -5.5];
 
 /**
+ * Fifty-seventh-pass courtyard prop — a Victorian bronze European
+ * goldfinch statue on a fluted marble pedestal, parked on the back-
+ * east outside-fence lawn east of the jay (at x=32.0) so it extends
+ * the marching line of marble-pedestal bestiary sentinels one more
+ * step further east along the back perimeter. The goldfinch perches
+ * upright on the plinth cap in a small perky pose with a warm tawny-
+ * buff body, the iconic crimson-red face mask wrapping the forehead
+ * and throat (the goldfinch's most distinctive field mark alongside
+ * its golden wing bar), a bold black cap crowning the head behind
+ * the red mask with two slim black cheek-strap slivers curling down
+ * alongside the cheeks (the goldfinch's black nape-strap linking the
+ * cap to the throat), bright ivory-white cheek panels either side of
+ * the red mask, a slim ivory tapered dagger bill (perfectly evolved
+ * for extracting seeds from thistle heads), two glinting polished
+ * obsidian eye pips flanking the bill ringed by pale enamel eye
+ * rings, two folded compact wings tucked against the body flanks
+ * each carrying the goldfinch's signature bright golden-yellow wing
+ * bar between two dark bronze primary-feather panels (its second
+ * iconic field mark — unmistakable in flight and on the perch) and
+ * a slim primary-feather tip sliver near each wingtip, a small
+ * forked black-bronze tail flicked back at the rear (the
+ * goldfinch's distinctive short forked-tail silhouette), two slim
+ * dark bronze legs anchoring the pose to the plinth cap on splayed
+ * dark talons, and a slim polished brass thistle seed-head trinket
+ * (with a spiny purple-thistle bract seed body crowned by a wispy
+ * silver seed pappus, three silver pappus-wisp slivers radiating
+ * from the crown and a small stem twig dangling from the base)
+ * cached at the talons as a companion trinket (a nod to the
+ * goldfinch's iconic dietary staple — goldfinches specialise in
+ * extracting seeds from thistle heads with their long tapered
+ * bills, and the Latin name Carduelis carduelis literally means
+ * "thistle-thistle"). The bronze body, head, legs and primary-
+ * feather panels reuse the existing `copper-patina` colour + bump
+ * pair tinted toward warm tawny-buff so the verdigris reads as
+ * crusted relief on the cast metal, the bright golden-yellow wing
+ * bars, crimson-red face mask, ivory-white cheeks, black cap and
+ * nape-strap, ivory bill, obsidian eye pips, pale eye rings, purple
+ * thistle bract, silver seed pappus and dark forked tail read as
+ * soft enamel inlay against the bronze, and the plinth reuses the
+ * existing `marble` colour + bump pair so the stone reads with
+ * veined relief.
+ */
+const GOLDFINCH_STATUE_POS: [number, number, number] = [32.0, 0, -5.5];
+
+/**
  * Forty-ninth-pass house detail — a polished brass Victorian umbrella
  * stand parked on the porch apron just west of the doormat as a mirror
  * companion to the boot scraper, so returning walkers can slot away
@@ -4956,6 +5017,50 @@ const C = {
   jayAcornCapHi: "#7a5030",
   jayPlinth: "#ede2d0",
   jayPlinthShade: "#a89776",
+  // Fifty-seventh-pass palette — a Victorian bronze European goldfinch statue
+  // on a fluted marble pedestal at the back-east outside-fence lawn (x=32.0)
+  // east of the jay, extending the marching line of marble-pedestal bestiary
+  // sentinels one more step east along the back perimeter.
+  // The goldfinch's body reuses the copper-patina bronze palette tinted toward
+  // warm tawny-buff, with the iconic crimson-red face mask wrapping the
+  // forehead and throat, a bold black cap crowning the head behind the mask,
+  // bright ivory-white cheek panels either side of the mask, an ivory tapered
+  // dagger bill, glinting polished obsidian eye pips ringed by pale enamel
+  // eye rings, two folded compact wings each carrying the goldfinch's
+  // signature bright golden-yellow wing bar between two dark bronze primary
+  // panels, a small forked black-bronze tail and a slim polished brass
+  // thistle seed-head trinket (with a spiny purple-thistle bract seed body
+  // crowned by a wispy silver seed pappus) cached at the talons as a nod to
+  // the goldfinch's iconic dietary staple.
+  goldfinchBronze: "#c89860",
+  goldfinchBronzeHi: "#f4c890",
+  goldfinchBronzeShade: "#785828",
+  goldfinchFaceRed: "#d02818",
+  goldfinchFaceRedHi: "#ff5834",
+  goldfinchFaceRedShade: "#801408",
+  goldfinchCapBlack: "#0a0808",
+  goldfinchCapBlackHi: "#3a3038",
+  goldfinchCheekWhite: "#f4ecd8",
+  goldfinchCheekWhiteHi: "#fff8e8",
+  goldfinchBillIvory: "#e0c898",
+  goldfinchBillIvoryHi: "#f4e0b8",
+  goldfinchBillShade: "#7a5c34",
+  goldfinchEyeObsidian: "#0a0808",
+  goldfinchEyeHi: "#b8a8d0",
+  goldfinchEyeRing: "#d8d4b8",
+  goldfinchEyeRingHi: "#f4f0d8",
+  goldfinchWingBar: "#f4c018",
+  goldfinchWingBarHi: "#ffe064",
+  goldfinchWingBlack: "#141010",
+  goldfinchTalonDark: "#080606",
+  goldfinchTailBlack: "#181214",
+  goldfinchTailBlackHi: "#403038",
+  goldfinchThistleBract: "#7c4890",
+  goldfinchThistleBractHi: "#b884c4",
+  goldfinchThistleSeed: "#e8e4d8",
+  goldfinchThistleStem: "#3a4820",
+  goldfinchPlinth: "#ede2d0",
+  goldfinchPlinthShade: "#a89776",
 } as const;
 
 const std = (color: string, roughness = 0.7, extra: Partial<MaterialDef> = {}): MaterialDef => ({
@@ -43802,6 +43907,370 @@ function buildJayStatue(f: NodeFactory, pos: [number, number, number]): SceneNod
   return f.group("Jay Statue", parts, { position: pos });
 }
 
+/**
+ * Fifty-seventh-pass — a Victorian bronze European goldfinch statue on
+ * a fluted marble pedestal, parked at the back-east outside-fence
+ * bestiary marching line at x=32.0. A small perky upright pose with
+ * a warm tawny-buff body, the goldfinch's iconic crimson-red face
+ * mask wrapping the forehead and throat, a bold black cap crowning
+ * the head behind the mask (with two slim black cheek-strap slivers
+ * curling down alongside the cheeks), bright ivory-white cheek
+ * panels either side of the mask, an ivory tapered dagger bill,
+ * glinting polished obsidian eye pips ringed by pale enamel eye
+ * rings, two folded compact wings each carrying the goldfinch's
+ * signature bright golden-yellow wing bar between two dark bronze
+ * primary-feather panels, a small forked black-bronze tail flicked
+ * back at the rear, and a slim polished brass thistle seed-head
+ * trinket (a spiny purple-thistle bract crowned by a wispy silver
+ * seed pappus) cached at the talons as a nod to the goldfinch's
+ * iconic dietary staple.
+ */
+function buildGoldfinchStatue(f: NodeFactory, pos: [number, number, number]): SceneNode {
+  const bronze: MaterialDef = {
+    color: C.goldfinchBronze,
+    roughness: 0.55,
+    metalness: 0.72,
+    texture: "copper-patina",
+    textureScale: [0.85, 0.85],
+    bumpMap: "copper-patina-bump",
+    bumpScale: 0.020,
+  };
+  const bronzeHi = std(C.goldfinchBronzeHi, 0.4, { metalness: 0.9 });
+  const bronzeShade = std(C.goldfinchBronzeShade, 0.94, { flatShading: true });
+  const faceRed = std(C.goldfinchFaceRed, 0.42, { metalness: 0.32 });
+  const faceRedHi = std(C.goldfinchFaceRedHi, 0.30, { metalness: 0.44 });
+  const faceRedShade = std(C.goldfinchFaceRedShade, 0.88, { flatShading: true });
+  const capBlack = std(C.goldfinchCapBlack, 0.62, { metalness: 0.45, flatShading: true });
+  const capBlackHi = std(C.goldfinchCapBlackHi, 0.4, { metalness: 0.58 });
+  const cheekWhite = std(C.goldfinchCheekWhite, 0.55, { metalness: 0.22 });
+  const cheekWhiteHi = std(C.goldfinchCheekWhiteHi, 0.4, { metalness: 0.32 });
+  const billIvory = std(C.goldfinchBillIvory, 0.5, { metalness: 0.28 });
+  const billIvoryHi = std(C.goldfinchBillIvoryHi, 0.36, { metalness: 0.42 });
+  const billShade = std(C.goldfinchBillShade, 0.9, { flatShading: true });
+  const eyeObsidian = std(C.goldfinchEyeObsidian, 0.22, { metalness: 0.94 });
+  const eyeObsidianHi = std(C.goldfinchEyeHi, 0.24, { metalness: 0.96 });
+  const eyeRing = std(C.goldfinchEyeRing, 0.55, { metalness: 0.28 });
+  const eyeRingHi = std(C.goldfinchEyeRingHi, 0.4, { metalness: 0.42 });
+  const wingBar = std(C.goldfinchWingBar, 0.36, { metalness: 0.72 });
+  const wingBarHi = std(C.goldfinchWingBarHi, 0.24, { metalness: 0.88 });
+  const wingBlack = std(C.goldfinchWingBlack, 0.7, { metalness: 0.5, flatShading: true });
+  const talon = std(C.goldfinchTalonDark, 0.85, { metalness: 0.3, flatShading: true });
+  const tailBlack = std(C.goldfinchTailBlack, 0.68, { metalness: 0.48, flatShading: true });
+  const tailBlackHi = std(C.goldfinchTailBlackHi, 0.4, { metalness: 0.6 });
+  const thistleBract = std(C.goldfinchThistleBract, 0.55, { metalness: 0.35 });
+  const thistleBractHi = std(C.goldfinchThistleBractHi, 0.4, { metalness: 0.5 });
+  const thistleSeed = std(C.goldfinchThistleSeed, 0.72, { metalness: 0.2 });
+  const thistleStem = std(C.goldfinchThistleStem, 0.88, { flatShading: true });
+  const marble: MaterialDef = {
+    color: C.goldfinchPlinth,
+    roughness: 0.5,
+    metalness: 0.1,
+    texture: "marble",
+    textureScale: [1.5, 1.5],
+    bumpMap: "marble-bump",
+    bumpScale: 0.025,
+  };
+  const marbleShade = std(C.goldfinchPlinthShade, 0.95, { flatShading: true });
+  const parts: SceneNode[] = [];
+  // ── Fluted marble plinth — matches the rest of the bestiary marching line.
+  parts.push(
+    f.mesh("Goldfinch Plinth Base", box(0.72, 0.14, 0.72), marble, {
+      position: [0, 0.07, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Goldfinch Plinth Base Shade", box(0.66, 0.04, 0.66), marbleShade, {
+      position: [0, 0.16, 0],
+    }, { receiveShadow: true }),
+    f.mesh("Goldfinch Plinth Shaft", box(0.46, 0.56, 0.46), marble, {
+      position: [0, 0.46, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Goldfinch Plinth Cap", box(0.56, 0.06, 0.56), marble, {
+      position: [0, 0.77, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    f.mesh("Goldfinch Plinth Cap Hi", box(0.52, 0.022, 0.52), bronzeHi, {
+      position: [0, 0.812, 0],
+    }, { castShadow: false }),
+  );
+  for (let i = 0; i < 4; i++) {
+    const a = (i / 4) * Math.PI * 2;
+    const fx = Math.cos(a) * 0.235;
+    const fz = Math.sin(a) * 0.235;
+    parts.push(
+      f.mesh(`Goldfinch Flute ${i}`, box(0.04, 0.46, 0.04), marbleShade, {
+        position: [fx, 0.46, fz],
+        rotation: [0, a, 0],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Two short dark bronze legs anchoring the perky pose to the plinth cap.
+  const bodyY = 1.02;
+  for (const sx of [-1, 1]) {
+    parts.push(
+      f.mesh(`Goldfinch Leg ${sx}`, cylinder(0.013, 0.014, 0.16, 8), bronzeShade, {
+        position: [sx * 0.05, 0.895, 0.02],
+      }, { castShadow: true, receiveShadow: true }),
+      // Splayed talon foot pad.
+      f.mesh(`Goldfinch Foot ${sx}`, cylinder(0.024, 0.022, 0.012, 6), bronzeShade, {
+        position: [sx * 0.05, 0.822, 0.04],
+        scale: [1.0, 1.0, 1.35],
+      }, { castShadow: false }),
+      // Three splayed talon claws (two front, one rear-hallux).
+      f.mesh(`Goldfinch Talon ${sx} F`, cone(0.005, 0.020, 5), talon, {
+        position: [sx * 0.05, 0.818, 0.084],
+        rotation: [Math.PI / 2 + 0.4, 0, 0],
+      }, { castShadow: false }),
+      f.mesh(`Goldfinch Talon ${sx} FL`, cone(0.0045, 0.018, 5), talon, {
+        position: [sx * 0.05 + sx * 0.017, 0.818, 0.06],
+        rotation: [Math.PI / 2 + 0.36, sx * 0.5, 0],
+      }, { castShadow: false }),
+      f.mesh(`Goldfinch Talon ${sx} B`, cone(0.0045, 0.016, 5), talon, {
+        position: [sx * 0.05, 0.818, 0.006],
+        rotation: [-Math.PI / 2 - 0.35, 0, 0],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Rounded upright body — the goldfinch's small compact perky trunk.
+  parts.push(
+    f.mesh("Goldfinch Body", sphere(0.16, 14, 10), bronze, {
+      position: [0, bodyY, 0.02],
+      scale: [0.98, 1.08, 1.08],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter body highlight for polished cast relief.
+    f.mesh("Goldfinch Body Hi", sphere(0.11, 10, 8), bronzeHi, {
+      position: [0.02, bodyY + 0.05, 0.055],
+      scale: [0.44, 0.50, 0.34],
+    }, { castShadow: false }),
+    // Slim darker body seam along the underside for shadow relief.
+    f.mesh("Goldfinch Body Shade", sphere(0.11, 10, 8), bronzeShade, {
+      position: [0, bodyY - 0.09, 0.02],
+      scale: [0.78, 0.42, 0.55],
+    }, { castShadow: false }),
+  );
+  // ── Two folded compact wings tucked against the body flanks — each
+  //    carrying the goldfinch's iconic bright golden-yellow wing bar
+  //    between two dark bronze primary-feather panels (the signature
+  //    field mark, unmistakable in flight and on the perch).
+  for (const sx of [-1, 1]) {
+    parts.push(
+      f.mesh(`Goldfinch Wing ${sx}`, sphere(0.13, 10, 8), wingBlack, {
+        position: [sx * 0.11, bodyY - 0.01, 0.00],
+        scale: [0.30, 1.02, 0.90],
+        rotation: [0, sx * 0.16, sx * 0.10 + 0.04],
+      }, { castShadow: true, receiveShadow: true }),
+      // Bright golden-yellow wing bar — the goldfinch's signature field mark.
+      f.mesh(`Goldfinch Wing Bar ${sx}`, box(0.028, 0.062, 0.08), wingBar, {
+        position: [sx * 0.126, bodyY + 0.005, 0.02],
+        rotation: [0, sx * 0.16, sx * 0.10 + 0.04],
+      }, { castShadow: false }),
+      // Slim brighter yellow-bar highlight for polished enamel relief.
+      f.mesh(`Goldfinch Wing Bar Hi ${sx}`, box(0.018, 0.010, 0.070), wingBarHi, {
+        position: [sx * 0.13, bodyY + 0.028, 0.02],
+        rotation: [0, sx * 0.16, sx * 0.10 + 0.04],
+      }, { castShadow: false }),
+      // Slim primary-feather tip sliver near the wingtip (dark bronze).
+      f.mesh(`Goldfinch Wing Primary ${sx}`, box(0.022, 0.008, 0.10), bronzeShade, {
+        position: [sx * 0.118, bodyY - 0.10, -0.04],
+        rotation: [0.22, sx * 0.16, sx * 0.10],
+      }, { castShadow: false }),
+    );
+  }
+  // ── Broad rounded head atop the body — crowned by the goldfinch's
+  //    bold black cap and framed by ivory-white cheek panels and the
+  //    iconic crimson-red face mask wrapping the forehead and throat.
+  const headY = bodyY + 0.22;
+  const headZ = 0.09;
+  parts.push(
+    f.mesh("Goldfinch Head", sphere(0.11, 14, 10), bronze, {
+      position: [0.01, headY, headZ],
+      scale: [0.98, 0.94, 1.02],
+    }, { castShadow: true, receiveShadow: true }),
+    // ── Bright ivory-white cheek panels — either side of the red mask.
+    f.mesh("Goldfinch Cheek L", sphere(0.06, 10, 8), cheekWhite, {
+      position: [-0.055, headY - 0.010, headZ + 0.06],
+      scale: [0.72, 0.72, 0.54],
+    }, { castShadow: false }),
+    f.mesh("Goldfinch Cheek R", sphere(0.06, 10, 8), cheekWhite, {
+      position: [0.075, headY - 0.010, headZ + 0.06],
+      scale: [0.72, 0.72, 0.54],
+    }, { castShadow: false }),
+    // Slim brighter cheek highlights for polished enamel relief.
+    f.mesh("Goldfinch Cheek Hi L", box(0.036, 0.005, 0.028), cheekWhiteHi, {
+      position: [-0.055, headY + 0.012, headZ + 0.086],
+    }, { castShadow: false }),
+    f.mesh("Goldfinch Cheek Hi R", box(0.036, 0.005, 0.028), cheekWhiteHi, {
+      position: [0.075, headY + 0.012, headZ + 0.086],
+    }, { castShadow: false }),
+    // ── Iconic crimson-red face mask wrapping the forehead and throat.
+    f.mesh("Goldfinch Face Mask", sphere(0.085, 10, 8), faceRed, {
+      position: [0.01, headY - 0.014, headZ + 0.10],
+      scale: [0.74, 0.90, 0.54],
+    }, { castShadow: false }),
+    // Slim brighter face-mask highlight for polished enamel relief.
+    f.mesh("Goldfinch Face Mask Hi", box(0.036, 0.010, 0.024), faceRedHi, {
+      position: [0.01, headY + 0.032, headZ + 0.128],
+    }, { castShadow: false }),
+    // Slim darker face-mask seam along the underside for shadow relief.
+    f.mesh("Goldfinch Face Mask Shade", box(0.05, 0.006, 0.024), faceRedShade, {
+      position: [0.01, headY - 0.058, headZ + 0.116],
+    }, { castShadow: false }),
+    // ── Bold black cap crowning the head behind the red face mask.
+    f.mesh("Goldfinch Cap", sphere(0.095, 12, 8), capBlack, {
+      position: [0.01, headY + 0.032, headZ - 0.010],
+      scale: [0.98, 0.66, 0.86],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter cap-crown highlight for polished cast relief.
+    f.mesh("Goldfinch Cap Hi", box(0.048, 0.006, 0.030), capBlackHi, {
+      position: [0.01, headY + 0.086, headZ - 0.008],
+    }, { castShadow: false }),
+    // Two black cap "cheek-strap" slivers curling down alongside the cheeks
+    // (the goldfinch's black nape-strap linking the cap to the throat).
+    f.mesh("Goldfinch Cap Strap L", box(0.010, 0.052, 0.020), capBlack, {
+      position: [-0.078, headY - 0.006, headZ + 0.038],
+      rotation: [0, 0, 0.18],
+    }, { castShadow: false }),
+    f.mesh("Goldfinch Cap Strap R", box(0.010, 0.052, 0.020), capBlack, {
+      position: [0.098, headY - 0.006, headZ + 0.038],
+      rotation: [0, 0, -0.18],
+    }, { castShadow: false }),
+  );
+  // ── Slim ivory tapered dagger bill with a darker tip and an ivory
+  //    ridge highlight for polished enamel relief.
+  parts.push(
+    f.mesh("Goldfinch Bill Upper", cone(0.020, 0.10, 6), billIvory, {
+      position: [0.01, headY + 0.002, headZ + 0.174],
+      rotation: [Math.PI / 2 + 0.24, 0, 0],
+      scale: [1.0, 1.0, 0.62],
+    }, { castShadow: true }),
+    // Lower mandible.
+    f.mesh("Goldfinch Bill Lower", cone(0.017, 0.086, 6), billIvory, {
+      position: [0.01, headY - 0.024, headZ + 0.166],
+      rotation: [Math.PI / 2 + 0.32, 0, 0],
+      scale: [1.0, 1.0, 0.55],
+    }, { castShadow: true }),
+    // Slim brighter bill-ridge highlight for polished enamel relief.
+    f.mesh("Goldfinch Bill Ridge Hi", box(0.007, 0.005, 0.070), billIvoryHi, {
+      position: [0.01, headY + 0.024, headZ + 0.158],
+      rotation: [-0.22, 0, 0],
+    }, { castShadow: false }),
+    // Slim darker seam along the bill tip for shadow relief.
+    f.mesh("Goldfinch Bill Shade", cone(0.012, 0.028, 5), billShade, {
+      position: [0.01, headY - 0.006, headZ + 0.222],
+      rotation: [Math.PI / 2 + 0.34, 0, 0],
+    }, { castShadow: false }),
+    // Two glinting polished obsidian eye pips flanking the bill.
+    f.mesh("Goldfinch Eye L", sphere(0.017, 10, 8), eyeObsidian, {
+      position: [-0.038, headY + 0.018, headZ + 0.062],
+    }, { castShadow: false }),
+    f.mesh("Goldfinch Eye R", sphere(0.017, 10, 8), eyeObsidian, {
+      position: [0.058, headY + 0.018, headZ + 0.062],
+    }, { castShadow: false }),
+    // Pale enamel eye rings around each eye for polished cast relief.
+    f.mesh("Goldfinch Eye Ring L", sphere(0.024, 10, 8), eyeRing, {
+      position: [-0.038, headY + 0.018, headZ + 0.058],
+      scale: [1.0, 1.0, 0.30],
+    }, { castShadow: false }),
+    f.mesh("Goldfinch Eye Ring R", sphere(0.024, 10, 8), eyeRing, {
+      position: [0.058, headY + 0.018, headZ + 0.058],
+      scale: [1.0, 1.0, 0.30],
+    }, { castShadow: false }),
+    // Slim brighter eye-ring highlight for polished enamel relief.
+    f.mesh("Goldfinch Eye Ring Hi L", box(0.024, 0.005, 0.006), eyeRingHi, {
+      position: [-0.038, headY + 0.032, headZ + 0.070],
+    }, { castShadow: false }),
+    f.mesh("Goldfinch Eye Ring Hi R", box(0.024, 0.005, 0.006), eyeRingHi, {
+      position: [0.058, headY + 0.032, headZ + 0.070],
+    }, { castShadow: false }),
+    // Small glinting highlight on each eye for polished obsidian relief.
+    f.mesh("Goldfinch Eye Hi L", sphere(0.006, 8, 6), eyeObsidianHi, {
+      position: [-0.033, headY + 0.026, headZ + 0.074],
+    }, { castShadow: false }),
+    f.mesh("Goldfinch Eye Hi R", sphere(0.006, 8, 6), eyeObsidianHi, {
+      position: [0.063, headY + 0.026, headZ + 0.074],
+    }, { castShadow: false }),
+  );
+  // ── Small forked black-bronze tail flicked back at the rear — the
+  //    goldfinch's distinctive short forked tail silhouette.
+  parts.push(
+    f.mesh("Goldfinch Tail Base", box(0.08, 0.18, 0.04), tailBlack, {
+      position: [0, bodyY - 0.06, -0.18],
+      rotation: [0.22, 0, 0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Two forked tail tines flaring at the rear tip.
+    f.mesh("Goldfinch Tail Fork L", box(0.028, 0.08, 0.032), tailBlack, {
+      position: [-0.022, bodyY - 0.010, -0.26],
+      rotation: [0.22, 0, -0.16],
+    }, { castShadow: false }),
+    f.mesh("Goldfinch Tail Fork R", box(0.028, 0.08, 0.032), tailBlack, {
+      position: [0.022, bodyY - 0.010, -0.26],
+      rotation: [0.22, 0, 0.16],
+    }, { castShadow: false }),
+    // Slim brighter tail-crown highlight for polished cast relief.
+    f.mesh("Goldfinch Tail Hi", box(0.05, 0.14, 0.006), tailBlackHi, {
+      position: [0, bodyY - 0.02, -0.16],
+      rotation: [0.22, 0, 0],
+    }, { castShadow: false }),
+    // Slim darker fan sliver along the tail underside for shadow relief.
+    f.mesh("Goldfinch Tail Shade", box(0.07, 0.16, 0.006), bronzeShade, {
+      position: [0, bodyY - 0.08, -0.20],
+      rotation: [0.22, 0, 0],
+    }, { castShadow: false }),
+  );
+  // ── Slim polished brass thistle seed-head cached at the talons — a
+  //    companion trinket nodding to the goldfinch's iconic dietary
+  //    staple (goldfinches specialise in extracting seeds from thistle
+  //    heads with their long tapered bills — the Latin name Carduelis
+  //    carduelis literally means "thistle-thistle").
+  parts.push(
+    // Purple thistle-bract seed body (the spiny prickly cup).
+    f.mesh("Goldfinch Thistle Body", sphere(0.058, 12, 10), thistleBract, {
+      position: [-0.15, 0.86, 0.12],
+      scale: [1.0, 1.10, 1.0],
+    }, { castShadow: true, receiveShadow: true }),
+    // Slim brighter thistle highlight for polished cast relief.
+    f.mesh("Goldfinch Thistle Hi", box(0.036, 0.006, 0.028), thistleBractHi, {
+      position: [-0.14, 0.898, 0.13],
+    }, { castShadow: false }),
+    // Wispy silver seed pappus crowning the thistle head.
+    f.mesh("Goldfinch Thistle Pappus", sphere(0.052, 10, 8), thistleSeed, {
+      position: [-0.15, 0.94, 0.12],
+      scale: [1.0, 0.72, 1.0],
+    }, { castShadow: false }),
+    // Slim silver pappus wisps radiating from the crown for airy relief.
+    f.mesh("Goldfinch Thistle Wisp A", cone(0.006, 0.028, 5), thistleSeed, {
+      position: [-0.15, 0.972, 0.12],
+      rotation: [0.1, 0, 0.2],
+    }, { castShadow: false }),
+    f.mesh("Goldfinch Thistle Wisp B", cone(0.006, 0.024, 5), thistleSeed, {
+      position: [-0.132, 0.968, 0.128],
+      rotation: [0.15, 0.2, -0.15],
+    }, { castShadow: false }),
+    f.mesh("Goldfinch Thistle Wisp C", cone(0.006, 0.026, 5), thistleSeed, {
+      position: [-0.168, 0.966, 0.114],
+      rotation: [0.2, -0.2, 0.2],
+    }, { castShadow: false }),
+    // Small stem twig dangling from the base of the thistle head.
+    f.mesh("Goldfinch Thistle Stem", cylinder(0.004, 0.004, 0.052, 6), thistleStem, {
+      position: [-0.152, 0.816, 0.116],
+      rotation: [0.4, 0, 0.1],
+    }, { castShadow: false }),
+  );
+  // ── Slim engraved plaque tablet on the plinth's north face.
+  parts.push(
+    f.mesh("Goldfinch Plaque", box(0.30, 0.10, 0.018), bronzeHi, {
+      position: [0, 0.50, -0.235],
+    }, { castShadow: false }),
+    f.mesh("Goldfinch Plaque Bead L", sphere(0.012, 8, 6), bronzeHi, {
+      position: [-0.1, 0.50, -0.245],
+    }, { castShadow: false }),
+    f.mesh("Goldfinch Plaque Bead C", sphere(0.012, 8, 6), bronzeHi, {
+      position: [0, 0.50, -0.245],
+    }, { castShadow: false }),
+    f.mesh("Goldfinch Plaque Bead R", sphere(0.012, 8, 6), bronzeHi, {
+      position: [0.1, 0.50, -0.245],
+    }, { castShadow: false }),
+  );
+  return f.group("Goldfinch Statue", parts, { position: pos });
+}
+
 export function buildDollhouseDocument(): DollhouseDocument {
   const f = new NodeFactory("dh");
   const treeKeepOut: KeepOut[] = [
@@ -43945,6 +44414,8 @@ export function buildDollhouseDocument(): DollhouseDocument {
     { x: BLACKBIRD_STATUE_POS[0], z: BLACKBIRD_STATUE_POS[2], r: 0.9 },
     // Fifty-sixth-pass keep-out — bronze Eurasian jay statue east of the blackbird on the back-east outside-fence lawn.
     { x: JAY_STATUE_POS[0], z: JAY_STATUE_POS[2], r: 0.9 },
+    // Fifty-seventh-pass keep-out — bronze European goldfinch statue east of the jay on the back-east outside-fence lawn.
+    { x: GOLDFINCH_STATUE_POS[0], z: GOLDFINCH_STATUE_POS[2], r: 0.9 },
   ];
   const garden = f.group("Garden", [
     buildLawn(f),
@@ -44042,6 +44513,7 @@ export function buildDollhouseDocument(): DollhouseDocument {
     buildRobinStatue(f, ROBIN_STATUE_POS),
     buildBlackbirdStatue(f, BLACKBIRD_STATUE_POS),
     buildJayStatue(f, JAY_STATUE_POS),
+    buildGoldfinchStatue(f, GOLDFINCH_STATUE_POS),
   ]);
   const meadow = buildBackMeadow(f);
   const orchard = buildSideOrchard(f);
